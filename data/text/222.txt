@@ -2683,3 +2683,21 @@ Hyper Babiri Berry
 Hyper Chilan Berry
 Hyper Roseli Berry
 Canari Bread
+Super HP Up
+Super Protein
+Super Iron
+Super Calcium
+Super Zinc
+Super Carbos
+Hyper HP Up
+Hyper Protein
+Hyper Iron
+Hyper Calcium
+Hyper Zinc
+Hyper Carbos
+Max HP Up
+Max Protein
+Max Iron
+Max Calcium
+Max Zinc
+Max Carbos

@@ -2691,10 +2691,27 @@
 
 #define MAX_BASE_ITEM_NUM ITEM_CANARI_BREAD
 
-// define your custom move effects below like this
-// #define ITEM_CUSTOM_1 (MAX_BASE_ITEM_NUM + 1)
+// Custom Items
+#define ITEM_SUPER_HP_UP                 (MAX_BASE_ITEM_NUM + 1)
+#define ITEM_SUPER_PROTEIN               (MAX_BASE_ITEM_NUM + 2)
+#define ITEM_SUPER_IRON                  (MAX_BASE_ITEM_NUM + 3)
+#define ITEM_SUPER_CALCIUM               (MAX_BASE_ITEM_NUM + 4)
+#define ITEM_SUPER_ZINC                  (MAX_BASE_ITEM_NUM + 5)
+#define ITEM_SUPER_CARBOS                (MAX_BASE_ITEM_NUM + 6)
+#define ITEM_HYPER_HP_UP                 (MAX_BASE_ITEM_NUM + 7)
+#define ITEM_HYPER_PROTEIN               (MAX_BASE_ITEM_NUM + 8)
+#define ITEM_HYPER_IRON                  (MAX_BASE_ITEM_NUM + 9)
+#define ITEM_HYPER_CALCIUM               (MAX_BASE_ITEM_NUM + 10)
+#define ITEM_HYPER_ZINC                  (MAX_BASE_ITEM_NUM + 11)
+#define ITEM_HYPER_CARBOS                (MAX_BASE_ITEM_NUM + 12)
+#define ITEM_MAX_HP_UP                   (MAX_BASE_ITEM_NUM + 13)
+#define ITEM_MAX_PROTEIN                 (MAX_BASE_ITEM_NUM + 14)
+#define ITEM_MAX_IRON                    (MAX_BASE_ITEM_NUM + 15)
+#define ITEM_MAX_CALCIUM                 (MAX_BASE_ITEM_NUM + 16)
+#define ITEM_MAX_ZINC                    (MAX_BASE_ITEM_NUM + 17)
+#define ITEM_MAX_CARBOS                  (MAX_BASE_ITEM_NUM + 18)
 
-#define MAX_TOTAL_ITEM_NUM ITEM_CANARI_BREAD
+#define MAX_TOTAL_ITEM_NUM ITEM_MAX_CARBOS
 
 #define NUM_MEGA_STONES   (48) // includes the pixie plate, doesn't include plza megas due to overflowing bag
 #define NUM_HMS           (ITEM_HM08 - ITEM_HM01 + 1) // intentionally do not include HM07_ORAS (Dive)

@@ -1,1 +1,18 @@
-a {COLOR 255}Custom Item{COLOR 0}
+a {COLOR 255}Super HP Up{COLOR 0}
+a {COLOR 255}Super Protein{COLOR 0}
+a {COLOR 255}Super Iron{COLOR 0}
+a {COLOR 255}Super Calcium{COLOR 0}
+a {COLOR 255}Super Zinc{COLOR 0}
+a {COLOR 255}Super Carbos{COLOR 0}
+a {COLOR 255}Hyper HP Up{COLOR 0}
+a {COLOR 255}Hyper Protein{COLOR 0}
+a {COLOR 255}Hyper Iron{COLOR 0}
+a {COLOR 255}Hyper Calcium{COLOR 0}
+a {COLOR 255}Hyper Zinc{COLOR 0}
+a {COLOR 255}Hyper Carbos{COLOR 0}
+a {COLOR 255}Max HP Up{COLOR 0}
+a {COLOR 255}Max Protein{COLOR 0}
+a {COLOR 255}Max Iron{COLOR 0}
+a {COLOR 255}Max Calcium{COLOR 0}
+a {COLOR 255}Max Zinc{COLOR 0}
+a {COLOR 255}Max Carbos{COLOR 0}

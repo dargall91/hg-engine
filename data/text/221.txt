@@ -1,1 +1,18 @@
-Custom item description
+A nutritious drink for Pokémon.\nIt adds 12 HP EVs.
+A nutritious drink for Pokémon.\nIt adds 12 Attack EVs.
+A nutritious drink for Pokémon.\nIt adds 12 Defense EVs.
+A nutritious drink for Pokémon.\nIt adds 12 Sp. Attack EVs.
+A nutritious drink for Pokémon.\nIt adds 12 Sp. Defense EVs.
+A nutritious drink for Pokémon.\nIt adds 12 Speed EVs.
+A nutritious drink for Pokémon.\nIt adds 36 HP EVs.
+A nutritious drink for Pokémon.\nIt adds 36 Attack EVs.
+A nutritious drink for Pokémon.\nIt adds 36 Defense EVs.
+A nutritious drink for Pokémon.\nIt adds 36 Sp. Attack EVs.
+A nutritious drink for Pokémon.\nIt adds 36 Sp. Defense EVs.
+A nutritious drink for Pokémon.\nIt adds 36 Speed EVs.
+A nutritious drink for Pokémon.\nIt adds 84 HP EVs.
+A nutritious drink for Pokémon.\nIt adds 84 Attack EVs.
+A nutritious drink for Pokémon.\nIt adds 84 Defense EVs.
+A nutritious drink for Pokémon.\nIt adds 84 Sp. Attack EVs.
+A nutritious drink for Pokémon.\nIt adds 84 Sp. Defense EVs.
+A nutritious drink for Pokémon.\nIt adds 84 Speed EVs.
