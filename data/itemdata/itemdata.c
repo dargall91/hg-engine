@@ -3458,7 +3458,7 @@ const ITEMDATA __data[] =
 
 [ITEM_PP_MAX] =
 {
-    ITEM_PRICE(10000),
+    ITEM_PRICE(25000),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
