@@ -31538,7 +31538,7 @@ const ITEMDATA __data[] =
 
 [ITEM_RED_APRICORN] =
 {
-    ITEM_PRICE(200),
+    ITEM_PRICE(600),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -31603,7 +31603,7 @@ const ITEMDATA __data[] =
 
 [ITEM_YELLOW_APRICORN] =
 {
-    ITEM_PRICE(200),
+    ITEM_PRICE(600),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -31668,7 +31668,7 @@ const ITEMDATA __data[] =
 
 [ITEM_BLUE_APRICORN] =
 {
-    ITEM_PRICE(200),
+    ITEM_PRICE(600),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -31733,7 +31733,7 @@ const ITEMDATA __data[] =
 
 [ITEM_GREEN_APRICORN] =
 {
-    ITEM_PRICE(200),
+    ITEM_PRICE(600),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -31798,7 +31798,7 @@ const ITEMDATA __data[] =
 
 [ITEM_PINK_APRICORN] =
 {
-    ITEM_PRICE(200),
+    ITEM_PRICE(600),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -31863,7 +31863,7 @@ const ITEMDATA __data[] =
 
 [ITEM_WHITE_APRICORN] =
 {
-    ITEM_PRICE(200),
+    ITEM_PRICE(600),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -31928,7 +31928,7 @@ const ITEMDATA __data[] =
 
 [ITEM_BLACK_APRICORN] =
 {
-    ITEM_PRICE(200),
+    ITEM_PRICE(600),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
