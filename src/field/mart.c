@@ -37,6 +37,28 @@ const struct BadgeMartItems sBadgeMart[] = {
     { ITEM_REPEL, 1 },
     { ITEM_SUPER_REPEL, 3 },
     { ITEM_MAX_REPEL, 5 },
+    { ITEM_FIRE_STONE, 3 },
+    { ITEM_WATER_STONE, 3 },
+    { ITEM_THUNDER_STONE, 3 },
+    { ITEM_LEAF_STONE, 3 },
+    { ITEM_MOON_STONE, 3 },
+    { ITEM_SUN_STONE, 3 },
+    { ITEM_SHINY_STONE, 3 },
+    { ITEM_DUSK_STONE, 3 },
+    { ITEM_DAWN_STONE, 3 },
+    { ITEM_ICE_STONE, 3 },
+    { ITEM_UP_GRADE, 3 },
+    { ITEM_METAL_COAT, 3},
+    { ITEM_KINGS_ROCK, 3 },
+    { ITEM_PRISM_SCALE, 3 },
+    { ITEM_OVAL_STONE, 3 },
+    { ITEM_DUBIOUS_DISC, 4 },
+    { ITEM_ELECTIRIZER, 4 },
+    { ITEM_MAGMARIZER, 4 },
+    { ITEM_PROTECTOR, 4 },
+    { ITEM_RAZOR_CLAW, 4 },
+    { ITEM_RAZOR_FANG, 4 },
+    { ITEM_REAPER_CLOTH, 4 }
 };
 
 void LONG_CALL InitMartUI(void *taskManager, FieldSystem *fieldSystem, const u16 *items, int kind, int buySell, int decoWhich, const struct MartItem *priceOverrides);
@@ -365,7 +387,7 @@ u16 sViridianMart[] = {
 };
 
 u16 sMtMoonSquare[] = {
-    ITEM_POKE_DOLL, ITEM_FRESH_WATER, ITEM_SODA_POP, ITEM_LEMONADE, ITEM_REPEL, ITEM_HEART_MAIL, 0xFFFF
+    ITEM_POKE_DOLL, ITEM_FRESH_WATER, ITEM_SODA_POP, ITEM_LEMONADE, ITEM_REPEL, ITEM_MOOMOO_MILK, 0xFFFF
 };
 
 u16 sMahoganyPreRocketHideout[] = {
