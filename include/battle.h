@@ -306,7 +306,7 @@ struct __attribute__((packed)) OneSelfTurnEffect {
     u32 trickRoomFlag : 1; /**< trick room is active on this pokémon */
     u32 prevent_one_hit_ko_item : 1; /**< a held item prevented OHKO on this pokémon */
     u32 rolloutCount : 3; /**< counter for rollout */
-    u32 defiant_flag : 1; /**< flag that signals to activate defiant after a stat is raised */
+    u32 defiant_flag : 1; /**< pending activation for a stat-change ability */
     u32 : 22;
 
     /* 0x04 */ int physical_damage; /**< physical damage last taken */

@@ -191,6 +191,11 @@ BOOL __attribute__((section(".init"))) btl_scr_cmd_33_statbuffchange(void *bw, s
             if (battlemon->states[STAT_ATTACK + stattochange] > 12) {
                 battlemon->states[STAT_ATTACK + stattochange] = 12;
             }
+            if ((STAT_ATTACK + stattochange) == STAT_SPEED
+                && statchange > 0
+                && GetBattlerAbility(sp, sp->state_client) == ABILITY_ROCK_AND_ROLL) {
+                sp->oneSelfFlag[sp->state_client].defiant_flag = 1;
+            }
         }
     } else {
         // Cap stat change here so that message below is correct

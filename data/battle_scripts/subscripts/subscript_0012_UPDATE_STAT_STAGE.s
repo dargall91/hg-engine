@@ -26,12 +26,15 @@ _041:
     PrintBufferedMessage
     Wait
     WaitButtonABTime 30
-    CheckCanActivateDefiantOrCompetitive _NoNeedHandle, _HandleDefiant, _HandleCompetitive
+    CheckCanActivateStatChangeAbility _NoNeedHandle, _HandleDefiant, _HandleCompetitive, _HandleRockAndRoll
 _HandleDefiant:
     Call BATTLE_SUBSCRIPT_HANDLE_DEFIANT
     GoTo _NoNeedHandle
 _HandleCompetitive:
     Call BATTLE_SUBSCRIPT_HANDLE_COMPETITIVE
+    GoTo _NoNeedHandle
+_HandleRockAndRoll:
+    Call BATTLE_SUBSCRIPT_HANDLE_ROCK_AND_ROLL
 _NoNeedHandle:
     End
 
@@ -48,12 +51,15 @@ _058:
     WaitButtonABTime 30
 
 _069:
-    CheckCanActivateDefiantOrCompetitive _NoNeedHandle2, _HandleDefiant2, _HandleCompetitive2
+    CheckCanActivateStatChangeAbility _NoNeedHandle2, _HandleDefiant2, _HandleCompetitive2, _HandleRockAndRoll2
 _HandleDefiant2:
     Call BATTLE_SUBSCRIPT_HANDLE_DEFIANT
     GoTo _NoNeedHandle
 _HandleCompetitive2:
     Call BATTLE_SUBSCRIPT_HANDLE_COMPETITIVE
+    GoTo _NoNeedHandle2
+_HandleRockAndRoll2:
+    Call BATTLE_SUBSCRIPT_HANDLE_ROCK_AND_ROLL
 _NoNeedHandle2:
     End
 

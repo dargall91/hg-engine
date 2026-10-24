@@ -450,7 +450,7 @@ const u8 *BattleScrCmdNames[] = {
     "TryStickyWeb",
     "TryMegaOrUltraBurstDuringPursuit",
     "CalcConfusionDamage",
-    "CheckCanActivateDefiantOrCompetitive",
+    "CheckCanActivateStatChangeAbility",
     "JumpToCurrentEntryHazard",
     "AddEntryHazardToQueue",
     "RemoveEntryHazardFromQueue",
@@ -3054,7 +3054,7 @@ BOOL btl_scr_cmd_FE_calcconfusiondamage(void *bsys, struct BattleStruct *ctx)
 }
 
 /**
- *  @brief script command to check whether Defiant or Competitive can activate
+ *  @brief script command to check whether a stat-change ability can activate
  *
  *  @param bsys battle work structure
  *  @param ctx global battle structure
@@ -3067,6 +3067,17 @@ BOOL btl_scr_cmd_FF_checkcanactivatedefiantorcompetitive(void *bsys UNUSED, stru
     int failAddress = read_battle_script_param(ctx);
     int handleDefiantAddress = read_battle_script_param(ctx);
     int handleCompetitiveAddress = read_battle_script_param(ctx);
+    int handleRockAndRollAddress = read_battle_script_param(ctx);
+
+    if ((ctx->battlemon[ctx->state_client].hp != 0)
+        && (ctx->oneSelfFlag[ctx->state_client].defiant_flag)
+        && GetBattlerAbility(ctx, ctx->state_client) == ABILITY_ROCK_AND_ROLL) {
+        ctx->oneSelfFlag[ctx->state_client].defiant_flag = 0;
+        ctx->addeffect_type = SIDE_EFFECT_TYPE_ABILITY;
+        ctx->battlerIdTemp = ctx->state_client;
+        IncrementBattleScriptPtr(ctx, handleRockAndRollAddress);
+        return FALSE;
+    }
 
     if ((ctx->battlemon[ctx->state_client].hp != 0)
         && (ctx->oneSelfFlag[ctx->state_client].defiant_flag)

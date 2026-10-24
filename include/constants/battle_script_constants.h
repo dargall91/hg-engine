@@ -548,8 +548,10 @@
 
 #define MAX_BASE_SUBSCRIPT_NUM 538
 
+// Custom
 // define your custom subscripts below like this
 // #define MOVE_SUBSCRIPT_CUSTOM_1 (MAX_BASE_SUBSCRIPT_NUM + 1)
+#define BATTLE_SUBSCRIPT_HANDLE_ROCK_AND_ROLL                  (MAX_BASE_SUBSCRIPT_NUM + 1)
 
 // add status effect constants--used in battle effect scripts to queue up a subscript through the table in src/moves.c
 
