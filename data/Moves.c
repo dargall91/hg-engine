@@ -22462,7 +22462,7 @@ const MoveSourceEntry sMoveSource[NUM_OF_MOVES + 1] = {
             .appeal = 0,
             .contestType = CONTEST_COOL,
         },
-        .description = "Cloaked in psychic\\nenergy, the user slams\\ninto the target. This\\nalso boosts the user’s\\nDefense stat.",
+        .description = "It can use Attack\\nor Sp. Atk,\\nwhichever is higher,\\nand raises the user's\\nDefense stat.",
     },
 
     [MOVE_POWER_SHIFT] = {

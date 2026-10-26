@@ -2582,25 +2582,26 @@ void LONG_CALL getEquivalentAttackAndDefense(struct BattleStruct *sp, u16 attack
     }
 
     switch (moveno) {
-    case MOVE_PSYSHOCK:
-    case MOVE_PSYSTRIKE:
-    case MOVE_SECRET_SWORD:
-        *equivalentDefense = rawPhysicalDefense;
-        break;
-    case MOVE_PHOTON_GEYSER:
-        if (tempPhysicalAttack > tempSpecialAttack) {
-            *movesplit = SPLIT_PHYSICAL;
-            *equivalentAttack = rawPhysicalAttack;
+        case MOVE_PSYSHOCK:
+        case MOVE_PSYSTRIKE:
+        case MOVE_SECRET_SWORD:
             *equivalentDefense = rawPhysicalDefense;
-        } else {
-            *movesplit = SPLIT_SPECIAL;
-            *equivalentAttack = rawSpecialAttack;
-            *equivalentDefense = rawPhysicalDefense;
-        }
-        break;
+            break;
+        case MOVE_PHOTON_GEYSER:
+        case MOVE_PSYSHIELD_BASH:
+            if (tempPhysicalAttack > tempSpecialAttack) {
+                *movesplit = SPLIT_PHYSICAL;
+                *equivalentAttack = rawPhysicalAttack;
+                *equivalentDefense = rawPhysicalDefense;
+            } else {
+                *movesplit = SPLIT_SPECIAL;
+                *equivalentAttack = rawSpecialAttack;
+                *equivalentDefense = rawSpecialDefense;
+            }
+            break;
 
-    default:
-        break;
+        default:
+            break;
     }
 }
 
