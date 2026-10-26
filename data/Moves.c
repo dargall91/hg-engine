@@ -24922,6 +24922,33 @@ const MoveSourceEntry sMoveSource[NUM_OF_MOVES + 1] = {
         .description = "The user pours toxins\\ninto the target through\\na corrosive chain. This\\nmay also leave the\\ntarget badly poisoned.",
     },
 
+    [MOVE_FLAME_PULSE] = {
+        .names = {
+            .name = "Flame Pulse",
+            .capsName = "FLAME PULSE",
+            .fullName = "Flame Pulse",
+        },
+        .data = {
+            .effect = MOVE_EFFECT_BURN_HIT,
+            .split = SPLIT_SPECIAL,
+            .power = 75,
+            .type = TYPE_FIRE,
+            .accuracy = 100,
+            .pp = 10,
+            .effectChance = 10,
+        },
+        .battle = {
+            .target = RANGE_SINGLE_TARGET,
+            .priority = 0,
+            .flags = FLAG_MIRROR_MOVE | FLAG_PROTECT,
+        },
+        .contest = {
+            .appeal = 0,
+            .contestType = CONTEST_BEAUTY,
+        },
+        .description = "The user attacks the\\nfoe with a pulsing\\nblast of fire.\\nIt may also burn\\nthe foe.",
+    },
+
     [NUM_OF_MOVES] = {
         .names = {
             .name = "",

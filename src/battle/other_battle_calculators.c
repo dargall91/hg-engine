@@ -460,7 +460,7 @@ u16 BitingMoveTable[10] = {
     MOVE_THUNDER_FANG,
 };
 
-u16 PulseMoveTable[7] = {
+u16 PulseMoveTable[8] = {
     MOVE_AURA_SPHERE,
     MOVE_DARK_PULSE,
     MOVE_DRAGON_PULSE,
@@ -468,6 +468,7 @@ u16 PulseMoveTable[7] = {
     MOVE_ORIGIN_PULSE,
     MOVE_TERRAIN_PULSE,
     MOVE_WATER_PULSE,
+    MOVE_FLAME_PULSE
 };
 
 u16 SlicingMoveTable[31] = {

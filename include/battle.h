@@ -1889,7 +1889,7 @@ extern u16 PunchingMoveTable[25];
 
 extern u16 BitingMoveTable[10];
 
-extern u16 PulseMoveTable[7];
+extern u16 PulseMoveTable[8];
 
 extern u16 SlicingMoveTable[31];
 
