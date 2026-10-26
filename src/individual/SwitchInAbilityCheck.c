@@ -1270,19 +1270,18 @@ int UNUSED SwitchInAbilityCheck(void *bw, struct BattleStruct *sp)
 
                 // Hospitality
                 {
-
-                    if (BattleTypeGet(bw) & (BATTLE_TYPE_DOUBLES | BATTLE_TYPE_MULTI)) {
+                    if ((sp->battlemon[client_no].ability_activated_flag == 0)
+                        && sp->battlemon[client_no].hp
+                        && (GetBattlerAbility(sp, client_no) == ABILITY_HOSPITALITY)) {
                         int ally = BATTLER_ALLY(client_no);
-                        if ((sp->battlemon[client_no].ability_activated_flag == 0)
-                            && (sp->battlemon[client_no].hp)
-                            && (GetBattlerAbility(sp, client_no) == ABILITY_HOSPITALITY)
-                            && (sp->battlemon[ally].hp)
-                            && ((u32)sp->battlemon[ally].hp != sp->battlemon[ally].maxhp)) {
+                        BOOL healAlly = (BattleTypeGet(bw) & (BATTLE_TYPE_DOUBLES | BATTLE_TYPE_MULTI)) && sp->battlemon[ally].hp;
+                        int healTarget = healAlly ? ally : client_no;
 
+                        if ((u32)sp->battlemon[healTarget].hp != sp->battlemon[healTarget].maxhp) {
                             sp->battlemon[client_no].ability_activated_flag = 1;
-                            sp->hp_calc_work = sp->battlemon[ally].maxhp / 4;
+                            sp->hp_calc_work = sp->battlemon[healTarget].maxhp / (healAlly ? 4 : 3);
                             sp->battlerIdTemp = client_no;
-                            sp->state_client = ally;
+                            sp->state_client = healTarget;
 
                             scriptnum = BATTLE_SUBSCRIPT_HANDLE_HOSPITALITY;
                             ret = SWITCH_IN_CHECK_MOVE_SCRIPT;
