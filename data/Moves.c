@@ -4519,9 +4519,9 @@ const MoveSourceEntry sMoveSource[NUM_OF_MOVES + 1] = {
         .data = {
             .effect = MOVE_EFFECT_HIT_THREE_TIMES_INCREMENT_BASE_POWER_10,
             .split = SPLIT_PHYSICAL,
-            .power = 10,
+            .power = 15,
             .type = TYPE_FIGHTING,
-            .accuracy = 90,
+            .accuracy = 95,
             .pp = 10,
             .effectChance = 0,
         },

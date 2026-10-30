@@ -379,7 +379,7 @@ int UNUSED CalcBaseDamageInternal(struct BattleSystem *bw, struct BattleStruct *
         movepower = damage_power;
         break;
     case MOVE_TRIPLE_KICK:
-        movepower = 10 * (4 - multiHitCount);
+        movepower = 15 * (4 - multiHitCount);
         break;
     case MOVE_TRIPLE_AXEL:
         movepower = 20 * (4 - multiHitCount);
