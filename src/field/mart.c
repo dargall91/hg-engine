@@ -563,6 +563,87 @@ u16 sCeladonDepartmentLeft5F[] = {
     ITEM_WISE_GLASSES,
     ITEM_ZOOM_LENS,
     0xFFFF
+
+    // // Passive Defense Items
+    // ITEM_ABILITY_SHIELD,
+    // ITEM_AIR_BALLOON,
+    // ITEM_ASSAULT_VEST,
+    // ITEM_BLACK_SLUDGE,
+    // ITEM_BRIGHT_POWDER,
+    // ITEM_HEAVY_DUTY_BOOTS,
+    // ITEM_EVIOLITE,
+    // ITEM_LEFTOVERS,
+    
+    // // Reactionary Items
+    // ITEM_ABSORB_BULB,
+    // ITEM_CELL_BATTERY,
+    // ITEM_FOCUS_BAND,
+    // ITEM_FOCUS_SASH,
+    // ITEM_DESTINY_KNOT,
+    // ITEM_ADRENALINE_ORB,
+    // ITEM_EJECT_BUTTON,
+    // ITEM_EJECT_PACK,
+    // ITEM_MENTAL_HERB,
+    // ITEM_MIRROR_HERB,
+    // ITEM_BLUNDER_POLICY,
+    
+    // // Non-Type Boosting Items
+    // ITEM_CHOICE_BAND,
+    // ITEM_CHOICE_SCARF,
+    // ITEM_CHOICE_SPECS,
+    // ITEM_METRONOME,
+    // ITEM_MUSCLE_BAND,
+    // ITEM_EXPERT_BELT,
+    // ITEM_LIFE_ORB,
+    // ITEM_LOADED_DICE,
+    // ITEM_PUNCHING_GLOVE,
+
+    // // Weather Rocks
+    // ITEM_DAMP_ROCK,
+    // ITEM_HEAT_ROCK,
+    // ITEM_ICY_ROCK,
+
+    // // Terrain Seeds
+    // ITEM_ELECTRIC_SEED,
+    // ITEM_GRASSY_SEED,
+    // ITEM_MISTY_SEED,
+    // ITEM_PSYCHIC_SEED,
+    
+    // // Other Items?
+    // ITEM_FLAME_ORB,
+    
+    // // Unsorted
+    // ITEM_GRIP_CLAW,
+    // ITEM_BIG_ROOT,
+    // ITEM_BINDING_BAND,
+    // ITEM_CLEAR_AMULET,
+    // ITEM_COVERT_CLOAK,
+    // ITEM_IRON_BALL,
+    // ITEM_LAGGING_TAIL,
+    // ITEM_POWER_HERB,
+    // ITEM_PROTECTIVE_PADS,
+    // ITEM_QUICK_CLAW,
+    // ITEM_RED_CARD,
+    // ITEM_RING_TARGET,
+    // ITEM_ROCKY_HELMET,
+    // ITEM_ROOM_SERVICE,
+    // ITEM_SAFETY_GOGGLES,
+    // ITEM_SCOPE_LENS,
+    // ITEM_SHED_SHELL,
+    // ITEM_SHELL_BELL,
+    // ITEM_SMOOTH_ROCK,
+    // ITEM_SNOWBALL,
+    // ITEM_STICKY_BARB,
+    // ITEM_TERRAIN_EXTENDER,
+    // ITEM_THROAT_SPRAY,
+    // ITEM_TOXIC_ORB,
+    // ITEM_UTILITY_UMBRELLA,
+    // ITEM_WEAKNESS_POLICY,
+    // ITEM_WHITE_HERB,
+    // ITEM_WIDE_LENS,
+    // ITEM_WISE_GLASSES,
+    // ITEM_ZOOM_LENS,
+    // 0xFFFF
 };
 
 u16 sCeladonDepartmentRight5F[] = {
