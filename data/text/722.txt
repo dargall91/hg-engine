@@ -152,10 +152,10 @@ It transforms itself into\nthe Pokémon it is facing.
 Passes through the foe’s\nbarrier and strikes.
 Contact with this Pokémon\nspreads this Ability.
 Boosts Attack after\nknocking out any Pokémon.
-Raises Attack when\nhit by a Dark-type move.
+Raises offenses when\nhit by a Dark-type move.
 Some move types scare\nit and boost its Speed.
 Reflects\nstatus-changing moves.
-Boosts Attack when\nhit by a Grass-type move.
+Boosts offenses when\nhit by a Grass-type move.
 Gives priority to\na status move.
 Boosts certain moves’\npower in a sandstorm.
 Inflicts damage to\nthe Pokémon on contact.
@@ -233,7 +233,7 @@ Resists damage while\nits HP is full.
 Reduces damage from\nsuper-effective attacks.
 Powers up moves that\nare super-effective.
 Boosts Attack when\nentering a battle.
-Boosts Defense when\nentering a battle.
+Boosts defenses when\nentering a battle.
 It changes type to that\nof the move it’s about to use.
 Retrieves the first thrown\nPoké Ball if it failed.
 Scatters Speed-lowering\ncotton fluff when hit.
@@ -272,7 +272,7 @@ Ups Attack if hit\nby Fire moves. Prevents burns.
 Ups stats if a hit\nmakes its HP half or less.
 Prevents status problems.\nWeakens Ghost moves.
 Raises Defense if hit\nby a Fire-type move.
-Raises Attack if hit\nby a wind-based move.
+Raises offenses if hit\nby a wind-based move.
 Ups Attack if intimidated.\nStops forced switching.
 Powers up\nRock-type moves.
 Becomes charged if hit\nby a wind-based move.
