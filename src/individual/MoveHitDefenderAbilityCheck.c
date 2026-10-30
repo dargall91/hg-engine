@@ -406,7 +406,8 @@ BOOL __attribute__((section(".init"))) MoveHitDefenderAbilityCheckInternal(struc
                 ret = TRUE;
             }
         }
-    } else if (MoldBreakerAbilityCheck(sp, sp->attack_client, sp->defence_client, ABILITY_SPICY_SPRAY)) {
+    } else if (MoldBreakerAbilityCheck(sp, sp->attack_client, sp->defence_client, ABILITY_SPICY_SPRAY)
+        || MoldBreakerAbilityCheck(sp, sp->attack_client, sp->defence_client, ABILITY_SPEWING_FLAMES)) {
         if ((sp->battlemon[sp->attack_client].hp)
             && IsAttackerOnField(sp)
             && (sp->battlemon[sp->attack_client].condition == 0)
