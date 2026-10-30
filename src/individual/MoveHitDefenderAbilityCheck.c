@@ -285,19 +285,31 @@ BOOL __attribute__((section(".init"))) MoveHitDefenderAbilityCheckInternal(struc
         }
     } else if (MoldBreakerAbilityCheck(sp, sp->attack_client, sp->defence_client, ABILITY_JUSTIFIED)) {
         if ((sp->battlemon[sp->defence_client].hp)
-            && (sp->battlemon[sp->defence_client].states[STAT_ATTACK] < 12)
             && ((sp->oneSelfFlag[sp->defence_client].physical_damage) || (sp->oneSelfFlag[sp->defence_client].special_damage))) {
             u8 movetype;
 
             movetype = GetAdjustedMoveType(sp, sp->attack_client, sp->current_move_index); // new normalize checks
 
             if (movetype == TYPE_DARK) {
-                sp->addeffect_param = MOVE_SUBSCRIPT_PTR_ATTACK_UP_1_STAGE;
-                sp->addeffect_type = SIDE_EFFECT_TYPE_ABILITY;
-                sp->state_client = sp->defence_client;
-                sp->battlerIdTemp = sp->defence_client;
-                seq_no[0] = BATTLE_SUBSCRIPT_HANDLE_ABILITY_STAT_CHANGE;
-                ret = TRUE;
+                if (sp->battlemon[sp->defence_client].attack >= sp->battlemon[sp->defence_client].spatk) {
+                    if (sp->battlemon[sp->defence_client].states[STAT_ATTACK] < 12) {
+                        sp->addeffect_param = MOVE_SUBSCRIPT_PTR_ATTACK_UP_1_STAGE;
+                        sp->addeffect_type = SIDE_EFFECT_TYPE_ABILITY;
+                        sp->state_client = sp->defence_client;
+                        sp->battlerIdTemp = sp->defence_client;
+                        seq_no[0] = BATTLE_SUBSCRIPT_HANDLE_ABILITY_STAT_CHANGE;
+                        ret = TRUE;
+                    }
+                } else {
+                    if (sp->battlemon[sp->defence_client].states[STAT_SPECIAL_ATTACK] < 12) {
+                        sp->addeffect_param = MOVE_SUBSCRIPT_PTR_SP_ATTACK_UP_1_STAGE;
+                        sp->addeffect_type = SIDE_EFFECT_TYPE_ABILITY;
+                        sp->state_client = sp->defence_client;
+                        sp->battlerIdTemp = sp->defence_client;
+                        seq_no[0] = BATTLE_SUBSCRIPT_HANDLE_ABILITY_STAT_CHANGE;
+                        ret = TRUE;
+                    }
+                }
             }
         }
     } else if (MoldBreakerAbilityCheck(sp, sp->attack_client, sp->defence_client, ABILITY_ANGER_POINT)) {

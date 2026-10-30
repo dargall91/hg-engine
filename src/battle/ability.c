@@ -108,7 +108,11 @@ int MoveCheckDamageNegatingAbilities(struct BattleStruct *sp, int attacker, int 
     // Handle Sap Sipper
     if (MoldBreakerAbilityCheck(sp, attacker, defender, ABILITY_SAP_SIPPER) == TRUE) {
         if ((movetype == TYPE_GRASS) && (attacker != defender)) {
-            scriptnum = BATTLE_SUBSCRIPT_HANDLE_SAP_SIPPER;
+            if (sp->battlemon[defender].attack >= sp->battlemon[defender].spatk) {
+                scriptnum = BATTLE_SUBSCRIPT_HANDLE_SAP_SIPPER_ATTACK;
+            } else {
+                scriptnum = BATTLE_SUBSCRIPT_HANDLE_SAP_SIPPER_SPATK;
+            }
         }
     }
 
@@ -116,7 +120,11 @@ int MoveCheckDamageNegatingAbilities(struct BattleStruct *sp, int attacker, int 
     if (MoldBreakerAbilityCheck(sp, attacker, defender, ABILITY_WIND_RIDER) == TRUE) {
         if ((IsMoveWindMove(sp->current_move_index)) && (attacker != defender)) {
             scriptnum = BATTLE_SUBSCRIPT_HANDLE_WIND_RIDER;
-            sp->addeffect_param = MOVE_SUBSCRIPT_PTR_ATTACK_UP_1_STAGE;
+            if (sp->battlemon[defender].attack >= sp->battlemon[defender].spatk) {
+                sp->addeffect_param = MOVE_SUBSCRIPT_PTR_ATTACK_UP_1_STAGE;
+            } else {
+                sp->addeffect_param = MOVE_SUBSCRIPT_PTR_SP_ATTACK_UP_1_STAGE;
+            }
             sp->addeffect_type = SIDE_EFFECT_TYPE_ABILITY;
             sp->state_client = defender;
             sp->battlerIdTemp = defender;
@@ -127,14 +135,22 @@ int MoveCheckDamageNegatingAbilities(struct BattleStruct *sp, int attacker, int 
     // Handle Lightning Rod
     if (MoldBreakerAbilityCheck(sp, attacker, defender, ABILITY_LIGHTNING_ROD) == TRUE) {
         if ((movetype == TYPE_ELECTRIC) && (attacker != defender)) {
-            scriptnum = BATTLE_SUBSCRIPT_HANDLE_LIGHTNING_ROD_RAISE_SPATK;
+            if (sp->battlemon[defender].attack >= sp->battlemon[defender].spatk) {
+                scriptnum = BATTLE_SUBSCRIPT_HANDLE_LIGHTNING_ROD_RAISE_ATTACK;
+            } else {
+                scriptnum = BATTLE_SUBSCRIPT_HANDLE_LIGHTNING_ROD_RAISE_SPATK;
+            }
         }
     }
 
     // Handle Storm Drain
     if (MoldBreakerAbilityCheck(sp, attacker, defender, ABILITY_STORM_DRAIN) == TRUE) {
         if ((movetype == TYPE_WATER) && (attacker != defender)) {
-            scriptnum = BATTLE_SUBSCRIPT_HANDLE_LIGHTNING_ROD_RAISE_SPATK;
+            if (sp->battlemon[defender].attack >= sp->battlemon[defender].spatk) {
+                scriptnum = BATTLE_SUBSCRIPT_HANDLE_LIGHTNING_ROD_RAISE_ATTACK;
+            } else {
+                scriptnum = BATTLE_SUBSCRIPT_HANDLE_LIGHTNING_ROD_RAISE_SPATK;
+            }
         }
     }
 
