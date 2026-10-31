@@ -2013,7 +2013,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .spDefense = 65,
                 .speed = 35,
             },
-            .types = { TYPE_FAIRY, TYPE_FAIRY },
+            .types = { TYPE_NORMAL, TYPE_NORMAL },
             .catchRate = 150,
             .baseExpRewardPadding = 0,
             .evYields = {
@@ -2070,7 +2070,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .spDefense = 90,
                 .speed = 60,
             },
-            .types = { TYPE_FAIRY, TYPE_FAIRY },
+            .types = { TYPE_NORMAL, TYPE_NORMAL },
             .catchRate = 25,
             .baseExpRewardPadding = 0,
             .evYields = {
@@ -2241,7 +2241,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .spDefense = 25,
                 .speed = 20,
             },
-            .types = { TYPE_NORMAL, TYPE_FAIRY },
+            .types = { TYPE_NORMAL, TYPE_NORMAL },
             .catchRate = 170,
             .baseExpRewardPadding = 0,
             .evYields = {
@@ -2298,7 +2298,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .spDefense = 60,
                 .speed = 45,
             },
-            .types = { TYPE_NORMAL, TYPE_FAIRY },
+            .types = { TYPE_NORMAL, TYPE_NORMAL },
             .catchRate = 50,
             .baseExpRewardPadding = 0,
             .evYields = {
@@ -6972,7 +6972,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .spDefense = 120,
                 .speed = 95,
             },
-            .types = { TYPE_PSYCHIC, TYPE_FAIRY },
+            .types = { TYPE_PSYCHIC, TYPE_PSYCHIC },
             .catchRate = 45,
             .baseExpRewardPadding = 0,
             .evYields = {
@@ -9879,7 +9879,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .spDefense = 55,
                 .speed = 15,
             },
-            .types = { TYPE_FAIRY, TYPE_FAIRY },
+            .types = { TYPE_NORMAL, TYPE_NORMAL },
             .catchRate = 150,
             .baseExpRewardPadding = 0,
             .evYields = {
@@ -9936,7 +9936,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .spDefense = 20,
                 .speed = 15,
             },
-            .types = { TYPE_NORMAL, TYPE_FAIRY },
+            .types = { TYPE_NORMAL, TYPE_NORMAL },
             .catchRate = 170,
             .baseExpRewardPadding = 0,
             .evYields = {
@@ -9993,7 +9993,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .spDefense = 65,
                 .speed = 20,
             },
-            .types = { TYPE_FAIRY, TYPE_FAIRY },
+            .types = { TYPE_NORMAL, TYPE_NORMAL },
             .catchRate = 190,
             .baseExpRewardPadding = 0,
             .evYields = {
@@ -10050,7 +10050,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .spDefense = 105,
                 .speed = 40,
             },
-            .types = { TYPE_FAIRY, TYPE_FLYING },
+            .types = { TYPE_NORMAL, TYPE_FLYING },
             .catchRate = 75,
             .baseExpRewardPadding = 0,
             .evYields = {
@@ -10449,7 +10449,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .spDefense = 50,
                 .speed = 40,
             },
-            .types = { TYPE_WATER, TYPE_FAIRY },
+            .types = { TYPE_WATER, TYPE_WATER },
             .catchRate = 190,
             .baseExpRewardPadding = 0,
             .evYields = {
@@ -10506,7 +10506,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .spDefense = 80,
                 .speed = 50,
             },
-            .types = { TYPE_WATER, TYPE_FAIRY },
+            .types = { TYPE_WATER, TYPE_WATER },
             .catchRate = 75,
             .baseExpRewardPadding = 0,
             .evYields = {
@@ -11931,7 +11931,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .spDefense = 40,
                 .speed = 30,
             },
-            .types = { TYPE_FAIRY, TYPE_FAIRY },
+            .types = { TYPE_NORMAL, TYPE_NORMAL },
             .catchRate = 190,
             .baseExpRewardPadding = 0,
             .evYields = {
@@ -11988,7 +11988,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .spDefense = 60,
                 .speed = 85,
             },
-            .types = { TYPE_FAIRY, TYPE_FAIRY },
+            .types = { TYPE_NORMAL, TYPE_NORMAL },
             .catchRate = 75,
             .baseExpRewardPadding = 0,
             .evYields = {
@@ -15978,7 +15978,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .spDefense = 35,
                 .speed = 40,
             },
-            .types = { TYPE_PSYCHIC, TYPE_FAIRY },
+            .types = { TYPE_PSYCHIC, TYPE_PSYCHIC },
             .catchRate = 235,
             .baseExpRewardPadding = 0,
             .evYields = {
@@ -16035,7 +16035,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .spDefense = 55,
                 .speed = 50,
             },
-            .types = { TYPE_PSYCHIC, TYPE_FAIRY },
+            .types = { TYPE_PSYCHIC, TYPE_PSYCHIC },
             .catchRate = 120,
             .baseExpRewardPadding = 0,
             .evYields = {
@@ -16092,7 +16092,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .spDefense = 115,
                 .speed = 80,
             },
-            .types = { TYPE_PSYCHIC, TYPE_FAIRY },
+            .types = { TYPE_PSYCHIC, TYPE_PSYCHIC },
             .catchRate = 45,
             .baseExpRewardPadding = 0,
             .evYields = {
@@ -17004,7 +17004,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .spDefense = 40,
                 .speed = 20,
             },
-            .types = { TYPE_NORMAL, TYPE_FAIRY },
+            .types = { TYPE_NORMAL, TYPE_NORMAL },
             .catchRate = 150,
             .baseExpRewardPadding = 0,
             .evYields = {
@@ -17289,7 +17289,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .spDefense = 65,
                 .speed = 50,
             },
-            .types = { TYPE_STEEL, TYPE_FAIRY },
+            .types = { TYPE_STEEL, TYPE_STEEL },
             .catchRate = 45,
             .baseExpRewardPadding = 0,
             .evYields = {
@@ -25041,7 +25041,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .spDefense = 90,
                 .speed = 60,
             },
-            .types = { TYPE_PSYCHIC, TYPE_FAIRY },
+            .types = { TYPE_PSYCHIC, TYPE_PSYCHIC },
             .catchRate = 145,
             .baseExpRewardPadding = 0,
             .evYields = {
@@ -26694,7 +26694,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .spDefense = 115,
                 .speed = 80,
             },
-            .types = { TYPE_FAIRY, TYPE_FLYING },
+            .types = { TYPE_NORMAL, TYPE_FLYING },
             .catchRate = 30,
             .baseExpRewardPadding = 0,
             .evYields = {
