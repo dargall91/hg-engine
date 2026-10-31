@@ -2590,6 +2590,7 @@ void LONG_CALL getEquivalentAttackAndDefense(struct BattleStruct *sp, u16 attack
             break;
         case MOVE_PHOTON_GEYSER:
         case MOVE_PSYSHIELD_BASH:
+        case MOVE_HYPER_DRILL:
             if (tempPhysicalAttack > tempSpecialAttack) {
                 *movesplit = SPLIT_PHYSICAL;
                 *equivalentAttack = rawPhysicalAttack;
@@ -2652,18 +2653,17 @@ BOOL LONG_CALL MoveIsAffectedByNormalizeVariants(int moveno)
     }
 
     switch (moveno) {
-    case MOVE_HIDDEN_POWER:
-    case MOVE_WEATHER_BALL:
-    case MOVE_NATURAL_GIFT:
-    case MOVE_JUDGMENT:
-    case MOVE_TECHNO_BLAST:
-    case MOVE_MULTI_ATTACK:
-    case MOVE_TERRAIN_PULSE:
-        return FALSE;
-        break;
-    default:
-        return TRUE;
-        break;
+        case MOVE_WEATHER_BALL:
+        case MOVE_NATURAL_GIFT:
+        case MOVE_JUDGMENT:
+        case MOVE_TECHNO_BLAST:
+        case MOVE_MULTI_ATTACK:
+        case MOVE_TERRAIN_PULSE:
+            return FALSE;
+            break;
+        default:
+            return TRUE;
+            break;
     }
 }
 
@@ -3283,15 +3283,15 @@ int LONG_CALL GetDynamicMoveType(struct BattleSystem *bsys, struct BattleStruct 
             break;
         }
         break;
-    case MOVE_HIDDEN_POWER:
-        type = (ctx->battlemon[battlerId].hp_iv & 1) | ((ctx->battlemon[battlerId].atk_iv & 1) << 1) | ((ctx->battlemon[battlerId].def_iv & 1) << 2) | ((ctx->battlemon[battlerId].spe_iv & 1) << 3) | ((ctx->battlemon[battlerId].spatk_iv & 1) << 4) | ((ctx->battlemon[battlerId].spdef_iv & 1) << 5);
+    // case MOVE_HIDDEN_POWER:
+    //     type = (ctx->battlemon[battlerId].hp_iv & 1) | ((ctx->battlemon[battlerId].atk_iv & 1) << 1) | ((ctx->battlemon[battlerId].def_iv & 1) << 2) | ((ctx->battlemon[battlerId].spe_iv & 1) << 3) | ((ctx->battlemon[battlerId].spatk_iv & 1) << 4) | ((ctx->battlemon[battlerId].spdef_iv & 1) << 5);
 
-        type = (type * 15 / 63) + 1;
+    //     type = (type * 15 / 63) + 1;
 
-        if (type >= TYPE_MYSTERY) {
-            type++;
-        }
-        break;
+    //     if (type >= TYPE_MYSTERY) {
+    //         type++;
+    //     }
+    //     break;
     case MOVE_WEATHER_BALL:
         weather = GetBattlerWeather(bsys, ctx, battlerId);
         if (weather & FIELD_CONDITION_WEATHER) {

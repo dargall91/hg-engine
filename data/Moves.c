@@ -6407,12 +6407,12 @@ const MoveSourceEntry sMoveSource[NUM_OF_MOVES + 1] = {
             .fullName = "Hidden Power",
         },
         .data = {
-            .effect = MOVE_EFFECT_RANDOM_TYPE_BASED_ON_IVS,
+            .effect = MOVE_EFFECT_ALWAYS_CRITICAL,
             .split = SPLIT_SPECIAL,
-            .power = 60,
-            .type = TYPE_NORMAL,
+            .power = 80,
+            .type = TYPE_PSYCHIC,
             .accuracy = 100,
-            .pp = 15,
+            .pp = 10,
             .effectChance = 0,
         },
         .battle = {
@@ -24055,7 +24055,7 @@ const MoveSourceEntry sMoveSource[NUM_OF_MOVES + 1] = {
             .appeal = 0,
             .contestType = CONTEST_COOL,
         },
-        .description = "The user spins at high\\nspeed to pierce the\\ntarget. This attack can\\nhit through a move such\\nas Protect or Detect.",
+        .description = "It can use Attack\\nor Sp. Atk,\\nwhichever is higher,\\nand can hit through\\nProtect and Detect.",
     },
 
     [MOVE_TWIN_BEAM] = {

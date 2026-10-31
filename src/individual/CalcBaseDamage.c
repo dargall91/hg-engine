@@ -369,9 +369,9 @@ int UNUSED CalcBaseDamageInternal(struct BattleSystem *bw, struct BattleStruct *
     case MOVE_ECHOED_VOICE:
         // TODO
         break;
-    case MOVE_HIDDEN_POWER:
-        movepower = 60;
-        break;
+    // case MOVE_HIDDEN_POWER:
+    //     movepower = 60;
+    //     break;
     case MOVE_MAGNITUDE:
         movepower = damage_power;
         break;
