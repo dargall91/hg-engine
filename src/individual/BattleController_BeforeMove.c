@@ -4416,10 +4416,7 @@ BOOL BattleController_CheckMoveFailures4_SingleTarget(struct BattleSystem *bsys 
     }
     case MOVE_RAIN_DANCE: {
         if ((ctx->field_condition & FIELD_CONDITION_RAIN_ALL)
-            || (ctx->field_condition & FIELD_CONDITION_SUN_PERMANENT)
-            || (ctx->field_condition & FIELD_CONDITION_SANDSTORM_PERMANENT)
-            || (ctx->field_condition & FIELD_CONDITION_HAIL_PERMANENT)
-            || (ctx->field_condition & FIELD_CONDITION_SNOW_PERMANENT)) {
+            || (ctx->field_condition & FIELD_CONDITION_EXTREMELY_HARSH_SUNLIGHT)) {
             butItFailedFlag = TRUE;
         }
         if ((ctx->field_condition & FIELD_CONDITION_EXTREMELY_HARSH_SUNLIGHT) || (ctx->field_condition & FIELD_CONDITION_HEAVY_RAIN) || (ctx->field_condition & FIELD_CONDITION_STRONG_WINDS)) {
@@ -4434,11 +4431,8 @@ BOOL BattleController_CheckMoveFailures4_SingleTarget(struct BattleSystem *bsys 
         break;
     }
     case MOVE_SUNNY_DAY: {
-        if ((ctx->field_condition & FIELD_CONDITION_RAIN_PERMANENT)
-            || (ctx->field_condition & FIELD_CONDITION_SUN_ALL)
-            || (ctx->field_condition & FIELD_CONDITION_SANDSTORM_PERMANENT)
-            || (ctx->field_condition & FIELD_CONDITION_HAIL_PERMANENT)
-            || (ctx->field_condition & FIELD_CONDITION_SNOW_PERMANENT)) {
+        if ((ctx->field_condition & FIELD_CONDITION_HEAVY_RAIN)
+            || (ctx->field_condition & FIELD_CONDITION_SUN_ALL)) {
             butItFailedFlag = TRUE;
         }
         if ((ctx->field_condition & FIELD_CONDITION_EXTREMELY_HARSH_SUNLIGHT) || (ctx->field_condition & FIELD_CONDITION_HEAVY_RAIN) || (ctx->field_condition & FIELD_CONDITION_STRONG_WINDS)) {
@@ -4453,11 +4447,9 @@ BOOL BattleController_CheckMoveFailures4_SingleTarget(struct BattleSystem *bsys 
         break;
     }
     case MOVE_SANDSTORM: {
-        if ((ctx->field_condition & FIELD_CONDITION_RAIN_PERMANENT)
-            || (ctx->field_condition & FIELD_CONDITION_SUN_PERMANENT)
-            || (ctx->field_condition & FIELD_CONDITION_SANDSTORM_ALL)
-            || (ctx->field_condition & FIELD_CONDITION_HAIL_PERMANENT)
-            || (ctx->field_condition & FIELD_CONDITION_SNOW_PERMANENT)) {
+        if ((ctx->field_condition & FIELD_CONDITION_HEAVY_RAIN)
+            || (ctx->field_condition & FIELD_CONDITION_EXTREMELY_HARSH_SUNLIGHT)
+            || (ctx->field_condition & FIELD_CONDITION_SANDSTORM_ALL)) {
             butItFailedFlag = TRUE;
         }
         if ((ctx->field_condition & FIELD_CONDITION_EXTREMELY_HARSH_SUNLIGHT) || (ctx->field_condition & FIELD_CONDITION_HEAVY_RAIN) || (ctx->field_condition & FIELD_CONDITION_STRONG_WINDS)) {
@@ -4472,11 +4464,9 @@ BOOL BattleController_CheckMoveFailures4_SingleTarget(struct BattleSystem *bsys 
         break;
     }
     case MOVE_HAIL: {
-        if ((ctx->field_condition & FIELD_CONDITION_RAIN_PERMANENT)
-            || (ctx->field_condition & FIELD_CONDITION_SUN_PERMANENT)
-            || (ctx->field_condition & FIELD_CONDITION_SANDSTORM_PERMANENT)
-            || (ctx->field_condition & FIELD_CONDITION_HAIL_ALL)
-            || (ctx->field_condition & FIELD_CONDITION_SNOW_PERMANENT)) {
+        if ((ctx->field_condition & FIELD_CONDITION_HEAVY_RAIN)
+            || (ctx->field_condition & FIELD_CONDITION_EXTREMELY_HARSH_SUNLIGHT)
+            || (ctx->field_condition & FIELD_CONDITION_HAIL_ALL)) {
             butItFailedFlag = TRUE;
         }
         if ((ctx->field_condition & FIELD_CONDITION_EXTREMELY_HARSH_SUNLIGHT) || (ctx->field_condition & FIELD_CONDITION_HEAVY_RAIN) || (ctx->field_condition & FIELD_CONDITION_STRONG_WINDS)) {
