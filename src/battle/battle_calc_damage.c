@@ -583,8 +583,14 @@ void CalcDamageOverall(void *bw, struct BattleStruct *sp)
     debug_printf("[CalcBaseDamage] damage: %d\n", damage);
 #endif
 
-    // 6.8 Burn Modifier
+    // 6.8.1 Self-Destruct/Explosion Halving Defense
+    if (moveno == MOVE_SELF_DESTRUCT || moveno == MOVE_EXPLOSION) {
+        // Doubling damage has the same result as halving defense, but it's
+        // easier to modify than defense because a variable is already defined
+        damage *= 2;
+    }
 
+    // 6.8.2 Burn Modifier
     if (movesplit == SPLIT_PHYSICAL) {
         // burns halve physical damage.  this is ignored by guts and facade (as of gen 6)
         if ((sp->battlemon[attacker].condition & STATUS_BURN) && (attackerAbility != ABILITY_GUTS) && (moveno != MOVE_FACADE)) {
