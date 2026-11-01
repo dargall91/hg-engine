@@ -24946,7 +24946,34 @@ const MoveSourceEntry sMoveSource[NUM_OF_MOVES + 1] = {
             .appeal = 0,
             .contestType = CONTEST_BEAUTY,
         },
-        .description = "The user attacks the\\nfoe with a pulsing\\nblast of fire.\\nIt may also burn\\nthe foe.",
+        .description = "The user attacks the\\nfoe with a pulsing\\nstream of fire.\\nIt may also burn\\nthe foe.",
+    },
+
+    [MOVE_INNER_POWER] = {
+        .names = {
+            .name = "Inner Power",
+            .capsName = "INNER POWER",
+            .fullName = "Inner Power",
+        },
+        .data = {
+            .effect = MOVE_EFFECT_HIT,
+            .split = SPLIT_SPECIAL,
+            .power = 100,
+            .type = TYPE_NORMAL,
+            .accuracy = 100,
+            .pp = 10,
+            .effectChance = 10,
+        },
+        .battle = {
+            .target = RANGE_SINGLE_TARGET,
+            .priority = 0,
+            .flags = FLAG_MIRROR_MOVE | FLAG_PROTECT,
+        },
+        .contest = {
+            .appeal = 0,
+            .contestType = CONTEST_SMART,
+        },
+        .description = "It uses Attack or\\nSp. Atk, whichever\\nis higher, and varies\\nin type with the\\nuser.",
     },
 
     [NUM_OF_MOVES] = {

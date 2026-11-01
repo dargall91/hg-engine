@@ -5,7 +5,7 @@
 
 .create "build/move/move_anim/0_923", 0
 
-a010_053:
+a010_923:
     initspriteresource
     loadspriteresource 0
     loadspriteresource 1

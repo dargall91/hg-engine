@@ -2591,6 +2591,7 @@ void LONG_CALL getEquivalentAttackAndDefense(struct BattleStruct *sp, u16 attack
         case MOVE_PHOTON_GEYSER:
         case MOVE_PSYSHIELD_BASH:
         case MOVE_HYPER_DRILL:
+        case MOVE_INNER_POWER:
             if (tempPhysicalAttack > tempSpecialAttack) {
                 *movesplit = SPLIT_PHYSICAL;
                 *equivalentAttack = rawPhysicalAttack;
@@ -3413,19 +3414,19 @@ int LONG_CALL GetDynamicMoveType(struct BattleSystem *bsys, struct BattleStruct 
     case MOVE_AURA_WHEEL:
         if (species == SPECIES_MORPEKO) {
             switch (form) {
-            // SPECIES_MORPEKO
-            case 0:
-                type = TYPE_ELECTRIC;
-                break;
-            // SPECIES_MORPEKO_HANGRY
-            case 1:
-                type = TYPE_DARK;
-                break;
+                // SPECIES_MORPEKO
+                case 0:
+                    type = TYPE_ELECTRIC;
+                    break;
+                // SPECIES_MORPEKO_HANGRY
+                case 1:
+                    type = TYPE_DARK;
+                    break;
 
-            default:
-                // Aura Wheel can only be successfully used by Morpeko (or a Pokémon that has transformed into Morpeko). This line does not prevent the move from being used!!!
-                type = TYPE_TYPELESS;
-                break;
+                default:
+                    // Aura Wheel can only be successfully used by Morpeko (or a Pokémon that has transformed into Morpeko). This line does not prevent the move from being used!!!
+                    type = TYPE_TYPELESS;
+                    break;
             }
         } else {
             // Aura Wheel can only be successfully used by Morpeko (or a Pokémon that has transformed into Morpeko). This line does not prevent the move from being used!!!
@@ -3436,20 +3437,20 @@ int LONG_CALL GetDynamicMoveType(struct BattleSystem *bsys, struct BattleStruct 
         type = TYPE_NORMAL; // TODO electrify
         if (ctx->terrainOverlay.numberOfTurnsLeft > 0 && IsClientGrounded(ctx, battlerId)) {
             switch (ctx->terrainOverlay.type) {
-            case GRASSY_TERRAIN:
-                type = TYPE_GRASS;
-                break;
-            case ELECTRIC_TERRAIN:
-                type = TYPE_ELECTRIC;
-                break;
-            case MISTY_TERRAIN:
-                type = TYPE_FAIRY;
-                break;
-            case PSYCHIC_TERRAIN:
-                type = TYPE_PSYCHIC;
-                break;
-            default:
-                break;
+                case GRASSY_TERRAIN:
+                    type = TYPE_GRASS;
+                    break;
+                case ELECTRIC_TERRAIN:
+                    type = TYPE_ELECTRIC;
+                    break;
+                case MISTY_TERRAIN:
+                    type = TYPE_FAIRY;
+                    break;
+                case PSYCHIC_TERRAIN:
+                    type = TYPE_PSYCHIC;
+                    break;
+                default:
+                    break;
             }
         }
         break;
@@ -3492,22 +3493,22 @@ int LONG_CALL GetDynamicMoveType(struct BattleSystem *bsys, struct BattleStruct 
     case MOVE_RAGING_BULL:
         if (species == SPECIES_TAUROS) {
             switch (form) {
-            // SPECIES_TAUROS_COMBAT
-            case 1:
-                type = TYPE_FIGHTING;
-                break;
-            // SPECIES_TAUROS_BLAZE
-            case 2:
-                type = TYPE_FIRE;
-                break;
-            // SPECIES_TAUROS_AQUA
-            case 3:
-                type = TYPE_WATER;
-                break;
+                // SPECIES_TAUROS_COMBAT
+                case 1:
+                    type = TYPE_FIGHTING;
+                    break;
+                // SPECIES_TAUROS_BLAZE
+                case 2:
+                    type = TYPE_FIRE;
+                    break;
+                // SPECIES_TAUROS_AQUA
+                case 3:
+                    type = TYPE_WATER;
+                    break;
 
-            default:
-                type = TYPE_NORMAL;
-                break;
+                default:
+                    type = TYPE_NORMAL;
+                    break;
             }
         } else {
             type = TYPE_NORMAL;
@@ -3516,29 +3517,40 @@ int LONG_CALL GetDynamicMoveType(struct BattleSystem *bsys, struct BattleStruct 
     case MOVE_IVY_CUDGEL:
         if (species == SPECIES_OGERPON) {
             switch (form) {
-            // SPECIES_OGERPON
-            case 0:
-                type = TYPE_GRASS;
-                break;
-            // SPECIES_OGERPON_WELLSPRING_MASK
-            case 1:
-                type = TYPE_WATER;
-                break;
-            // SPECIES_OGERPON_HEARTHFLAME_MASK
-            case 2:
-                type = TYPE_FIRE;
-                break;
-            // SPECIES_OGERPON_CORNERSTONE_MASK
-            case 3:
-                type = TYPE_ROCK;
-                break;
+                // SPECIES_OGERPON
+                case 0:
+                    type = TYPE_GRASS;
+                    break;
+                // SPECIES_OGERPON_WELLSPRING_MASK
+                case 1:
+                    type = TYPE_WATER;
+                    break;
+                // SPECIES_OGERPON_HEARTHFLAME_MASK
+                case 2:
+                    type = TYPE_FIRE;
+                    break;
+                // SPECIES_OGERPON_CORNERSTONE_MASK
+                case 3:
+                    type = TYPE_ROCK;
+                    break;
 
-            default:
-                type = TYPE_GRASS;
-                break;
+                default:
+                    type = TYPE_GRASS;
+                    break;
             }
         } else {
             type = TYPE_GRASS;
+        }
+        break;
+    case MOVE_INNER_POWER:
+        if (ctx->battlemon[battlerId].type2 != TYPE_TYPELESS) {
+            type = ctx->battlemon[battlerId].type2;
+        } else if (ctx->battlemon[battlerId].type1 != TYPE_TYPELESS) {
+            type = ctx->battlemon[battlerId].type1;
+        } else if (ctx->battlemon[battlerId].type3 != TYPE_TYPELESS) {
+            type = ctx->battlemon[battlerId].type3;
+        } else {
+            type = TYPE_TYPELESS;
         }
         break;
     default:
