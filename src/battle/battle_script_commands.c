@@ -1824,6 +1824,7 @@ u16 SleepTalkBanList[] = {
     MOVE_SKETCH,
     MOVE_STRUGGLE,
     MOVE_UPROAR,
+    MOVE_REST
 };
 
 /**
