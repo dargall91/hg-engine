@@ -60,6 +60,24 @@ void randomize(int arr[], int n)
 extern u32 gLastPokemonLevelForMoneyCalc;
 
 /**
+ *  @brief Gets the highest level of all Pokemon in the player's party
+ *
+ *  @param bp battle param
+ */
+u16 GetPlayerPartyHighestLevel(struct BATTLE_PARAM *bp)
+{
+    u16 highestLevel = 1;
+    for (int i = 0; i < bp->poke_party[0]->count; i++) {
+        u16 level = GetMonData(&(bp->poke_party[0]->members[i]), MON_DATA_LEVEL, NULL);
+        if (level > highestLevel) {
+            highestLevel = level;
+        }
+    }
+
+    return highestLevel;
+}
+
+/**
  *  @brief create the trainer Party from the trainer data file and trainer party file
  *
  *  @param bp battle param
@@ -103,6 +121,8 @@ void MakeTrainerPokemonParty(struct BATTLE_PARAM *bp, int num, int heapID)
     u16 *nickname = sys_AllocMemory(heapID, 11 * sizeof(u16));
     u8 form_no = 0, abilityslot = 0, nature = 0, ballseal = 0, shinylock = 0, status = 0;
     u32 additionalflags = 0;
+    u16 playerPartyHighestLevel = GetPlayerPartyHighestLevel(bp);
+    gLastPokemonLevelForMoneyCalc = 0;
 
     int partyOrder[pokecount];
     if (randomorder_flag) {
@@ -142,7 +162,6 @@ void MakeTrainerPokemonParty(struct BATTLE_PARAM *bp, int num, int heapID)
 
         // level field
         level = buf[offset] | (buf[offset + 1] << 8);
-        gLastPokemonLevelForMoneyCalc = level; // ends up being the last level at the end of the loop that we use for the money calc loop default case
         offset += 2;
 
         // species field
@@ -267,6 +286,41 @@ void MakeTrainerPokemonParty(struct BATTLE_PARAM *bp, int num, int heapID)
                     offset += 2;
                 }
             }
+
+            // Level scaling
+            if (additionalflags & TRAINER_DATA_EXTRA_TYPE_LEVEL_SCALING) {
+                if (additionalflags & TRAINER_DATA_EXTRA_TYPE_LEVEL_SCALING_0 && playerPartyHighestLevel > level) {
+                    level = playerPartyHighestLevel;
+                }
+                else if (additionalflags & TRAINER_DATA_EXTRA_TYPE_LEVEL_SCALING_1 && (playerPartyHighestLevel + 1) > level) {
+                    level = playerPartyHighestLevel + 1;
+                }
+                else if (additionalflags & TRAINER_DATA_EXTRA_TYPE_LEVEL_SCALING_2 && (playerPartyHighestLevel + 2) > level) {
+                    level = playerPartyHighestLevel + 2;
+                }
+                else if (additionalflags & TRAINER_DATA_EXTRA_TYPE_LEVEL_SCALING_MINUS_1 && (playerPartyHighestLevel - 1) > level) {
+                    level = playerPartyHighestLevel - 1;
+                }
+                else if (additionalflags & TRAINER_DATA_EXTRA_TYPE_LEVEL_SCALING_MINUS_2 && (playerPartyHighestLevel - 2) > level) {
+                    level = playerPartyHighestLevel - 2;
+                }
+
+                if (level > 100) {
+                    level = 100;
+                }
+            }
+            else {
+                if ((playerPartyHighestLevel - 3) > level) {
+                  level = playerPartyHighestLevel - 3;
+                }
+            }
+        }
+
+        // Repurposed this var to actually be the highest level in the trainer's party rather than the last
+        // Keeping the name the same because it's referenced in other files, including battle_hooks.s, and
+        // and I don't want to cause conflicts with source repo by renaming
+        if (level > gLastPokemonLevelForMoneyCalc) {
+            gLastPokemonLevelForMoneyCalc = level;
         }
 
         // ball seal field
@@ -380,7 +434,9 @@ void MakeTrainerPokemonParty(struct BATTLE_PARAM *bp, int num, int heapID)
             }
             if (additionalflags & TRAINER_DATA_EXTRA_TYPE_PP_COUNTS) {
                 for (j = 0; j < 4; j++) {
-                    SetMonData(mons[i], MON_DATA_MOVE1PP + j, &ppcounts[j]);
+                    if (ppcounts[j] > 0) {
+                        SetMonData(mons[i], MON_DATA_MOVE1PP + j, &ppcounts[j]);
+                    }                    
                 }
             }
             if (additionalflags & TRAINER_DATA_EXTRA_TYPE_NICKNAME) {

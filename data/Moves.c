@@ -8517,7 +8517,7 @@ const MoveSourceEntry sMoveSource[NUM_OF_MOVES + 1] = {
             .split = SPLIT_SPECIAL,
             .power = 130,
             .type = TYPE_FIRE,
-            .accuracy = 90,
+            .accuracy = 100,
             .pp = 5,
             .effectChance = 100,
         },
@@ -11730,7 +11730,7 @@ const MoveSourceEntry sMoveSource[NUM_OF_MOVES + 1] = {
             .split = SPLIT_SPECIAL,
             .power = 130,
             .type = TYPE_DRAGON,
-            .accuracy = 90,
+            .accuracy = 100,
             .pp = 5,
             .effectChance = 100,
         },
@@ -11811,7 +11811,7 @@ const MoveSourceEntry sMoveSource[NUM_OF_MOVES + 1] = {
             .split = SPLIT_SPECIAL,
             .power = 130,
             .type = TYPE_GRASS,
-            .accuracy = 90,
+            .accuracy = 100,
             .pp = 5,
             .effectChance = 100,
         },
@@ -24962,7 +24962,7 @@ const MoveSourceEntry sMoveSource[NUM_OF_MOVES + 1] = {
             .type = TYPE_NORMAL,
             .accuracy = 100,
             .pp = 10,
-            .effectChance = 10,
+            .effectChance = 0,
         },
         .battle = {
             .target = RANGE_SINGLE_TARGET,
@@ -24974,6 +24974,33 @@ const MoveSourceEntry sMoveSource[NUM_OF_MOVES + 1] = {
             .contestType = CONTEST_SMART,
         },
         .description = "It uses Attack or\\nSp. Atk, whichever\\nis higher, and varies\\nin type with the\\nuser.",
+    },
+
+    [MOVE_AERIAL_ASSAULT] = {
+        .names = {
+            .name = "Aerial Assault",
+            .capsName = "AERIAL ASSAULT",
+            .fullName = "Aerial Assault",
+        },
+        .data = {
+            .effect = MOVE_EFFECT_HIT,
+            .split = SPLIT_PHYSICAL,
+            .power = 90,
+            .type = TYPE_FLYING,
+            .accuracy = 100,
+            .pp = 10,
+            .effectChance = 0,
+        },
+        .battle = {
+            .target = RANGE_SINGLE_TARGET,
+            .priority = 0,
+            .flags = FLAG_KEEP_HP_BAR | FLAG_MIRROR_MOVE | FLAG_PROTECT | FLAG_CONTACT,
+        },
+        .contest = {
+            .appeal = APPEAL_BASIC,
+            .contestType = CONTEST_COOL,
+        },
+        .description = "The user attacks by\\ndropping out of the sky\\nat high speed.\\n\\n",
     },
 
     [NUM_OF_MOVES] = {

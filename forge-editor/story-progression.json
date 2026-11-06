@@ -1,0 +1,294 @@
+[
+  {
+    "name": "Cherrygrove City",
+    "order": 0
+  },
+  {
+    "name": "Route 30",
+    "order": 1
+  },
+  {
+    "name": "Route 31",
+    "order": 2
+  },
+  {
+    "name": "Sprout Tower",
+    "order": 3
+  },
+  {
+    "name": "Violet Gym",
+    "order": 4
+  },
+  {
+    "name": "Route 32",
+    "order": 5
+  },
+  {
+    "name": "Union Cave (Pre-Surf)",
+    "order": 6
+  },
+  {
+    "name": "Route 33",
+    "order": 7
+  },
+  {
+    "name": "Slowpoke Well",
+    "order": 8
+  },
+  {
+    "name": "Azalea Town",
+    "order": 9
+  },
+  {
+    "name": "Azalea Gym",
+    "order": 10
+  },
+  {
+    "name": "Route 34 (Pre-Surf)",
+    "order": 11
+  },
+  {
+    "name": "Goldenrod City",
+    "order": 12
+  },
+  {
+    "name": "Route 35",
+    "order": 13
+  },
+  {
+    "name": "National Park",
+    "order": 14
+  },
+  {
+    "name": "Route 36",
+    "order": 15
+  },
+  {
+    "name": "Goldenrod Gym",
+    "order": 16
+  },
+  {
+    "name": "Route 37",
+    "order": 17
+  },
+  {
+    "name": "Burned Tower",
+    "order": 18
+  },
+  {
+    "name": "Ekruteak City",
+    "order": 19
+  },
+  {
+    "name": "Route 38",
+    "order": 20
+  },
+  {
+    "name": "Route 39",
+    "order": 21
+  },
+  {
+    "name": "Mt. Mortar (Pre-Waterfall)",
+    "order": 22
+  },
+  {
+    "name": "Route 46",
+    "order": 23
+  },
+  {
+    "name": "Ekruteak Gym",
+    "order": 24
+  },
+  {
+    "name": "Union Cave (Surf Required)",
+    "order": 25
+  },
+  {
+    "name": "Ruins of Alph",
+    "order": 26
+  },
+  {
+    "name": "Route 34 (Surf Required)",
+    "order": 27
+  },
+  {
+    "name": "Olivine Lighthouse",
+    "order": 28
+  },
+  {
+    "name": "Route 40",
+    "order": 29
+  },
+  {
+    "name": "Route 41",
+    "order": 30
+  },
+  {
+    "name": "Cianwood City",
+    "order": 31
+  },
+  {
+    "name": "Cianwood Gym",
+    "order": 32
+  },
+  {
+    "name": "Route 47",
+    "order": 33
+  },
+  {
+    "name": "Olivine Gym",
+    "order": 34
+  },
+  {
+    "name": "Route 42",
+    "order": 35
+  },
+  {
+    "name": "Route 43",
+    "order": 36
+  },
+  {
+    "name": "Lake of Rage",
+    "order": 37
+  },
+  {
+    "name": "Team Rocket HQ",
+    "order": 38
+  },
+  {
+    "name": "Mahogany Gym",
+    "order": 39
+  },
+  {
+    "name": "Route 44",
+    "order": 40
+  },
+  {
+    "name": "Route 45",
+    "order": 41
+  },
+  {
+    "name": "Radio Tower",
+    "order": 42
+  },
+  {
+    "name": "Rematch 1 (Pre-Kanto)",
+    "order": 43
+  },
+  {
+    "name": "Blackthorn Gym",
+    "order": 44
+  },
+  {
+    "name": "Dragon's Den",
+    "order": 45
+  },
+  {
+    "name": "Mt. Mortar (Waterfall Required)",
+    "order": 46
+  },
+  {
+    "name": "Bell Tower",
+    "order": 47
+  },
+  {
+    "name": "Route 27",
+    "order": 48
+  },
+  {
+    "name": "Route 26",
+    "order": 49
+  },
+  {
+    "name": "Rematch 1 (Kanto, Pre-Indigo Plateau)",
+    "order": 50
+  },
+  {
+    "name": "Victory Road",
+    "order": 51
+  },
+  {
+    "name": "Indigo Plateau",
+    "order": 52
+  },
+  {
+    "name": "Kanto",
+    "order": 53
+  },
+  {
+    "name": "Rematch 1 (Kanto)",
+    "order": 54
+  },
+  {
+    "name": "Rematch 2",
+    "order": 55
+  },
+  {
+    "name": "Mt. Moon",
+    "order": 56
+  },
+  {
+    "name": "Pewter Gym",
+    "order": 57
+  },
+  {
+    "name": "Cerulean Gym",
+    "order": 58
+  },
+  {
+    "name": "Vermilion Gym",
+    "order": 59
+  },
+  {
+    "name": "Celadon Gym",
+    "order": 60
+  },
+  {
+    "name": "Fuschia Gym",
+    "order": 61
+  },
+  {
+    "name": "Saffron Gym",
+    "order": 62
+  },
+  {
+    "name": "Cinnabar Gym",
+    "order": 63
+  },
+  {
+    "name": "Viridian Gym",
+    "order": 64
+  },
+  {
+    "name": "Rematch 3",
+    "order": 65
+  },
+  {
+    "name": "Giovanni",
+    "order": 66
+  },
+  {
+    "name": "Gym Leader Rematch",
+    "order": 67
+  },
+  {
+    "name": "Dragon's Den (Multi-Battle)",
+    "order": 68
+  },
+  {
+    "name": "Indigo Plateau (Rematch)",
+    "order": 69
+  },
+  {
+    "name": "Mt. Silver",
+    "order": 70
+  },
+  {
+    "name": "Placeholder Trainer (Non-Generic)",
+    "order": 71
+  },
+  {
+    "name": "Battle Frontier",
+    "order": 72
+  }
+]

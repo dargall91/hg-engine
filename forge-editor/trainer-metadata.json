@@ -1,0 +1,3186 @@
+[
+  {
+    "id": 0,
+    "storyProgression": null
+  },
+  {
+    "id": 1,
+    "storyProgression": "Azalea Town"
+  },
+  {
+    "id": 2,
+    "storyProgression": "Cherrygrove City"
+  },
+  {
+    "id": 3,
+    "storyProgression": "Cherrygrove City"
+  },
+  {
+    "id": 4,
+    "rematchOrder": 0,
+    "storyProgression": "Route 31"
+  },
+  {
+    "id": 5,
+    "storyProgression": "Goldenrod Gym"
+  },
+  {
+    "id": 6,
+    "storyProgression": "Route 34 (Pre-Surf)"
+  },
+  {
+    "id": 7,
+    "rematchOrder": 0,
+    "storyProgression": "Route 35"
+  },
+  {
+    "id": 8,
+    "rematchOrder": 0,
+    "storyProgression": "Route 30"
+  },
+  {
+    "id": 9,
+    "storyProgression": "Route 40"
+  },
+  {
+    "id": 10,
+    "storyProgression": "Azalea Gym"
+  },
+  {
+    "id": 11,
+    "storyProgression": null
+  },
+  {
+    "id": 12,
+    "storyProgression": "Slowpoke Well"
+  },
+  {
+    "id": 13,
+    "storyProgression": "Slowpoke Well"
+  },
+  {
+    "id": 14,
+    "storyProgression": "Radio Tower"
+  },
+  {
+    "id": 15,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 16,
+    "storyProgression": "Route 40"
+  },
+  {
+    "id": 17,
+    "rematchOrder": 0,
+    "storyProgression": "Route 45"
+  },
+  {
+    "id": 18,
+    "storyProgression": "Route 32"
+  },
+  {
+    "id": 19,
+    "storyProgression": null
+  },
+  {
+    "id": 20,
+    "rematchOrder": 0,
+    "storyProgression": "Violet Gym"
+  },
+  {
+    "id": 21,
+    "rematchOrder": 0,
+    "storyProgression": "Azalea Gym"
+  },
+  {
+    "id": 22,
+    "storyProgression": "Goldenrod Gym"
+  },
+  {
+    "id": 23,
+    "storyProgression": "Union Cave (Pre-Surf)"
+  },
+  {
+    "id": 24,
+    "rematchOrder": 0,
+    "storyProgression": "Route 36"
+  },
+  {
+    "id": 25,
+    "storyProgression": "Union Cave (Pre-Surf)"
+  },
+  {
+    "id": 26,
+    "storyProgression": "Route 32"
+  },
+  {
+    "id": 27,
+    "rematchOrder": 0,
+    "storyProgression": "Route 32"
+  },
+  {
+    "id": 28,
+    "storyProgression": "Route 26"
+  },
+  {
+    "id": 29,
+    "storyProgression": "Violet Gym"
+  },
+  {
+    "id": 30,
+    "rematchOrder": 0,
+    "storyProgression": "Goldenrod Gym"
+  },
+  {
+    "id": 31,
+    "rematchOrder": 0,
+    "storyProgression": "Ekruteak Gym"
+  },
+  {
+    "id": 32,
+    "rematchOrder": 0,
+    "storyProgression": "Mahogany Gym"
+  },
+  {
+    "id": 33,
+    "rematchOrder": 0,
+    "storyProgression": "Olivine Gym"
+  },
+  {
+    "id": 34,
+    "rematchOrder": 0,
+    "storyProgression": "Cianwood Gym"
+  },
+  {
+    "id": 35,
+    "rematchOrder": 0,
+    "storyProgression": "Blackthorn Gym"
+  },
+  {
+    "id": 36,
+    "storyProgression": "Route 26"
+  },
+  {
+    "id": 37,
+    "storyProgression": "Olivine Lighthouse"
+  },
+  {
+    "id": 38,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 39,
+    "storyProgression": "Route 39"
+  },
+  {
+    "id": 40,
+    "storyProgression": null
+  },
+  {
+    "id": 41,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 42,
+    "storyProgression": "Ruins of Alph"
+  },
+  {
+    "id": 43,
+    "storyProgression": "Sprout Tower"
+  },
+  {
+    "id": 44,
+    "rematchOrder": 0,
+    "storyProgression": "Route 39"
+  },
+  {
+    "id": 45,
+    "storyProgression": "Route 39"
+  },
+  {
+    "id": 46,
+    "storyProgression": "Ekruteak Gym"
+  },
+  {
+    "id": 47,
+    "storyProgression": "Route 30"
+  },
+  {
+    "id": 48,
+    "rematchOrder": 0,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 49,
+    "storyProgression": "Route 32"
+  },
+  {
+    "id": 50,
+    "storyProgression": "Violet Gym"
+  },
+  {
+    "id": 51,
+    "storyProgression": "Sprout Tower"
+  },
+  {
+    "id": 52,
+    "storyProgression": "Sprout Tower"
+  },
+  {
+    "id": 53,
+    "storyProgression": "Sprout Tower"
+  },
+  {
+    "id": 54,
+    "storyProgression": "Sprout Tower"
+  },
+  {
+    "id": 55,
+    "storyProgression": "Sprout Tower"
+  },
+  {
+    "id": 56,
+    "storyProgression": "Route 32"
+  },
+  {
+    "id": 57,
+    "rematchOrder": 0,
+    "storyProgression": "Route 32"
+  },
+  {
+    "id": 58,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 59,
+    "rematchOrder": 0,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 60,
+    "storyProgression": "Route 32"
+  },
+  {
+    "id": 61,
+    "rematchOrder": 0,
+    "storyProgression": "Route 33"
+  },
+  {
+    "id": 62,
+    "storyProgression": "Route 34 (Pre-Surf)"
+  },
+  {
+    "id": 63,
+    "storyProgression": null
+  },
+  {
+    "id": 64,
+    "rematchOrder": 0,
+    "storyProgression": "Route 34 (Pre-Surf)"
+  },
+  {
+    "id": 65,
+    "rematchOrder": 0,
+    "storyProgression": "Route 34 (Pre-Surf)"
+  },
+  {
+    "id": 66,
+    "rematchOrder": 0,
+    "storyProgression": "Route 34 (Pre-Surf)"
+  },
+  {
+    "id": 67,
+    "storyProgression": "Azalea Gym"
+  },
+  {
+    "id": 68,
+    "storyProgression": "Azalea Gym"
+  },
+  {
+    "id": 69,
+    "storyProgression": "Azalea Gym"
+  },
+  {
+    "id": 70,
+    "storyProgression": "Goldenrod Gym"
+  },
+  {
+    "id": 71,
+    "storyProgression": "Goldenrod Gym"
+  },
+  {
+    "id": 72,
+    "storyProgression": "Route 35"
+  },
+  {
+    "id": 73,
+    "storyProgression": "Olivine Lighthouse"
+  },
+  {
+    "id": 74,
+    "storyProgression": "Route 35"
+  },
+  {
+    "id": 75,
+    "storyProgression": "Route 35"
+  },
+  {
+    "id": 76,
+    "storyProgression": "Route 35"
+  },
+  {
+    "id": 77,
+    "storyProgression": "Route 35"
+  },
+  {
+    "id": 78,
+    "rematchOrder": 0,
+    "storyProgression": "Route 35"
+  },
+  {
+    "id": 79,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 80,
+    "storyProgression": "Route 35"
+  },
+  {
+    "id": 81,
+    "storyProgression": "Route 37"
+  },
+  {
+    "id": 82,
+    "storyProgression": "Route 38"
+  },
+  {
+    "id": 83,
+    "storyProgression": "Fuschia Gym"
+  },
+  {
+    "id": 84,
+    "storyProgression": "Fuschia Gym"
+  },
+  {
+    "id": 85,
+    "storyProgression": "Route 40"
+  },
+  {
+    "id": 86,
+    "storyProgression": "Route 40"
+  },
+  {
+    "id": 87,
+    "storyProgression": null
+  },
+  {
+    "id": 88,
+    "storyProgression": null
+  },
+  {
+    "id": 89,
+    "storyProgression": "Ekruteak Gym"
+  },
+  {
+    "id": 90,
+    "storyProgression": "Route 41"
+  },
+  {
+    "id": 91,
+    "storyProgression": "Route 41"
+  },
+  {
+    "id": 92,
+    "storyProgression": "Route 41"
+  },
+  {
+    "id": 93,
+    "storyProgression": "Route 41"
+  },
+  {
+    "id": 94,
+    "storyProgression": "Route 41"
+  },
+  {
+    "id": 95,
+    "storyProgression": "Route 41"
+  },
+  {
+    "id": 96,
+    "storyProgression": "Route 41"
+  },
+  {
+    "id": 97,
+    "storyProgression": "Route 41"
+  },
+  {
+    "id": 98,
+    "storyProgression": "Route 41"
+  },
+  {
+    "id": 99,
+    "storyProgression": "Route 41"
+  },
+  {
+    "id": 100,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Pre-Kanto)"
+  },
+  {
+    "id": 101,
+    "storyProgression": "Slowpoke Well"
+  },
+  {
+    "id": 102,
+    "rematchOrder": 0,
+    "storyProgression": "Route 26"
+  },
+  {
+    "id": 103,
+    "storyProgression": "Route 27"
+  },
+  {
+    "id": 104,
+    "storyProgression": "Route 27"
+  },
+  {
+    "id": 105,
+    "storyProgression": null
+  },
+  {
+    "id": 106,
+    "storyProgression": null
+  },
+  {
+    "id": 107,
+    "storyProgression": null
+  },
+  {
+    "id": 108,
+    "storyProgression": "Route 45"
+  },
+  {
+    "id": 109,
+    "storyProgression": "Lake of Rage"
+  },
+  {
+    "id": 110,
+    "storyProgression": "Blackthorn Gym"
+  },
+  {
+    "id": 111,
+    "storyProgression": "Blackthorn Gym"
+  },
+  {
+    "id": 112,
+    "storyProgression": "Blackthorn Gym"
+  },
+  {
+    "id": 113,
+    "rematchOrder": 0,
+    "storyProgression": "Route 26"
+  },
+  {
+    "id": 114,
+    "rematchOrder": 0,
+    "storyProgression": "Route 27"
+  },
+  {
+    "id": 115,
+    "storyProgression": "Route 27"
+  },
+  {
+    "id": 116,
+    "storyProgression": "Lake of Rage"
+  },
+  {
+    "id": 117,
+    "storyProgression": "Blackthorn Gym"
+  },
+  {
+    "id": 118,
+    "storyProgression": "Route 34 (Surf Required)"
+  },
+  {
+    "id": 119,
+    "storyProgression": "Blackthorn Gym"
+  },
+  {
+    "id": 120,
+    "storyProgression": "Route 34 (Surf Required)"
+  },
+  {
+    "id": 121,
+    "storyProgression": "Route 45"
+  },
+  {
+    "id": 122,
+    "storyProgression": "Route 43"
+  },
+  {
+    "id": 123,
+    "rematchOrder": 0,
+    "storyProgression": "Route 42"
+  },
+  {
+    "id": 124,
+    "rematchOrder": 0,
+    "storyProgression": "Route 44"
+  },
+  {
+    "id": 125,
+    "storyProgression": "Route 44"
+  },
+  {
+    "id": 126,
+    "storyProgression": "Lake of Rage"
+  },
+  {
+    "id": 127,
+    "storyProgression": "Lake of Rage"
+  },
+  {
+    "id": 128,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 129,
+    "storyProgression": "Route 42"
+  },
+  {
+    "id": 130,
+    "storyProgression": "Route 43"
+  },
+  {
+    "id": 131,
+    "rematchOrder": 0,
+    "storyProgression": "Route 43"
+  },
+  {
+    "id": 132,
+    "storyProgression": "Route 43"
+  },
+  {
+    "id": 133,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 134,
+    "storyProgression": "Route 42"
+  },
+  {
+    "id": 135,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 136,
+    "storyProgression": "Fuschia Gym"
+  },
+  {
+    "id": 137,
+    "rematchOrder": 0,
+    "storyProgression": "Route 44"
+  },
+  {
+    "id": 138,
+    "storyProgression": null
+  },
+  {
+    "id": 139,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 140,
+    "rematchOrder": 0,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 141,
+    "storyProgression": null
+  },
+  {
+    "id": 142,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Pre-Kanto)"
+  },
+  {
+    "id": 143,
+    "storyProgression": "Route 45"
+  },
+  {
+    "id": 144,
+    "storyProgression": "Route 45"
+  },
+  {
+    "id": 145,
+    "rematchOrder": 0,
+    "storyProgression": "Route 45"
+  },
+  {
+    "id": 146,
+    "storyProgression": "Route 45"
+  },
+  {
+    "id": 147,
+    "storyProgression": "Route 46"
+  },
+  {
+    "id": 148,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 149,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 150,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 151,
+    "rematchOrder": 0,
+    "storyProgression": "Route 46"
+  },
+  {
+    "id": 152,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 153,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 154,
+    "storyProgression": "Route 46"
+  },
+  {
+    "id": 155,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 156,
+    "storyProgression": "Cianwood Gym"
+  },
+  {
+    "id": 157,
+    "storyProgression": "Cianwood Gym"
+  },
+  {
+    "id": 158,
+    "storyProgression": "Mt. Mortar (Waterfall Required)"
+  },
+  {
+    "id": 159,
+    "storyProgression": "Cianwood Gym"
+  },
+  {
+    "id": 160,
+    "storyProgression": "Bell Tower"
+  },
+  {
+    "id": 161,
+    "storyProgression": "Bell Tower"
+  },
+  {
+    "id": 162,
+    "storyProgression": "Bell Tower"
+  },
+  {
+    "id": 163,
+    "storyProgression": "Bell Tower"
+  },
+  {
+    "id": 164,
+    "storyProgression": "Bell Tower"
+  },
+  {
+    "id": 165,
+    "storyProgression": null
+  },
+  {
+    "id": 166,
+    "storyProgression": null
+  },
+  {
+    "id": 167,
+    "storyProgression": null
+  },
+  {
+    "id": 168,
+    "storyProgression": null
+  },
+  {
+    "id": 169,
+    "storyProgression": null
+  },
+  {
+    "id": 170,
+    "storyProgression": null
+  },
+  {
+    "id": 171,
+    "storyProgression": null
+  },
+  {
+    "id": 172,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Pre-Kanto)"
+  },
+  {
+    "id": 173,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 174,
+    "storyProgression": null
+  },
+  {
+    "id": 175,
+    "storyProgression": "Placeholder Trainer (Non-Generic)"
+  },
+  {
+    "id": 176,
+    "storyProgression": "Placeholder Trainer (Non-Generic)"
+  },
+  {
+    "id": 177,
+    "storyProgression": "Placeholder Trainer (Non-Generic)"
+  },
+  {
+    "id": 178,
+    "rematchOrder": 0,
+    "storyProgression": "National Park"
+  },
+  {
+    "id": 179,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 180,
+    "storyProgression": null
+  },
+  {
+    "id": 181,
+    "storyProgression": "National Park"
+  },
+  {
+    "id": 182,
+    "rematchOrder": 0,
+    "storyProgression": "National Park"
+  },
+  {
+    "id": 183,
+    "storyProgression": "Fuschia Gym"
+  },
+  {
+    "id": 184,
+    "rematchOrder": 0,
+    "storyProgression": "National Park"
+  },
+  {
+    "id": 185,
+    "storyProgression": "Radio Tower"
+  },
+  {
+    "id": 186,
+    "storyProgression": "Radio Tower"
+  },
+  {
+    "id": 187,
+    "storyProgression": "Radio Tower"
+  },
+  {
+    "id": 188,
+    "storyProgression": "Radio Tower"
+  },
+  {
+    "id": 189,
+    "storyProgression": "Radio Tower"
+  },
+  {
+    "id": 190,
+    "storyProgression": "Radio Tower"
+  },
+  {
+    "id": 191,
+    "storyProgression": "Radio Tower"
+  },
+  {
+    "id": 192,
+    "storyProgression": "Radio Tower"
+  },
+  {
+    "id": 193,
+    "storyProgression": "Radio Tower"
+  },
+  {
+    "id": 194,
+    "storyProgression": null
+  },
+  {
+    "id": 195,
+    "storyProgression": "Radio Tower"
+  },
+  {
+    "id": 196,
+    "storyProgression": "Radio Tower"
+  },
+  {
+    "id": 197,
+    "storyProgression": "Radio Tower"
+  },
+  {
+    "id": 198,
+    "storyProgression": "Radio Tower"
+  },
+  {
+    "id": 199,
+    "storyProgression": "Radio Tower"
+  },
+  {
+    "id": 200,
+    "storyProgression": "Radio Tower"
+  },
+  {
+    "id": 201,
+    "storyProgression": "Union Cave (Surf Required)"
+  },
+  {
+    "id": 202,
+    "storyProgression": "Union Cave (Surf Required)"
+  },
+  {
+    "id": 203,
+    "storyProgression": "Union Cave (Surf Required)"
+  },
+  {
+    "id": 204,
+    "storyProgression": "Union Cave (Surf Required)"
+  },
+  {
+    "id": 205,
+    "storyProgression": "Union Cave (Surf Required)"
+  },
+  {
+    "id": 206,
+    "storyProgression": "Union Cave (Surf Required)"
+  },
+  {
+    "id": 207,
+    "storyProgression": null
+  },
+  {
+    "id": 208,
+    "storyProgression": null
+  },
+  {
+    "id": 209,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 210,
+    "storyProgression": "Placeholder Trainer (Non-Generic)"
+  },
+  {
+    "id": 211,
+    "rematchOrder": 0,
+    "storyProgression": "Olivine Lighthouse"
+  },
+  {
+    "id": 212,
+    "storyProgression": "Olivine Lighthouse"
+  },
+  {
+    "id": 213,
+    "storyProgression": "Olivine Lighthouse"
+  },
+  {
+    "id": 214,
+    "storyProgression": "Olivine Lighthouse"
+  },
+  {
+    "id": 215,
+    "storyProgression": "Olivine Lighthouse"
+  },
+  {
+    "id": 216,
+    "storyProgression": "Team Rocket HQ"
+  },
+  {
+    "id": 217,
+    "storyProgression": "Olivine Lighthouse"
+  },
+  {
+    "id": 218,
+    "storyProgression": "Team Rocket HQ"
+  },
+  {
+    "id": 219,
+    "storyProgression": "Team Rocket HQ"
+  },
+  {
+    "id": 220,
+    "storyProgression": "Team Rocket HQ"
+  },
+  {
+    "id": 221,
+    "storyProgression": null
+  },
+  {
+    "id": 222,
+    "storyProgression": "Team Rocket HQ"
+  },
+  {
+    "id": 223,
+    "storyProgression": "Team Rocket HQ"
+  },
+  {
+    "id": 224,
+    "storyProgression": "Team Rocket HQ"
+  },
+  {
+    "id": 225,
+    "storyProgression": null
+  },
+  {
+    "id": 226,
+    "storyProgression": null
+  },
+  {
+    "id": 227,
+    "storyProgression": "Radio Tower"
+  },
+  {
+    "id": 228,
+    "storyProgression": "Radio Tower"
+  },
+  {
+    "id": 229,
+    "storyProgression": null
+  },
+  {
+    "id": 230,
+    "storyProgression": "Saffron Gym"
+  },
+  {
+    "id": 231,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 232,
+    "storyProgression": "Vermilion Gym"
+  },
+  {
+    "id": 233,
+    "storyProgression": "Goldenrod City"
+  },
+  {
+    "id": 234,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 235,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 236,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 237,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 238,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 239,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 240,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 241,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 242,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 243,
+    "storyProgression": "Placeholder Trainer (Non-Generic)"
+  },
+  {
+    "id": 244,
+    "rematchOrder": 0,
+    "storyProgression": "Indigo Plateau"
+  },
+  {
+    "id": 245,
+    "rematchOrder": 0,
+    "storyProgression": "Indigo Plateau"
+  },
+  {
+    "id": 246,
+    "rematchOrder": 0,
+    "storyProgression": "Indigo Plateau"
+  },
+  {
+    "id": 247,
+    "rematchOrder": 0,
+    "storyProgression": "Indigo Plateau"
+  },
+  {
+    "id": 248,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 249,
+    "storyProgression": "Route 30"
+  },
+  {
+    "id": 250,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Pre-Kanto)"
+  },
+  {
+    "id": 251,
+    "storyProgression": "Cianwood Gym"
+  },
+  {
+    "id": 252,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 253,
+    "rematchOrder": 0,
+    "storyProgression": "Pewter Gym"
+  },
+  {
+    "id": 254,
+    "rematchOrder": 0,
+    "storyProgression": "Cerulean Gym"
+  },
+  {
+    "id": 255,
+    "rematchOrder": 0,
+    "storyProgression": "Vermilion Gym"
+  },
+  {
+    "id": 256,
+    "rematchOrder": 0,
+    "storyProgression": "Celadon Gym"
+  },
+  {
+    "id": 257,
+    "rematchOrder": 0,
+    "storyProgression": "Fuschia Gym"
+  },
+  {
+    "id": 258,
+    "rematchOrder": 0,
+    "storyProgression": "Saffron Gym"
+  },
+  {
+    "id": 259,
+    "rematchOrder": 0,
+    "storyProgression": "Cinnabar Gym"
+  },
+  {
+    "id": 260,
+    "storyProgression": "Mt. Silver"
+  },
+  {
+    "id": 261,
+    "rematchOrder": 0,
+    "storyProgression": "Viridian Gym"
+  },
+  {
+    "id": 262,
+    "storyProgression": null
+  },
+  {
+    "id": 263,
+    "storyProgression": "Burned Tower"
+  },
+  {
+    "id": 264,
+    "storyProgression": "Victory Road"
+  },
+  {
+    "id": 265,
+    "storyProgression": "Cherrygrove City"
+  },
+  {
+    "id": 266,
+    "storyProgression": "Azalea Town"
+  },
+  {
+    "id": 267,
+    "storyProgression": "Burned Tower"
+  },
+  {
+    "id": 268,
+    "storyProgression": "Victory Road"
+  },
+  {
+    "id": 269,
+    "storyProgression": "Azalea Town"
+  },
+  {
+    "id": 270,
+    "storyProgression": "Burned Tower"
+  },
+  {
+    "id": 271,
+    "storyProgression": "Radio Tower"
+  },
+  {
+    "id": 272,
+    "storyProgression": "Victory Road"
+  },
+  {
+    "id": 273,
+    "storyProgression": null
+  },
+  {
+    "id": 274,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Pre-Kanto)"
+  },
+  {
+    "id": 275,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 276,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Pre-Kanto)"
+  },
+  {
+    "id": 277,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 278,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 279,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Pre-Kanto)"
+  },
+  {
+    "id": 280,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 281,
+    "storyProgression": "Burned Tower"
+  },
+  {
+    "id": 282,
+    "storyProgression": "Burned Tower"
+  },
+  {
+    "id": 283,
+    "storyProgression": "Radio Tower"
+  },
+  {
+    "id": 284,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 285,
+    "storyProgression": "Mt. Moon"
+  },
+  {
+    "id": 286,
+    "storyProgression": "Mt. Moon"
+  },
+  {
+    "id": 287,
+    "storyProgression": "Mt. Moon"
+  },
+  {
+    "id": 288,
+    "storyProgression": "Radio Tower"
+  },
+  {
+    "id": 289,
+    "storyProgression": "Radio Tower"
+  },
+  {
+    "id": 290,
+    "storyProgression": "Sprout Tower"
+  },
+  {
+    "id": 291,
+    "storyProgression": "Placeholder Trainer (Non-Generic)"
+  },
+  {
+    "id": 292,
+    "storyProgression": null
+  },
+  {
+    "id": 293,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 294,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 295,
+    "storyProgression": null
+  },
+  {
+    "id": 296,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 297,
+    "storyProgression": "Cerulean Gym"
+  },
+  {
+    "id": 298,
+    "storyProgression": "Cerulean Gym"
+  },
+  {
+    "id": 299,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 300,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 301,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 302,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 303,
+    "rematchOrder": 0,
+    "storyProgression": "Route 27"
+  },
+  {
+    "id": 304,
+    "storyProgression": null
+  },
+  {
+    "id": 305,
+    "storyProgression": null
+  },
+  {
+    "id": 306,
+    "storyProgression": null
+  },
+  {
+    "id": 307,
+    "storyProgression": null
+  },
+  {
+    "id": 308,
+    "storyProgression": "Pewter Gym"
+  },
+  {
+    "id": 309,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 310,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 311,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 312,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 313,
+    "rematchOrder": 0,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 314,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 315,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 316,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 317,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 318,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 319,
+    "storyProgression": "Union Cave (Pre-Surf)"
+  },
+  {
+    "id": 320,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 321,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 322,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 323,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Pre-Kanto)"
+  },
+  {
+    "id": 324,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 325,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Pre-Kanto)"
+  },
+  {
+    "id": 326,
+    "storyProgression": "Celadon Gym"
+  },
+  {
+    "id": 327,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 328,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 329,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 330,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 331,
+    "rematchOrder": 0,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 332,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 333,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 334,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 335,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Pre-Kanto)"
+  },
+  {
+    "id": 336,
+    "storyProgression": "Celadon Gym"
+  },
+  {
+    "id": 337,
+    "storyProgression": "Vermilion Gym"
+  },
+  {
+    "id": 338,
+    "storyProgression": null
+  },
+  {
+    "id": 339,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 340,
+    "storyProgression": null
+  },
+  {
+    "id": 341,
+    "storyProgression": null
+  },
+  {
+    "id": 342,
+    "storyProgression": null
+  },
+  {
+    "id": 343,
+    "storyProgression": null
+  },
+  {
+    "id": 344,
+    "storyProgression": null
+  },
+  {
+    "id": 345,
+    "storyProgression": null
+  },
+  {
+    "id": 346,
+    "storyProgression": "Celadon Gym"
+  },
+  {
+    "id": 347,
+    "storyProgression": null
+  },
+  {
+    "id": 348,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 349,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 350,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 351,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 352,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 353,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 354,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 355,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 356,
+    "storyProgression": "Celadon Gym"
+  },
+  {
+    "id": 357,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 358,
+    "rematchOrder": 0,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 359,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 360,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Pre-Kanto)"
+  },
+  {
+    "id": 361,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 362,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 363,
+    "storyProgression": "Union Cave (Surf Required)"
+  },
+  {
+    "id": 364,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 365,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 366,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 367,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 368,
+    "storyProgression": "Saffron Gym"
+  },
+  {
+    "id": 369,
+    "storyProgression": "Saffron Gym"
+  },
+  {
+    "id": 370,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 371,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 372,
+    "storyProgression": null
+  },
+  {
+    "id": 373,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 374,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 375,
+    "storyProgression": null
+  },
+  {
+    "id": 376,
+    "storyProgression": null
+  },
+  {
+    "id": 377,
+    "storyProgression": "Placeholder Trainer (Non-Generic)"
+  },
+  {
+    "id": 378,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 379,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 380,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 381,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 382,
+    "rematchOrder": 0,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 383,
+    "storyProgression": "Route 32"
+  },
+  {
+    "id": 384,
+    "storyProgression": "Union Cave (Pre-Surf)"
+  },
+  {
+    "id": 385,
+    "storyProgression": "Placeholder Trainer (Non-Generic)"
+  },
+  {
+    "id": 386,
+    "storyProgression": "Route 37"
+  },
+  {
+    "id": 387,
+    "storyProgression": "Azalea Gym"
+  },
+  {
+    "id": 388,
+    "rematchOrder": 0,
+    "storyProgression": "Route 35"
+  },
+  {
+    "id": 389,
+    "storyProgression": "Route 39"
+  },
+  {
+    "id": 390,
+    "storyProgression": "Union Cave (Pre-Surf)"
+  },
+  {
+    "id": 391,
+    "storyProgression": "Goldenrod City"
+  },
+  {
+    "id": 392,
+    "storyProgression": "Goldenrod City"
+  },
+  {
+    "id": 393,
+    "storyProgression": "Goldenrod City"
+  },
+  {
+    "id": 394,
+    "storyProgression": null
+  },
+  {
+    "id": 395,
+    "storyProgression": "Route 36"
+  },
+  {
+    "id": 396,
+    "storyProgression": "Vermilion Gym"
+  },
+  {
+    "id": 397,
+    "rematchOrder": 0,
+    "storyProgression": "Route 38"
+  },
+  {
+    "id": 398,
+    "storyProgression": "Route 38"
+  },
+  {
+    "id": 399,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 400,
+    "rematchOrder": 0,
+    "storyProgression": "Route 38"
+  },
+  {
+    "id": 401,
+    "rematchOrder": 0,
+    "storyProgression": "Olivine Lighthouse"
+  },
+  {
+    "id": 402,
+    "rematchOrder": 0,
+    "storyProgression": "Route 43"
+  },
+  {
+    "id": 403,
+    "storyProgression": "Route 43"
+  },
+  {
+    "id": 404,
+    "storyProgression": "Team Rocket HQ"
+  },
+  {
+    "id": 405,
+    "storyProgression": "Route 44"
+  },
+  {
+    "id": 406,
+    "storyProgression": "Route 44"
+  },
+  {
+    "id": 407,
+    "storyProgression": "Route 44"
+  },
+  {
+    "id": 408,
+    "storyProgression": "Route 44"
+  },
+  {
+    "id": 409,
+    "storyProgression": "Route 34 (Pre-Surf)"
+  },
+  {
+    "id": 410,
+    "storyProgression": "Route 38"
+  },
+  {
+    "id": 411,
+    "storyProgression": "Route 26"
+  },
+  {
+    "id": 412,
+    "storyProgression": "Route 27"
+  },
+  {
+    "id": 413,
+    "storyProgression": "Route 26"
+  },
+  {
+    "id": 414,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Kanto, Pre-Indigo Plateau)"
+  },
+  {
+    "id": 415,
+    "storyProgression": "Saffron Gym"
+  },
+  {
+    "id": 416,
+    "storyProgression": "Celadon Gym"
+  },
+  {
+    "id": 417,
+    "storyProgression": "Route 34 (Surf Required)"
+  },
+  {
+    "id": 418,
+    "rematchOrder": 0,
+    "storyProgression": "Indigo Plateau"
+  },
+  {
+    "id": 419,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 420,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 421,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 422,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 423,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 424,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 425,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 426,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 427,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 428,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 429,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 430,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Pre-Kanto)"
+  },
+  {
+    "id": 431,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 432,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Pre-Kanto)"
+  },
+  {
+    "id": 433,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 434,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Pre-Kanto)"
+  },
+  {
+    "id": 435,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 436,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Pre-Kanto)"
+  },
+  {
+    "id": 437,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 438,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Pre-Kanto)"
+  },
+  {
+    "id": 439,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 440,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Pre-Kanto)"
+  },
+  {
+    "id": 441,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 442,
+    "storyProgression": null
+  },
+  {
+    "id": 443,
+    "storyProgression": null
+  },
+  {
+    "id": 444,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Kanto, Pre-Indigo Plateau)"
+  },
+  {
+    "id": 445,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 446,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 447,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Pre-Kanto)"
+  },
+  {
+    "id": 448,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 449,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 450,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 451,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Pre-Kanto)"
+  },
+  {
+    "id": 452,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 453,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 454,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Pre-Kanto)"
+  },
+  {
+    "id": 455,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 456,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Kanto, Pre-Indigo Plateau)"
+  },
+  {
+    "id": 457,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 458,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Kanto, Pre-Indigo Plateau)"
+  },
+  {
+    "id": 459,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 460,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 461,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Pre-Kanto)"
+  },
+  {
+    "id": 462,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Pre-Kanto)"
+  },
+  {
+    "id": 463,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 464,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Pre-Kanto)"
+  },
+  {
+    "id": 465,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 466,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Pre-Kanto)"
+  },
+  {
+    "id": 467,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 468,
+    "storyProgression": "Team Rocket HQ"
+  },
+  {
+    "id": 469,
+    "storyProgression": "Team Rocket HQ"
+  },
+  {
+    "id": 470,
+    "storyProgression": "Team Rocket HQ"
+  },
+  {
+    "id": 471,
+    "storyProgression": "Radio Tower"
+  },
+  {
+    "id": 472,
+    "storyProgression": "Radio Tower"
+  },
+  {
+    "id": 473,
+    "storyProgression": null
+  },
+  {
+    "id": 474,
+    "storyProgression": null
+  },
+  {
+    "id": 475,
+    "storyProgression": null
+  },
+  {
+    "id": 476,
+    "storyProgression": null
+  },
+  {
+    "id": 477,
+    "storyProgression": null
+  },
+  {
+    "id": 478,
+    "storyProgression": "Radio Tower"
+  },
+  {
+    "id": 479,
+    "storyProgression": "Team Rocket HQ"
+  },
+  {
+    "id": 480,
+    "storyProgression": "Mahogany Gym"
+  },
+  {
+    "id": 481,
+    "storyProgression": "Mahogany Gym"
+  },
+  {
+    "id": 482,
+    "storyProgression": "Mahogany Gym"
+  },
+  {
+    "id": 483,
+    "storyProgression": "Mahogany Gym"
+  },
+  {
+    "id": 484,
+    "storyProgression": "Mahogany Gym"
+  },
+  {
+    "id": 485,
+    "storyProgression": "Radio Tower"
+  },
+  {
+    "id": 486,
+    "storyProgression": "Slowpoke Well"
+  },
+  {
+    "id": 487,
+    "storyProgression": "Radio Tower"
+  },
+  {
+    "id": 488,
+    "storyProgression": "Team Rocket HQ"
+  },
+  {
+    "id": 489,
+    "storyProgression": "Indigo Plateau (Rematch)"
+  },
+  {
+    "id": 490,
+    "storyProgression": "Indigo Plateau (Rematch)"
+  },
+  {
+    "id": 491,
+    "storyProgression": "Indigo Plateau (Rematch)"
+  },
+  {
+    "id": 492,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 493,
+    "storyProgression": "Ekruteak Gym"
+  },
+  {
+    "id": 494,
+    "storyProgression": "Ekruteak Gym"
+  },
+  {
+    "id": 495,
+    "storyProgression": "Cherrygrove City"
+  },
+  {
+    "id": 496,
+    "storyProgression": "Cherrygrove City"
+  },
+  {
+    "id": 497,
+    "storyProgression": "Cherrygrove City"
+  },
+  {
+    "id": 498,
+    "storyProgression": "Cianwood City"
+  },
+  {
+    "id": 499,
+    "storyProgression": "Team Rocket HQ"
+  },
+  {
+    "id": 500,
+    "storyProgression": "Dragon's Den"
+  },
+  {
+    "id": 501,
+    "storyProgression": "Dragon's Den"
+  },
+  {
+    "id": 502,
+    "storyProgression": "Dragon's Den"
+  },
+  {
+    "id": 503,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 504,
+    "storyProgression": null
+  },
+  {
+    "id": 505,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 506,
+    "storyProgression": null
+  },
+  {
+    "id": 507,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 508,
+    "storyProgression": null
+  },
+  {
+    "id": 509,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 510,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 511,
+    "storyProgression": null
+  },
+  {
+    "id": 512,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 513,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 514,
+    "storyProgression": null
+  },
+  {
+    "id": 515,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 516,
+    "storyProgression": null
+  },
+  {
+    "id": 517,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 518,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 519,
+    "storyProgression": null
+  },
+  {
+    "id": 520,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 521,
+    "storyProgression": null
+  },
+  {
+    "id": 522,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 523,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 524,
+    "storyProgression": null
+  },
+  {
+    "id": 525,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 526,
+    "storyProgression": null
+  },
+  {
+    "id": 527,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 528,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 529,
+    "storyProgression": null
+  },
+  {
+    "id": 530,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 531,
+    "storyProgression": null
+  },
+  {
+    "id": 532,
+    "storyProgression": null
+  },
+  {
+    "id": 533,
+    "storyProgression": "Placeholder Trainer (Non-Generic)"
+  },
+  {
+    "id": 534,
+    "storyProgression": "Placeholder Trainer (Non-Generic)"
+  },
+  {
+    "id": 535,
+    "storyProgression": "Placeholder Trainer (Non-Generic)"
+  },
+  {
+    "id": 536,
+    "storyProgression": "Placeholder Trainer (Non-Generic)"
+  },
+  {
+    "id": 537,
+    "storyProgression": "Mt. Mortar (Pre-Waterfall)"
+  },
+  {
+    "id": 538,
+    "storyProgression": "Mt. Mortar (Waterfall Required)"
+  },
+  {
+    "id": 539,
+    "storyProgression": "Mt. Mortar (Pre-Waterfall)"
+  },
+  {
+    "id": 540,
+    "storyProgression": "Placeholder Trainer (Non-Generic)"
+  },
+  {
+    "id": 541,
+    "storyProgression": "Placeholder Trainer (Non-Generic)"
+  },
+  {
+    "id": 542,
+    "storyProgression": null
+  },
+  {
+    "id": 543,
+    "storyProgression": null
+  },
+  {
+    "id": 544,
+    "storyProgression": null
+  },
+  {
+    "id": 545,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 546,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 547,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 548,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 549,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 550,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 551,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 552,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 553,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 554,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 555,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 556,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 557,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 558,
+    "rematchOrder": 0,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 559,
+    "rematchOrder": 0,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 560,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 561,
+    "rematchOrder": 0,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 562,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 563,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 564,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 565,
+    "rematchOrder": 0,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 566,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 567,
+    "rematchOrder": 0,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 568,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 569,
+    "rematchOrder": 0,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 570,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 571,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 572,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 573,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 574,
+    "rematchOrder": 0,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 575,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 576,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 577,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 578,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 579,
+    "rematchOrder": 0,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 580,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 581,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 582,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 583,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 584,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 585,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 586,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 587,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 588,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 589,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 590,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 591,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 592,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 593,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 594,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 595,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 596,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 597,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 598,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 599,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 600,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 601,
+    "storyProgression": "Ekruteak City"
+  },
+  {
+    "id": 602,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 603,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 604,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 605,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 606,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 607,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 608,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 609,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 610,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 611,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 612,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 613,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Pre-Kanto)"
+  },
+  {
+    "id": 614,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 615,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 616,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Pre-Kanto)"
+  },
+  {
+    "id": 617,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 618,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 619,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Pre-Kanto)"
+  },
+  {
+    "id": 620,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 621,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 622,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Kanto)"
+  },
+  {
+    "id": 623,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 624,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 625,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Kanto)"
+  },
+  {
+    "id": 626,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 627,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 628,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Kanto)"
+  },
+  {
+    "id": 629,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 630,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 631,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Kanto)"
+  },
+  {
+    "id": 632,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 633,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 634,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Kanto)"
+  },
+  {
+    "id": 635,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 636,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 637,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Kanto)"
+  },
+  {
+    "id": 638,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 639,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 640,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Kanto)"
+  },
+  {
+    "id": 641,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 642,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 643,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Kanto)"
+  },
+  {
+    "id": 644,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 645,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 646,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Kanto)"
+  },
+  {
+    "id": 647,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 648,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 649,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Kanto)"
+  },
+  {
+    "id": 650,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 651,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 652,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Kanto)"
+  },
+  {
+    "id": 653,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 654,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 655,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Kanto)"
+  },
+  {
+    "id": 656,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 657,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 658,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Kanto)"
+  },
+  {
+    "id": 659,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 660,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 661,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Kanto)"
+  },
+  {
+    "id": 662,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 663,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 664,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Kanto)"
+  },
+  {
+    "id": 665,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 666,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 667,
+    "storyProgression": "Battle Frontier"
+  },
+  {
+    "id": 668,
+    "storyProgression": "Battle Frontier"
+  },
+  {
+    "id": 669,
+    "storyProgression": "Battle Frontier"
+  },
+  {
+    "id": 670,
+    "storyProgression": "Battle Frontier"
+  },
+  {
+    "id": 671,
+    "storyProgression": "Battle Frontier"
+  },
+  {
+    "id": 672,
+    "rematchOrder": 1,
+    "storyProgression": "Rematch 1 (Pre-Kanto)"
+  },
+  {
+    "id": 673,
+    "rematchOrder": 2,
+    "storyProgression": "Rematch 2"
+  },
+  {
+    "id": 674,
+    "rematchOrder": 3,
+    "storyProgression": "Rematch 3"
+  },
+  {
+    "id": 675,
+    "storyProgression": "Team Rocket HQ"
+  },
+  {
+    "id": 676,
+    "storyProgression": "Cerulean Gym"
+  },
+  {
+    "id": 677,
+    "storyProgression": "Cerulean Gym"
+  },
+  {
+    "id": 678,
+    "storyProgression": "Cerulean Gym"
+  },
+  {
+    "id": 679,
+    "storyProgression": "Route 37"
+  },
+  {
+    "id": 680,
+    "storyProgression": "Route 37"
+  },
+  {
+    "id": 681,
+    "storyProgression": "Viridian Gym"
+  },
+  {
+    "id": 682,
+    "storyProgression": "Viridian Gym"
+  },
+  {
+    "id": 683,
+    "storyProgression": "Viridian Gym"
+  },
+  {
+    "id": 684,
+    "storyProgression": "Viridian Gym"
+  },
+  {
+    "id": 685,
+    "storyProgression": "Pewter Gym"
+  },
+  {
+    "id": 686,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 687,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 688,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 689,
+    "storyProgression": "Cinnabar Gym"
+  },
+  {
+    "id": 690,
+    "storyProgression": "Cinnabar Gym"
+  },
+  {
+    "id": 691,
+    "storyProgression": "Cinnabar Gym"
+  },
+  {
+    "id": 692,
+    "storyProgression": "Cinnabar Gym"
+  },
+  {
+    "id": 693,
+    "storyProgression": "Cinnabar Gym"
+  },
+  {
+    "id": 694,
+    "storyProgression": "Cinnabar Gym"
+  },
+  {
+    "id": 695,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 696,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 697,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 698,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 699,
+    "storyProgression": "Kanto"
+  },
+  {
+    "id": 700,
+    "storyProgression": "Giovanni"
+  },
+  {
+    "id": 701,
+    "rematchOrder": 2,
+    "storyProgression": "Indigo Plateau (Rematch)"
+  },
+  {
+    "id": 702,
+    "rematchOrder": 1,
+    "storyProgression": "Indigo Plateau (Rematch)"
+  },
+  {
+    "id": 703,
+    "rematchOrder": 1,
+    "storyProgression": "Indigo Plateau (Rematch)"
+  },
+  {
+    "id": 704,
+    "rematchOrder": 1,
+    "storyProgression": "Indigo Plateau (Rematch)"
+  },
+  {
+    "id": 705,
+    "rematchOrder": 1,
+    "storyProgression": "Indigo Plateau (Rematch)"
+  },
+  {
+    "id": 706,
+    "storyProgression": "Radio Tower"
+  },
+  {
+    "id": 707,
+    "storyProgression": "Battle Frontier"
+  },
+  {
+    "id": 708,
+    "storyProgression": "Battle Frontier"
+  },
+  {
+    "id": 709,
+    "storyProgression": "Battle Frontier"
+  },
+  {
+    "id": 710,
+    "storyProgression": "Battle Frontier"
+  },
+  {
+    "id": 711,
+    "storyProgression": "Battle Frontier"
+  },
+  {
+    "id": 712,
+    "rematchOrder": 1,
+    "storyProgression": "Gym Leader Rematch"
+  },
+  {
+    "id": 713,
+    "rematchOrder": 1,
+    "storyProgression": "Gym Leader Rematch"
+  },
+  {
+    "id": 714,
+    "rematchOrder": 1,
+    "storyProgression": "Gym Leader Rematch"
+  },
+  {
+    "id": 715,
+    "rematchOrder": 1,
+    "storyProgression": "Gym Leader Rematch"
+  },
+  {
+    "id": 716,
+    "rematchOrder": 1,
+    "storyProgression": "Gym Leader Rematch"
+  },
+  {
+    "id": 717,
+    "rematchOrder": 1,
+    "storyProgression": "Gym Leader Rematch"
+  },
+  {
+    "id": 718,
+    "rematchOrder": 1,
+    "storyProgression": "Gym Leader Rematch"
+  },
+  {
+    "id": 719,
+    "rematchOrder": 2,
+    "storyProgression": "Gym Leader Rematch"
+  },
+  {
+    "id": 720,
+    "rematchOrder": 1,
+    "storyProgression": "Gym Leader Rematch"
+  },
+  {
+    "id": 721,
+    "rematchOrder": 1,
+    "storyProgression": "Gym Leader Rematch"
+  },
+  {
+    "id": 722,
+    "rematchOrder": 1,
+    "storyProgression": "Gym Leader Rematch"
+  },
+  {
+    "id": 723,
+    "rematchOrder": 1,
+    "storyProgression": "Gym Leader Rematch"
+  },
+  {
+    "id": 724,
+    "rematchOrder": 1,
+    "storyProgression": "Gym Leader Rematch"
+  },
+  {
+    "id": 725,
+    "rematchOrder": 1,
+    "storyProgression": "Gym Leader Rematch"
+  },
+  {
+    "id": 726,
+    "rematchOrder": 1,
+    "storyProgression": "Gym Leader Rematch"
+  },
+  {
+    "id": 727,
+    "rematchOrder": 1,
+    "storyProgression": "Gym Leader Rematch"
+  },
+  {
+    "id": 728,
+    "storyProgression": "Placeholder Trainer (Non-Generic)"
+  },
+  {
+    "id": 729,
+    "storyProgression": "Route 47"
+  },
+  {
+    "id": 730,
+    "storyProgression": "Route 47"
+  },
+  {
+    "id": 731,
+    "storyProgression": "Route 47"
+  },
+  {
+    "id": 732,
+    "storyProgression": "Route 47"
+  },
+  {
+    "id": 733,
+    "rematchOrder": 1,
+    "storyProgression": "Dragon's Den (Multi-Battle)"
+  },
+  {
+    "id": 734,
+    "rematchOrder": 1,
+    "storyProgression": "Dragon's Den (Multi-Battle)"
+  },
+  {
+    "id": 735,
+    "storyProgression": "Dragon's Den (Multi-Battle)"
+  },
+  {
+    "id": 736,
+    "storyProgression": "Dragon's Den (Multi-Battle)"
+  },
+  {
+    "id": 737,
+    "storyProgression": "Dragon's Den (Multi-Battle)"
+  }
+]
