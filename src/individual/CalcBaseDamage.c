@@ -643,14 +643,6 @@ int UNUSED CalcBaseDamageInternal(struct BattleSystem *bw, struct BattleStruct *
                 continue;
             }
 
-            if ((AttackingMon.ability == ABILITY_RIVALRY)
-                && (AttackingMon.sex != DefendingMon.sex)
-                && (AttackingMon.sex != POKEMON_GENDER_UNKNOWN)
-                && (DefendingMon.sex != POKEMON_GENDER_UNKNOWN)) {
-                basePowerModifier = QMul_RoundUp(basePowerModifier, UQ412__0_75);
-                continue;
-            }
-
             if (MoveIsAffectedByNormalizeVariants(moveno)) {
                 // handle Aerilate - 20% boost if a Normal type move was changed to a Flying type move. Does not boost Flying type moves themselves
                 if (AttackingMon.ability == ABILITY_AERILATE && movetype == TYPE_FLYING && originalMoveType == TYPE_NORMAL) {
@@ -692,7 +684,7 @@ int UNUSED CalcBaseDamageInternal(struct BattleSystem *bw, struct BattleStruct *
             // handle Iron Fist
             if ((AttackingMon.ability == ABILITY_IRON_FIST)
                 && IsElementInArray(PunchingMoveTable, (u16 *)&moveno, NELEMS(PunchingMoveTable), sizeof(PunchingMoveTable[0]))) {
-                basePowerModifier = QMul_RoundUp(basePowerModifier, UQ412__1_2);
+                basePowerModifier = QMul_RoundUp(basePowerModifier, UQ412__1_5);
                 continue;
             }
 

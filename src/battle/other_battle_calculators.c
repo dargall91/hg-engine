@@ -419,7 +419,7 @@ u16 DynamaxBannedWeightMoveList[6] = {
     MOVE_HEAT_CRASH,
 };
 
-u16 PunchingMoveTable[26] = {
+u16 PunchingMoveTable[27] = {
     MOVE_BULLET_PUNCH,
     MOVE_COMET_PUNCH,
     MOVE_DIZZY_PUNCH,
@@ -445,10 +445,11 @@ u16 PunchingMoveTable[26] = {
     MOVE_THUNDER_PUNCH,
     MOVE_WICKED_BLOW,
     MOVE_DOUBLE_SHOCK,
-    MOVE_POISON_JAB
+    MOVE_POISON_JAB,
+    MOVE_WING_ATTACK
 };
 
-u16 BitingMoveTable[10] = {
+u16 BitingMoveTable[11] = {
     MOVE_BITE,
     MOVE_CRUNCH,
     MOVE_FIRE_FANG,
@@ -459,6 +460,7 @@ u16 BitingMoveTable[10] = {
     MOVE_POISON_FANG,
     MOVE_PSYCHIC_FANGS,
     MOVE_THUNDER_FANG,
+    MOVE_LEECH_LIFE
 };
 
 u16 PulseMoveTable[8] = {
@@ -1714,7 +1716,7 @@ void LONG_CALL CalcPriorityAndQuickClawCustapBerry(void *bsys, struct BattleStru
 
         // Handle Gale Wings
         if (
-            GetBattlerAbility(ctx, client) == ABILITY_GALE_WINGS && ctx->moveTbl[move].type == TYPE_FLYING && ctx->battlemon[client].hp == (s32)ctx->battlemon[client].maxhp) {
+            GetBattlerAbility(ctx, client) == ABILITY_GALE_WINGS && ctx->moveTbl[move].type == TYPE_FLYING) {
             priority++;
         }
 
@@ -1798,7 +1800,7 @@ int CalcCritical(void *bw, struct BattleStruct *sp, int attacker, int defender, 
 #else
         BattleRand(bw) % CriticalRateTable[temp] == 0
 #endif
-        || (ability == ABILITY_MERCILESS && (defender_condition & STATUS_POISON_ALL))
+        || (ability == ABILITY_MERCILESS && (defender_condition & STATUS_ANY_PERSISTENT))
         || (sp->moveTbl[sp->current_move_index].effect == MOVE_EFFECT_ALWAYS_CRITICAL)
         || (sp->moveTbl[sp->current_move_index].effect == MOVE_EFFECT_HIT_THREE_TIMES_ALWAYS_CRITICAL)) {
         if ((MoldBreakerAbilityCheck(sp, attacker, defender, ABILITY_BATTLE_ARMOR) == FALSE)
@@ -3858,8 +3860,7 @@ int LONG_CALL GetClientActionPriority(struct BattleSystem *bsys UNUSED, struct B
         priority++;
     }
 
-    if ((GetBattlerAbility(ctx, battlerId) == ABILITY_GALE_WINGS) && (ctx->moveTbl[move].type == TYPE_FLYING)
-        && ctx->battlemon[battlerId].hp == (s32)ctx->battlemon[battlerId].maxhp) {
+    if ((GetBattlerAbility(ctx, battlerId) == ABILITY_GALE_WINGS) && (ctx->moveTbl[move].type == TYPE_FLYING)) {
         priority++;
     }
 

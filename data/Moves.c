@@ -3952,11 +3952,11 @@ const MoveSourceEntry sMoveSource[NUM_OF_MOVES + 1] = {
         .data = {
             .effect = MOVE_EFFECT_CONFUSE_HIT,
             .split = SPLIT_PHYSICAL,
-            .power = 70,
+            .power = 80,
             .type = TYPE_NORMAL,
             .accuracy = 100,
             .pp = 10,
-            .effectChance = 20,
+            .effectChance = 50,
         },
         .battle = {
             .target = RANGE_SINGLE_TARGET,
@@ -4280,7 +4280,7 @@ const MoveSourceEntry sMoveSource[NUM_OF_MOVES + 1] = {
             .type = TYPE_NORMAL,
             .accuracy = 100,
             .pp = 15,
-            .effectChance = 20,
+            .effectChance = 40,
         },
         .battle = {
             .target = RANGE_SINGLE_TARGET,
@@ -6424,7 +6424,7 @@ const MoveSourceEntry sMoveSource[NUM_OF_MOVES + 1] = {
             .appeal = APPEAL_PITY_HEARTS,
             .contestType = CONTEST_SMART,
         },
-        .description = "A unique attack that\\nvaries in type\\ndepending on the\\nPokémon using it.",
+        .description = "The user attacks\\nwith its latent\\npower. It always\\nresults in a\\ncritical hit.",
     },
 
     [MOVE_CROSS_CHOP] = {
@@ -8245,7 +8245,7 @@ const MoveSourceEntry sMoveSource[NUM_OF_MOVES + 1] = {
         .data = {
             .effect = MOVE_EFFECT_BADLY_POISON_HIT,
             .split = SPLIT_PHYSICAL,
-            .power = 50,
+            .power = 80,
             .type = TYPE_POISON,
             .accuracy = 100,
             .pp = 15,
@@ -10756,7 +10756,7 @@ const MoveSourceEntry sMoveSource[NUM_OF_MOVES + 1] = {
         .data = {
             .effect = MOVE_EFFECT_POISON_HIT,
             .split = SPLIT_PHYSICAL,
-            .power = 80,
+            .power = 90,
             .type = TYPE_POISON,
             .accuracy = 100,
             .pp = 20,
@@ -11890,7 +11890,7 @@ const MoveSourceEntry sMoveSource[NUM_OF_MOVES + 1] = {
         .data = {
             .effect = MOVE_EFFECT_HIGH_CRITICAL_POISON_HIT,
             .split = SPLIT_PHYSICAL,
-            .power = 70,
+            .power = 80,
             .type = TYPE_POISON,
             .accuracy = 100,
             .pp = 20,
@@ -24994,13 +24994,67 @@ const MoveSourceEntry sMoveSource[NUM_OF_MOVES + 1] = {
         .battle = {
             .target = RANGE_SINGLE_TARGET,
             .priority = 0,
-            .flags = FLAG_KEEP_HP_BAR | FLAG_MIRROR_MOVE | FLAG_PROTECT | FLAG_CONTACT,
+            .flags = FLAG_MIRROR_MOVE | FLAG_PROTECT | FLAG_CONTACT,
         },
         .contest = {
             .appeal = APPEAL_BASIC,
             .contestType = CONTEST_COOL,
         },
         .description = "The user attacks by\\ndropping out of the sky\\nat high speed.\\n\\n",
+    },
+
+    [MOVE_BUG_SLUG] = {
+        .names = {
+            .name = "Bug Slug",
+            .capsName = "BUG SLUG",
+            .fullName = "Bug Slug",
+        },
+        .data = {
+            .effect = MOVE_EFFECT_HIT_TWICE,
+            .split = SPLIT_PHYSICAL,
+            .power = 40,
+            .type = TYPE_BUG,
+            .accuracy = 100,
+            .pp = 20,
+            .effectChance = 0,
+        },
+        .battle = {
+            .target = RANGE_SINGLE_TARGET,
+            .priority = 0,
+            .flags = FLAG_MIRROR_MOVE | FLAG_PROTECT | FLAG_CONTACT,
+        },
+        .contest = {
+            .appeal = APPEAL_BASIC,
+            .contestType = CONTEST_COOL,
+        },
+        .description = "The user punches\\nthe foe twice in\\nin a row.\\n\\n",
+    },
+
+    [MOVE_RAKE] = {
+        .names = {
+            .name = "Rake",
+            .capsName = "RAKE",
+            .fullName = "Rake",
+        },
+        .data = {
+            .effect = MOVE_EFFECT_ALWAYS_CRITICAL,
+            .split = SPLIT_PHYSICAL,
+            .power = 90,
+            .type = TYPE_NORMAL,
+            .accuracy = 100,
+            .pp = 15,
+            .effectChance = 0,
+        },
+        .battle = {
+            .target = RANGE_SINGLE_TARGET,
+            .priority = 0,
+            .flags = FLAG_KEEP_HP_BAR | FLAG_MIRROR_MOVE | FLAG_PROTECT | FLAG_CONTACT,
+        },
+        .contest = {
+            .appeal = APPEAL_BASIC,
+            .contestType = CONTEST_COOL,
+        },
+        .description = "The foe is raked\\nwith a sharp talons.\\nIt always results in\\na critical hit.",
     },
 
     [NUM_OF_MOVES] = {

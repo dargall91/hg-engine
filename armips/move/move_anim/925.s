@@ -3,7 +3,7 @@
 
 .include "armips/include/animscriptcmd.s"
 
-.create "build/move/move_anim/0_623", 0
+.create "build/move/move_anim/0_925", 0
 
 a010_925:
     loadparticlefromspa 0, 431

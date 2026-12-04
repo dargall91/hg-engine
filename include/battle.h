@@ -1885,9 +1885,9 @@ extern u8 TypeEffectivenessTable[][3];
 
 extern u8 HeldItemPowerUpTable[36][2];
 
-extern u16 PunchingMoveTable[26];
+extern u16 PunchingMoveTable[27];
 
-extern u16 BitingMoveTable[10];
+extern u16 BitingMoveTable[11];
 
 extern u16 PulseMoveTable[8];
 
