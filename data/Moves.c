@@ -25027,7 +25027,7 @@ const MoveSourceEntry sMoveSource[NUM_OF_MOVES + 1] = {
             .appeal = APPEAL_BASIC,
             .contestType = CONTEST_COOL,
         },
-        .description = "The user punches\\nthe foe twice in\\nin a row.\\n\\n",
+        .description = "The user slugs\\nthe foe twice in\\na row.\\n\\n",
     },
 
     [MOVE_RAKE] = {
