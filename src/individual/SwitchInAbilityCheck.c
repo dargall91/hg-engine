@@ -806,6 +806,21 @@ int UNUSED SwitchInAbilityCheck(void *bw, struct BattleStruct *sp)
                     }
                 }
 
+                // Dimensional Shift
+                {
+                    if (sp->battlemon[client_no].ability_activated_flag == 0
+                        && sp->battlemon[client_no].hp
+                        && GetBattlerAbility(sp, client_no) == ABILITY_DIMENSIONAL_SHIFT) {
+                        sp->battlemon[client_no].ability_activated_flag = 1;
+                        if (!(sp->field_condition & FIELD_CONDITION_TRICK_ROOM)) {
+                            sp->ability_client = client_no;
+                            scriptnum = BATTLE_SUBSCRIPT_DIMENSIONAL_SHIFT;
+                            ret = SWITCH_IN_CHECK_MOVE_SCRIPT;
+                            break;
+                        }
+                    }
+                }
+
                 // Intrepid Sword
                 {
                     if ((sp->onceOnlyAbilityFlags[SanitizeClientForTeamAccess(bw, client_no)][sp->sel_mons_no[client_no]].intrepidSwordFlag == FALSE)

@@ -554,6 +554,7 @@
 #define BATTLE_SUBSCRIPT_HANDLE_ROCK_AND_ROLL                  (MAX_BASE_SUBSCRIPT_NUM + 1)
 #define BATTLE_SUBSCRIPT_HANDLE_LIGHTNING_ROD_RAISE_ATTACK     (MAX_BASE_SUBSCRIPT_NUM + 2)
 #define BATTLE_SUBSCRIPT_HANDLE_SAP_SIPPER_SPATK               (MAX_BASE_SUBSCRIPT_NUM + 3)
+#define BATTLE_SUBSCRIPT_DIMENSIONAL_SHIFT                     (MAX_BASE_SUBSCRIPT_NUM + 4)
 
 // add status effect constants--used in battle effect scripts to queue up a subscript through the table in src/moves.c
 

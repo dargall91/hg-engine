@@ -325,4 +325,5 @@ const AbilityFlags UNUSED sAbilityFlags[] = {
     [ABILITY_AURA_GUARD] = { .ignoredByMoldBreaker = TRUE, .disabledByNeutralizingGas = TRUE },
     [ABILITY_ROCK_AND_ROLL] = { .disabledByNeutralizingGas = TRUE },
     [ABILITY_SPEWING_FLAMES] = { .disabledByNeutralizingGas = TRUE },
+    [ABILITY_DIMENSIONAL_SHIFT] = { .disabledByNeutralizingGas = TRUE },
 };
