@@ -338,7 +338,7 @@ const ITEMDATA __data[] =
 
 [ITEM_SAFARI_BALL] =
 {
-    ITEM_PRICE(0),
+    ITEM_PRICE(600),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -32448,7 +32448,7 @@ const ITEMDATA __data[] =
 
 [ITEM_SPORT_BALL] =
 {
-    ITEM_PRICE(300),
+    ITEM_PRICE(600),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
