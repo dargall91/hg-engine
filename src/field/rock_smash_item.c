@@ -30,7 +30,7 @@ const u16 RockSmashItemTable[NUM_ROCK_SMASH_TABLES][MAX_ROCK_SMASH_ITEMS_PER_TAB
         ITEM_RED_SHARD,
         ITEM_YELLOW_SHARD,
         ITEM_HELIX_FOSSIL,
-        ITEM_MAX_ETHER,
+        ITEM_DOME_FOSSIL,
         ITEM_BLUE_SHARD,
         ITEM_GREEN_SHARD,
         ITEM_OLD_AMBER,
@@ -41,19 +41,19 @@ const u16 RockSmashItemTable[NUM_ROCK_SMASH_TABLES][MAX_ROCK_SMASH_ITEMS_PER_TAB
         ITEM_MAX_ETHER,
         ITEM_PEARL,
         ITEM_BIG_PEARL,
-        ITEM_RED_SHARD,
-        ITEM_YELLOW_SHARD,
+        ITEM_ARMOR_FOSSIL,
+        ITEM_SKULL_FOSSIL,
         ITEM_CLAW_FOSSIL,
-        ITEM_CLAW_FOSSIL,
+        ITEM_ROOT_FOSSIL,
         ITEM_RARE_BONE,
     },
 };
 
 // List of abilities that increase the odds (out of 100) to receive an item from a rock and their percentage increases.
 const RockSmashAbilityOdds RockSmashAbilityOddsTable[] = {
-    { ABILITY_SUCTION_CUPS, 5 },
-    { ABILITY_MAGNET_PULL, 5 },
-    { ABILITY_KEEN_EYE, 5 },
+    { ABILITY_SUCTION_CUPS, 10 },
+    { ABILITY_MAGNET_PULL, 10 },
+    { ABILITY_KEEN_EYE, 10 },
 };
 
 // List of abilities that increase the quality of items received from a rock and their increase amounts.
