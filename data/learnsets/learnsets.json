@@ -17921,7 +17921,7 @@
       },
       {
         "Level": 1,
-        "Move": "MOVE_ACCELROCK"
+        "Move": "MOVE_ACCELEROCK"
       },
       {
         "Level": 1,
@@ -19414,6 +19414,7 @@
       "MOVE_GRASS_WHISTLE",
       "MOVE_WRING_OUT",
       "MOVE_LEAF_STORM",
+      "MOVE_RAGE_POWDER",
       "MOVE_WIDE_GUARD",
       "MOVE_SWORDS_DANCE",
       "MOVE_REFRESH",
@@ -19541,7 +19542,7 @@
       "MOVE_GRASS_WHISTLE",
       "MOVE_WRING_OUT",
       "MOVE_LEAF_STORM",
-      "RAGE_POWDER",
+      "MOVE_RAGE_POWDER",
       "MOVE_WIDE_GUARD",
       "MOVE_SWORDS_DANCE",
       "MOVE_REFRESH",
@@ -19682,6 +19683,7 @@
       "MOVE_GRASS_WHISTLE",
       "MOVE_WRING_OUT",
       "MOVE_LEAF_STORM",
+      "MOVE_RAGE_POWDER",
       "MOVE_WIDE_GUARD",
       "MOVE_SWORDS_DANCE",
       "MOVE_REFRESH",
@@ -21115,7 +21117,7 @@
       },
       {
         "Level": 33,
-        "Move": "MOVE_LUNGE"
+        "Move": "MOVE_BUG_SLUG"
       },
       {
         "Level": 38,
@@ -21248,7 +21250,7 @@
       },
       {
         "Level": 39,
-        "Move": "MOVE_ONE_TWO_PUNCH"
+        "Move": "MOVE_BUG_SLUG"
       },
       {
         "Level": 44,
@@ -25926,7 +25928,7 @@
       },
       {
         "Level": 41,
-        "Move": "TwiMOVE_TWIN_BEAM"
+        "Move": "MOVE_TWIN_BEAM"
       },
       {
         "Level": 46,

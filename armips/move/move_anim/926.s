@@ -3,7 +3,7 @@
 
 .include "armips/include/animscriptcmd.s"
 
-.create "build/move/move_anim/0_926, 0
+.create "build/move/move_anim/0_926", 0
 
 a010_183:
     initspriteresource
