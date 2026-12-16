@@ -7484,16 +7484,19 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Exeggutor[] = {
 };
 
 static const u32 sPokedexAreaSpecialAreasMorning_Cubone[] = {
+    DEX_UNION_CAVE,
     DEX_ROCK_TUNNEL,
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Cubone[] = {
+    DEX_UNION_CAVE,
     DEX_ROCK_TUNNEL,
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Cubone[] = {
+    DEX_UNION_CAVE,
     DEX_ROCK_TUNNEL,
     DEX_END_AREA_DATA,
 };
@@ -7794,17 +7797,14 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Rhydon[] = {
 };
 
 static const u32 sPokedexAreaSpecialAreasMorning_Chansey[] = {
-    DEX_VICTORY_ROAD,
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Chansey[] = {
-    DEX_VICTORY_ROAD,
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Chansey[] = {
-    DEX_VICTORY_ROAD,
     DEX_END_AREA_DATA,
 };
 
@@ -10428,6 +10428,7 @@ static const u32 sPokedexAreaRoutesAndCitiesDay_Cleffa[] = {
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Cleffa[] = {
+    DEX_ROUTE_33,
     DEX_ROUTE_34,
     DEX_END_AREA_DATA,
 };
@@ -10453,10 +10454,12 @@ static const u32 sPokedexAreaSpecialAreasNight_Igglybuff[] = {
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Igglybuff[] = {
+    DEX_ROUTE_33,
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Igglybuff[] = {
+    DEX_ROUTE_33,
     DEX_END_AREA_DATA,
 };
 
@@ -12536,6 +12539,7 @@ static const u32 sPokedexAreaRoutesAndCitiesDay_Houndour[] = {
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Houndour[] = {
+    DEX_ROUTE_32,
     DEX_ROUTE_36,
     DEX_ROUTE_37,
     DEX_ROUTE_7,
@@ -13022,16 +13026,19 @@ static const u32 sPokedexAreaRoutesAndCitiesSpecial_Miltank[] = {
 
 static const u32 sPokedexAreaSpecialAreasMorning_Blissey[] = {
     DEX_MT_SILVER_CAVE,
+    DEX_VICTORY_ROAD,
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasDay_Blissey[] = {
     DEX_MT_SILVER_CAVE,
+    DEX_VICTORY_ROAD,
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasNight_Blissey[] = {
     DEX_MT_SILVER_CAVE,
+    DEX_VICTORY_ROAD,
     DEX_END_AREA_DATA,
 };
 
