@@ -523,12 +523,21 @@ BOOL LONG_CALL AddWildPartyPokemon(int inTarget, EncounterInfo *encounterInfo, s
 
     if (change_form) {
         SetMonData(encounterPartyPokemon, MON_DATA_FORM, (u8 *)&form_no);
-        RecalcPartyPokemonStats(encounterPartyPokemon);
         ResetPartyPokemonAbility(encounterPartyPokemon);
         InitBoxMonMoveset(&encounterPartyPokemon->box);
     }
 
     ChangeToBattleForm(encounterPartyPokemon);
+
+    u8 iv = MAX_IVS;
+    SetMonData(encounterPartyPokemon, MON_DATA_HP_IV, &iv);
+    SetMonData(encounterPartyPokemon, MON_DATA_ATK_IV, &iv);
+    SetMonData(encounterPartyPokemon, MON_DATA_DEF_IV, &iv);
+    SetMonData(encounterPartyPokemon, MON_DATA_SPEED_IV, &iv);
+    SetMonData(encounterPartyPokemon, MON_DATA_SPATK_IV, &iv);
+    SetMonData(encounterPartyPokemon, MON_DATA_SPDEF_IV, &iv);
+
+    RecalcPartyPokemonStats(encounterPartyPokemon);
 
     return PokeParty_Add(encounterBattleParam->poke_party[inTarget], encounterPartyPokemon);
 }
