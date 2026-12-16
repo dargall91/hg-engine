@@ -62,19 +62,20 @@ extern u32 gLastPokemonLevelForMoneyCalc;
 /**
  *  @brief Gets the highest level of all Pokemon in the player's party
  *
- *  @param bp battle param
+ *  @param party Player's party
  */
-u16 GetPlayerPartyHighestLevel(struct BATTLE_PARAM *bp)
+u16 GetHighestLevelFromParty(struct Party *party)
 {
-    u16 highestLevel = 1;
-    for (int i = 0; i < bp->poke_party[0]->count; i++) {
-        u16 level = GetMonData(&(bp->poke_party[0]->members[i]), MON_DATA_LEVEL, NULL);
+	u16 highestLevel = 1;
+
+	for (int i = 0; i < party->count; i++) {
+        u16 level = GetMonData(Party_GetMonByIndex(party, i), MON_DATA_LEVEL, NULL);
         if (level > highestLevel) {
             highestLevel = level;
         }
     }
 
-    return highestLevel;
+	return highestLevel;
 }
 
 /**
@@ -121,9 +122,15 @@ void MakeTrainerPokemonParty(struct BATTLE_PARAM *bp, int num, int heapID)
     u16 *nickname = sys_AllocMemory(heapID, 11 * sizeof(u16));
     u8 form_no = 0, abilityslot = 0, nature = 0, ballseal = 0, shinylock = 0, status = 0;
     u32 additionalflags = 0;
-    u16 playerPartyHighestLevel = GetPlayerPartyHighestLevel(bp);
     gLastPokemonLevelForMoneyCalc = 0;
 
+    u16 playerPartyHighestLevel = GetHighestLevelFromParty(bp->poke_party[0]);
+    u16 levelScalingMinusThree = playerPartyHighestLevel > 3 ? playerPartyHighestLevel - 3 : 1;
+    u16 levelScalingMinusTwo = playerPartyHighestLevel > 2 ? playerPartyHighestLevel - 2 : 1;
+    u16 levelScalingMinusOne = playerPartyHighestLevel > 1 ? playerPartyHighestLevel - 1 : 1;
+    u16 levelScalingPlusOne = playerPartyHighestLevel + 1;
+    u16 levelScalingPlusTwo = playerPartyHighestLevel + 2;
+    
     int partyOrder[pokecount];
     if (randomorder_flag) {
         if (gf_rand() % 2 == 0) {
@@ -289,31 +296,26 @@ void MakeTrainerPokemonParty(struct BATTLE_PARAM *bp, int num, int heapID)
 
             // Level scaling
             if (additionalflags & TRAINER_DATA_EXTRA_TYPE_LEVEL_SCALING) {
-                if (additionalflags & TRAINER_DATA_EXTRA_TYPE_LEVEL_SCALING_0 && playerPartyHighestLevel > level) {
+                if (additionalflags & TRAINER_DATA_EXTRA_TYPE_LEVEL_SCALING_0 && (playerPartyHighestLevel > level)) {
                     level = playerPartyHighestLevel;
                 }
-                else if (additionalflags & TRAINER_DATA_EXTRA_TYPE_LEVEL_SCALING_1 && (playerPartyHighestLevel + 1) > level) {
-                    level = playerPartyHighestLevel + 1;
+                else if (additionalflags & TRAINER_DATA_EXTRA_TYPE_LEVEL_SCALING_1 && (levelScalingPlusOne > level)) {
+                    level = levelScalingPlusOne;
                 }
-                else if (additionalflags & TRAINER_DATA_EXTRA_TYPE_LEVEL_SCALING_2 && (playerPartyHighestLevel + 2) > level) {
-                    level = playerPartyHighestLevel + 2;
+                else if (additionalflags & TRAINER_DATA_EXTRA_TYPE_LEVEL_SCALING_2 && (levelScalingPlusTwo > level)) {
+                    level = levelScalingPlusTwo;
                 }
-                else if (additionalflags & TRAINER_DATA_EXTRA_TYPE_LEVEL_SCALING_MINUS_1 && (playerPartyHighestLevel - 1) > level) {
-                    level = playerPartyHighestLevel - 1;
+                else if (additionalflags & TRAINER_DATA_EXTRA_TYPE_LEVEL_SCALING_MINUS_1 && (levelScalingMinusOne > level)) {
+                    level = levelScalingMinusOne;
                 }
-                else if (additionalflags & TRAINER_DATA_EXTRA_TYPE_LEVEL_SCALING_MINUS_2 && (playerPartyHighestLevel - 2) > level) {
-                    level = playerPartyHighestLevel - 2;
+                else if (additionalflags & TRAINER_DATA_EXTRA_TYPE_LEVEL_SCALING_MINUS_2 && (levelScalingMinusTwo > level)) {
+                    level = levelScalingMinusTwo;
                 }
+            }
+        }
 
-                if (level > 100) {
-                    level = 100;
-                }
-            }
-            else {
-                if ((playerPartyHighestLevel - 3) > level) {
-                  level = playerPartyHighestLevel - 3;
-                }
-            }
+        if (levelScalingMinusThree > level) {
+            level = levelScalingMinusThree;
         }
 
         // Repurposed this var to actually be the highest level in the trainer's party rather than the last
