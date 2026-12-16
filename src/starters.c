@@ -57,6 +57,9 @@ void LONG_CALL CreateStarter_CreateMon(struct PartyPokemon *mon, int species, in
     if (form != 0) {
         SetMonData(mon, MON_DATA_FORM, &form);
     }
+    
+    u16 oranBerry = ITEM_ORAN_BERRY;
+    SetMonData(mon, MON_DATA_HELD_ITEM, &oranBerry);
 }
 
 /**
