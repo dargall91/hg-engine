@@ -2880,7 +2880,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_NONE,
+                .common = ITEM_SHUCA_BERRY,
                 .rare = ITEM_SOFT_SAND,
             },
             .genderRatio = 127,
@@ -2937,7 +2937,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_NONE,
+                .common = ITEM_SHUCA_BERRY,
                 .rare = ITEM_SOFT_SAND,
             },
             .genderRatio = 127,
@@ -3792,7 +3792,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_NONE,
+                .common = ITEM_CHOPLE_BERRY,
                 .rare = ITEM_FOCUS_BAND,
             },
             .genderRatio = 63,
@@ -3849,7 +3849,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_NONE,
+                .common = ITEM_CHOPLE_BERRY,
                 .rare = ITEM_FOCUS_BAND,
             },
             .genderRatio = 63,
@@ -3906,7 +3906,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_NONE,
+                .common = ITEM_CHOPLE_BERRY,
                 .rare = ITEM_FOCUS_BAND,
             },
             .genderRatio = 63,
@@ -4419,7 +4419,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_NONE,
+                .common = ITEM_OCCA_BERRY,
                 .rare = ITEM_SHUCA_BERRY,
             },
             .genderRatio = 127,
@@ -4476,7 +4476,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_NONE,
+                .common = ITEM_OCCA_BERRY,
                 .rare = ITEM_SHUCA_BERRY,
             },
             .genderRatio = 127,
@@ -4818,7 +4818,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_NONE,
+                .common = ITEM_COBA_BERRY,
                 .rare = ITEM_SHARP_BEAK,
             },
             .genderRatio = 127,
@@ -4875,7 +4875,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_NONE,
+                .common = ITEM_COBA_BERRY,
                 .rare = ITEM_SHARP_BEAK,
             },
             .genderRatio = 127,
@@ -4932,7 +4932,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_ASPEAR_BERRY,
+                .common = ITEM_LUM_BERRY,
                 .rare = ITEM_NONE,
             },
             .genderRatio = 127,
@@ -4989,7 +4989,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_ASPEAR_BERRY,
+                .common = ITEM_LUM_BERRY,
                 .rare = ITEM_NEVER_MELT_ICE,
             },
             .genderRatio = 127,
@@ -5502,7 +5502,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_NONE,
+                .common = ITEM_PAYAPA_BERRY,
                 .rare = ITEM_NONE,
             },
             .genderRatio = 127,
@@ -5559,7 +5559,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_NONE,
+                .common = ITEM_PAYAPA_BERRY,
                 .rare = ITEM_NONE,
             },
             .genderRatio = 127,
@@ -5616,7 +5616,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_NONE,
+                .common = ITEM_PASSHO_BERRY,
                 .rare = ITEM_NONE,
             },
             .genderRatio = 127,
@@ -5673,7 +5673,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_NONE,
+                .common = ITEM_PASSHO_BERRY,
                 .rare = ITEM_NONE,
             },
             .genderRatio = 127,
@@ -5730,7 +5730,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_NONE,
+                .common = ITEM_WACAN_BERRY,
                 .rare = ITEM_NONE,
             },
             .genderRatio = 255,
@@ -5787,7 +5787,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_NONE,
+                .common = ITEM_WACAN_BERRY,
                 .rare = ITEM_NONE,
             },
             .genderRatio = 255,
@@ -6186,7 +6186,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_NONE,
+                .common = ITEM_SITRUS_BERRY,
                 .rare = ITEM_LAGGING_TAIL,
             },
             .genderRatio = 127,
@@ -6243,7 +6243,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_NONE,
+                .common = ITEM_KEBIA_BERRY,
                 .rare = ITEM_SMOKE_BALL,
             },
             .genderRatio = 127,
@@ -6300,7 +6300,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_NONE,
+                .common = ITEM_KEBIA_BERRY,
                 .rare = ITEM_SMOKE_BALL,
             },
             .genderRatio = 127,
@@ -7326,7 +7326,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_NONE,
+                .common = ITEM_CHILAN_BERRY,
                 .rare = ITEM_NONE,
             },
             .genderRatio = 0,
@@ -8409,7 +8409,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_NONE,
+                .common = ITEM_HABAN_BERRY,
                 .rare = ITEM_DRAGON_SCALE,
             },
             .genderRatio = 127,
@@ -8466,7 +8466,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_DRAGON_FANG,
+                .common = ITEM_HABAN_BERRY,
                 .rare = ITEM_DRAGON_SCALE,
             },
             .genderRatio = 127,
@@ -8523,7 +8523,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_DRAGON_FANG,
+                .common = ITEM_HABAN_BERRY,
                 .rare = ITEM_DRAGON_SCALE,
             },
             .genderRatio = 127,
@@ -10575,7 +10575,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_NONE,
+                .common = ITEM_CHARTI_BERRY,
                 .rare = ITEM_NONE,
             },
             .genderRatio = 127,
@@ -10917,7 +10917,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_NONE,
+                .common = ITEM_RINDO_BERRY,
                 .rare = ITEM_COBA_BERRY,
             },
             .genderRatio = 127,
@@ -10974,7 +10974,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_NONE,
+                .common = ITEM_RINDO_BERRY,
                 .rare = ITEM_NONE,
             },
             .genderRatio = 127,
@@ -11430,7 +11430,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_NONE,
+                .common = ITEM_KASIB_BERRY,
                 .rare = ITEM_SPELL_TAG,
             },
             .genderRatio = 127,
@@ -11772,8 +11772,8 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_NONE,
-                .rare = ITEM_NONE,
+                .common = ITEM_SILK_SCARF,
+                .rare = ITEM_SILK_SCARF,
             },
             .genderRatio = 127,
             .hatchCycles = 10,
@@ -12228,8 +12228,8 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_NONE,
-                .rare = ITEM_NONE,
+                .common = ITEM_TANGA_BERRY,
+                .rare = ITEM_TANGA_BERRY,
             },
             .genderRatio = 127,
             .hatchCycles = 12,
@@ -12285,7 +12285,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_GRIP_CLAW,
+                .common = ITEM_COLBUR_BERRY,
                 .rare = ITEM_QUICK_CLAW,
             },
             .genderRatio = 127,
@@ -13596,8 +13596,8 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_ASPEAR_BERRY,
-                .rare = ITEM_NONE,
+                .common = ITEM_YACHE_BERRY,
+                .rare = ITEM_ASPEAR_BERRY,
             },
             .genderRatio = 254,
             .hatchCycles = 12,
@@ -24483,7 +24483,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_NONE,
+                .common = ITEM_KASIB_BERRY,
                 .rare = ITEM_NONE,
             },
             .genderRatio = 127,
@@ -24996,7 +24996,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_NONE,
+                .common = ITEM_CHARTI_BERRY,
                 .rare = ITEM_NONE,
             },
             .genderRatio = 127,
@@ -26307,7 +26307,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_GRIP_CLAW,
+                .common = ITEM_COLBUR_BERRY,
                 .rare = ITEM_QUICK_CLAW,
             },
             .genderRatio = 127,
@@ -26421,7 +26421,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_NONE,
+                .common = ITEM_SITRUS_BERRY,
                 .rare = ITEM_LAGGING_TAIL,
             },
             .genderRatio = 127,
@@ -62274,8 +62274,8 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .speed = 0,
             },
             .wildHeldItems = {
-                .common = ITEM_NONE,
-                .rare = ITEM_METAL_COAT,
+                .common = ITEM_BABIRI_BERRY,
+                .rare = ITEM_BABIRI_BERRY,
             },
             .genderRatio = 127,
             .hatchCycles = 12,
