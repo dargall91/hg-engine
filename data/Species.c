@@ -1095,11 +1095,11 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
         .speciesData = {
             .baseStats = {
                 .hp = 30,
-                .attack = 56,
-                .defense = 35,
+                .attack = 61,
+                .defense = 40,
                 .spAttack = 25,
-                .spDefense = 35,
-                .speed = 72,
+                .spDefense = 40,
+                .speed = 77,
             },
             .types = { TYPE_NORMAL, TYPE_NORMAL },
             .catchRate = 255,
