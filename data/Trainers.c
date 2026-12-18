@@ -1132,7 +1132,7 @@ const TrainerData sTrainerData[] = {
             },
             {
                 .ivs = 50,
-                .abilitySlot = TRAINER_POKEMON_ABILITY_2,
+                .abilitySlot = TRAINER_POKEMON_ABILITY_1,
                 .level = 13,
                 .species = SPECIES_PIDGEOTTO,
                 .item = ITEM_ORAN_BERRY,
@@ -18075,7 +18075,7 @@ const TrainerData sTrainerData[] = {
     [290] = {
         .name = "Li",
         .data = {
-            .trainerType = TRAINER_DATA_TYPE_BALL | TRAINER_DATA_TYPE_IV_EV_SET | TRAINER_DATA_TYPE_NATURE_SET,
+            .trainerType = TRAINER_DATA_TYPE_BALL | TRAINER_DATA_TYPE_IV_EV_SET | TRAINER_DATA_TYPE_NATURE_SET | TRAINER_DATA_TYPE_ADDITIONAL_FLAGS,
             .trainerClass = TRAINERCLASS_ELDER,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE | F_EXPERT_ATTACKS,
@@ -18091,6 +18091,7 @@ const TrainerData sTrainerData[] = {
                 .setIvs = { .hp = 31, .attack = 31, .defense = 31, .speed = 31, .spAttack = 31, .spDefense = 31 },
                 .setEvs = { .hp = 0, .attack = 0, .defense = 0, .speed = 0, .spAttack = 0, .spDefense = 0 },
                 .nature = NATURE_HARDY,
+                .additionalFlags = TRAINER_DATA_EXTRA_TYPE_LEVEL_SCALING_MINUS_1,
                 .ballSeal = 0,
             },
             {
@@ -18102,17 +18103,19 @@ const TrainerData sTrainerData[] = {
                 .setIvs = { .hp = 31, .attack = 31, .defense = 31, .speed = 31, .spAttack = 31, .spDefense = 31 },
                 .setEvs = { .hp = 0, .attack = 0, .defense = 0, .speed = 0, .spAttack = 0, .spDefense = 0 },
                 .nature = NATURE_HARDY,
+                .additionalFlags = TRAINER_DATA_EXTRA_TYPE_LEVEL_SCALING_0,
                 .ballSeal = 0,
             },
             {
                 .ivs = 0,
-                .abilitySlot = TRAINER_POKEMON_ABILITY_1,
+                .abilitySlot = TRAINER_POKEMON_ABILITY_2,
                 .level = 10,
                 .species = SPECIES_HOOTHOOT,
                 .ball = ITEM_POKE_BALL,
                 .setIvs = { .hp = 31, .attack = 31, .defense = 31, .speed = 31, .spAttack = 31, .spDefense = 31 },
                 .setEvs = { .hp = 0, .attack = 0, .defense = 0, .speed = 0, .spAttack = 0, .spDefense = 0 },
                 .nature = NATURE_HARDY,
+                .additionalFlags = TRAINER_DATA_EXTRA_TYPE_LEVEL_SCALING_1,
                 .ballSeal = 0,
             },
         },
