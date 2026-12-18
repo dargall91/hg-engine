@@ -15044,6 +15044,10 @@
         "Move": "MOVE_FLAIL"
       },
       {
+        "Level": 24,
+        "Move": "MOVE_AQUA_CUTTER"
+      },
+      {
         "Level": 27,
         "Move": "MOVE_AQUA_RING"
       },
@@ -15157,6 +15161,10 @@
       {
         "Level": 21,
         "Move": "MOVE_FLAIL"
+      },
+      {
+        "Level": 24,
+        "Move": "MOVE_AQUA_CUTTER"
       },
       {
         "Level": 27,
