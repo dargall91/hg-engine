@@ -51,6 +51,13 @@ BOOL ScrCmd_GiveEgg(SCRIPTCONTEXT *ctx)
         SetEggStats(pokemon, species, 1, profile, 3, val);
 
         SetMonData(pokemon, MON_DATA_FORM, &form); // add form capability
+        u8 maxIvs = MAX_IVS;
+        SetMonData(pokemon, MON_DATA_HP_IV, &maxIvs);
+        SetMonData(pokemon, MON_DATA_ATK_IV, &maxIvs);
+        SetMonData(pokemon, MON_DATA_DEF_IV, &maxIvs);
+        SetMonData(pokemon, MON_DATA_SPEED_IV, &maxIvs);
+        SetMonData(pokemon, MON_DATA_SPATK_IV, &maxIvs);
+        SetMonData(pokemon, MON_DATA_SPDEF_IV, &maxIvs);
 
         ClearMonMoves(pokemon);
         InitBoxMonMoveset(&pokemon->box);
@@ -96,6 +103,14 @@ BOOL ScrCmd_GiveTogepiEgg(SCRIPTCONTEXT *ctx)
     ZeroMonData(togepi);
 
     SetEggStats(togepi, SPECIES_TOGEPI, 1, profile, 3, sub_02017FE4(1, 13));
+
+    u8 maxIvs = MAX_IVS;
+    SetMonData(togepi, MON_DATA_HP_IV, &maxIvs);
+    SetMonData(togepi, MON_DATA_ATK_IV, &maxIvs);
+    SetMonData(togepi, MON_DATA_DEF_IV, &maxIvs);
+    SetMonData(togepi, MON_DATA_SPEED_IV, &maxIvs);
+    SetMonData(togepi, MON_DATA_SPATK_IV, &maxIvs);
+    SetMonData(togepi, MON_DATA_SPDEF_IV, &maxIvs);
 
     // SetMonData(togepi, MON_DATA_FORM, &form); // add form capability
 
