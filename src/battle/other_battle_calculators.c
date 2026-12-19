@@ -130,7 +130,7 @@ const u16 TriageMovesList[] = {
     MOVE_WISH,
 };
 
-const u16 BallAndBombMoveList[] = {
+u16 BallAndBombMoveList[26] = {
     MOVE_ACID_SPRAY,
     MOVE_AURA_SPHERE,
     MOVE_BARRAGE,
