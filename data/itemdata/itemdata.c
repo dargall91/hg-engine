@@ -2938,7 +2938,7 @@ const ITEMDATA __data[] =
 
 [ITEM_HP_UP] =
 {
-    ITEM_PRICE(100),
+    ITEM_PRICE(25),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -3003,7 +3003,7 @@ const ITEMDATA __data[] =
 
 [ITEM_PROTEIN] =
 {
-    ITEM_PRICE(100),
+    ITEM_PRICE(25),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -3068,7 +3068,7 @@ const ITEMDATA __data[] =
 
 [ITEM_IRON] =
 {
-    ITEM_PRICE(100),
+    ITEM_PRICE(25),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -3133,7 +3133,7 @@ const ITEMDATA __data[] =
 
 [ITEM_CARBOS] =
 {
-    ITEM_PRICE(100),
+    ITEM_PRICE(25),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -3198,7 +3198,7 @@ const ITEMDATA __data[] =
 
 [ITEM_CALCIUM] =
 {
-    ITEM_PRICE(100),
+    ITEM_PRICE(25),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -3393,7 +3393,7 @@ const ITEMDATA __data[] =
 
 [ITEM_ZINC] =
 {
-    ITEM_PRICE(100),
+    ITEM_PRICE(25),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -41938,7 +41938,7 @@ const ITEMDATA __data[] =
 
 [ITEM_ABILITY_CAPSULE] =
 {
-    ITEM_PRICE(1000),
+    ITEM_PRICE(500),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -104403,7 +104403,7 @@ const ITEMDATA __data[] =
 
 [ITEM_ABILITY_PATCH] =
 {
-    ITEM_PRICE(1000),
+    ITEM_PRICE(500),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -174538,7 +174538,7 @@ const ITEMDATA __data[] =
 
 [ITEM_SUPER_HP_UP] =
 {
-    ITEM_PRICE(300),
+    ITEM_PRICE(75),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -174603,7 +174603,7 @@ const ITEMDATA __data[] =
 
 [ITEM_SUPER_PROTEIN] =
 {
-    ITEM_PRICE(300),
+    ITEM_PRICE(75),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -174668,7 +174668,7 @@ const ITEMDATA __data[] =
 
 [ITEM_SUPER_IRON] =
 {
-    ITEM_PRICE(300),
+    ITEM_PRICE(75),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -174733,7 +174733,7 @@ const ITEMDATA __data[] =
 
 [ITEM_SUPER_CALCIUM] =
 {
-    ITEM_PRICE(300),
+    ITEM_PRICE(75),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -174798,7 +174798,7 @@ const ITEMDATA __data[] =
 
 [ITEM_SUPER_ZINC] =
 {
-    ITEM_PRICE(300),
+    ITEM_PRICE(75),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -174863,7 +174863,7 @@ const ITEMDATA __data[] =
 
 [ITEM_SUPER_CARBOS] =
 {
-    ITEM_PRICE(300),
+    ITEM_PRICE(75),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -174928,7 +174928,7 @@ const ITEMDATA __data[] =
 
 [ITEM_HYPER_HP_UP] =
 {
-    ITEM_PRICE(900),
+    ITEM_PRICE(225),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -174993,7 +174993,7 @@ const ITEMDATA __data[] =
 
 [ITEM_HYPER_PROTEIN] =
 {
-    ITEM_PRICE(900),
+    ITEM_PRICE(225),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -175058,7 +175058,7 @@ const ITEMDATA __data[] =
 
 [ITEM_HYPER_IRON] =
 {
-    ITEM_PRICE(900),
+    ITEM_PRICE(225),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -175123,7 +175123,7 @@ const ITEMDATA __data[] =
 
 [ITEM_HYPER_CALCIUM] =
 {
-    ITEM_PRICE(900),
+    ITEM_PRICE(225),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -175188,7 +175188,7 @@ const ITEMDATA __data[] =
 
 [ITEM_HYPER_ZINC] =
 {
-    ITEM_PRICE(900),
+    ITEM_PRICE(225),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -175253,7 +175253,7 @@ const ITEMDATA __data[] =
 
 [ITEM_HYPER_CARBOS] =
 {
-    ITEM_PRICE(900),
+    ITEM_PRICE(225),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -175318,7 +175318,7 @@ const ITEMDATA __data[] =
 
 [ITEM_MAX_HP_UP] =
 {
-    ITEM_PRICE(2100),
+    ITEM_PRICE(525),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -175383,7 +175383,7 @@ const ITEMDATA __data[] =
 
 [ITEM_MAX_PROTEIN] =
 {
-    ITEM_PRICE(2100),
+    ITEM_PRICE(525),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -175448,7 +175448,7 @@ const ITEMDATA __data[] =
 
 [ITEM_MAX_IRON] =
 {
-    ITEM_PRICE(2100),
+    ITEM_PRICE(525),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -175513,7 +175513,7 @@ const ITEMDATA __data[] =
 
 [ITEM_MAX_CALCIUM] =
 {
-    ITEM_PRICE(2100),
+    ITEM_PRICE(525),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -175578,7 +175578,7 @@ const ITEMDATA __data[] =
 
 [ITEM_MAX_ZINC] =
 {
-    ITEM_PRICE(2100),
+    ITEM_PRICE(525),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -175643,7 +175643,7 @@ const ITEMDATA __data[] =
 
 [ITEM_MAX_CARBOS] =
 {
-    ITEM_PRICE(2100),
+    ITEM_PRICE(525),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
