@@ -1296,8 +1296,8 @@ int UNUSED SwitchInAbilityCheck(void *bw, struct BattleStruct *sp)
                         BOOL healAlly = (BattleTypeGet(bw) & (BATTLE_TYPE_DOUBLES | BATTLE_TYPE_MULTI)) && sp->battlemon[ally].hp;
                         int healTarget = healAlly ? ally : client_no;
 
+                        sp->battlemon[client_no].ability_activated_flag = 1;
                         if ((u32)sp->battlemon[healTarget].hp != sp->battlemon[healTarget].maxhp) {
-                            sp->battlemon[client_no].ability_activated_flag = 1;
                             sp->hp_calc_work = sp->battlemon[healTarget].maxhp / (healAlly ? 4 : 3);
                             sp->battlerIdTemp = client_no;
                             sp->state_client = healTarget;
