@@ -130,7 +130,7 @@ const u16 TriageMovesList[] = {
     MOVE_WISH,
 };
 
-u16 BallAndBombMoveList[26] = {
+u16 BallAndBombMoveList[27] = {
     MOVE_ACID_SPRAY,
     MOVE_AURA_SPHERE,
     MOVE_BARRAGE,
@@ -157,6 +157,7 @@ u16 BallAndBombMoveList[26] = {
     MOVE_SYRUP_BOMB,
     MOVE_WEATHER_BALL,
     MOVE_ZAP_CANNON,
+    MOVE_ELECTRO_BOMB
 };
 
 const u16 WindMoveTable[] = {

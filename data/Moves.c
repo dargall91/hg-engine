@@ -13222,7 +13222,7 @@ const MoveSourceEntry sMoveSource[NUM_OF_MOVES + 1] = {
         .battle = {
             .target = RANGE_SINGLE_TARGET,
             .priority = 0,
-            .flags = FLAG_MIRROR_MOVE,
+            .flags = FLAG_MIRROR_MOVE | FLAG_PROTECT,
         },
         .contest = {
             .appeal = 0,
@@ -25055,6 +25055,33 @@ const MoveSourceEntry sMoveSource[NUM_OF_MOVES + 1] = {
             .contestType = CONTEST_COOL,
         },
         .description = "The foe is raked\\nwith a sharp talons.\\nIt always results in\\na critical hit.",
+    },
+
+    [MOVE_ELECTRO_BOMB] = {
+        .names = {
+            .name = "Electro Bomb",
+            .capsName = "ELECTRO BOMB",
+            .fullName = "Electro Bomb",
+        },
+        .data = {
+            .effect = MOVE_EFFECT_BURN_HIT,
+            .split = SPLIT_SPECIAL,
+            .power = 80,
+            .type = TYPE_ELECTRIC,
+            .accuracy = 100,
+            .pp = 10,
+            .effectChance = 30,
+        },
+        .battle = {
+            .target = RANGE_SINGLE_TARGET,
+            .priority = 0,
+            .flags = FLAG_MIRROR_MOVE | FLAG_PROTECT,
+        },
+        .contest = {
+            .appeal = 0,
+            .contestType = CONTEST_COOL,
+        },
+        .description = "An explosive burst\\nof electricity is\\nthrown at the\\nfoe. It may also\\nburn the target.",
     },
 
     [NUM_OF_MOVES] = {

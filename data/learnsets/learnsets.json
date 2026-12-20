@@ -12610,6 +12610,10 @@
   "SPECIES_ELECTRODE": {
     "LevelMoves": [
       {
+        "Level": 0,
+        "Move": "MOVE_DISCHARGE"
+      },
+      {
         "Level": 1,
         "Move": "MOVE_CHARGE"
       },
@@ -12651,7 +12655,7 @@
       },
       {
         "Level": 35,
-        "Move": "MOVE_DISCHARGE"
+        "Move": "MOVE_ELECTRO_BOMB"
       },
       {
         "Level": 40,
