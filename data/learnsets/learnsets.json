@@ -6142,10 +6142,6 @@
         "Move": "MOVE_QUICK_ATTACK"
       },
       {
-        "Level": 28,
-        "Move": "MOVE_SHOCK_WAVE"
-      },
-      {
         "Level": 30,
         "Move": "MOVE_POWER_GEM"
       },
@@ -6294,10 +6290,6 @@
       {
         "Level": 25,
         "Move": "MOVE_QUICK_ATTACK"
-      },
-      {
-        "Level": 28,
-        "Move": "MOVE_SHOCK_WAVE"
       },
       {
         "Level": 32,
