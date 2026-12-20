@@ -85,6 +85,7 @@ int CalcBaseDamage(void *bw, struct BattleStruct *sp, int moveno, u32 side_cond 
         client.sp_defense = BattlePokemonParamGet(sp, i, BATTLE_MON_DATA_SPDEF, NULL);
         client.atkstate = BattlePokemonParamGet(sp, i, BATTLE_MON_DATA_STATE_ATK, NULL) - 6;
         client.defstate = BattlePokemonParamGet(sp, i, BATTLE_MON_DATA_STATE_DEF, NULL) - 6;
+        client.spestate = BattlePokemonParamGet(sp, i, BATTLE_MON_DATA_STATE_SPE, NULL) - 6;
         client.spatkstate = BattlePokemonParamGet(sp, i, BATTLE_MON_DATA_STATE_SPATK, NULL) - 6;
         client.spdefstate = BattlePokemonParamGet(sp, i, BATTLE_MON_DATA_STATE_SPDEF, NULL) - 6;
 
@@ -134,6 +135,7 @@ int CalcBaseDamage(void *bw, struct BattleStruct *sp, int moveno, u32 side_cond 
         damageCalc.clients[attacker].sp_defense = GetMonData(pp, MON_DATA_SPECIAL_DEFENSE, 0);
         damageCalc.clients[attacker].atkstate = 0;
         damageCalc.clients[attacker].defstate = 0;
+        damageCalc.clients[attacker].spestate = 0;
         damageCalc.clients[attacker].spatkstate = 0;
         damageCalc.clients[attacker].spdefstate = 0;
         damageCalc.clients[attacker].positiveStatBoosts = 0;

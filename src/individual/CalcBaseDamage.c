@@ -104,30 +104,30 @@ int UNUSED CalcBaseDamageInternal(struct BattleSystem *bw, struct BattleStruct *
             movepower = movepower > 150 ? 150 : movepower;
         }
         break;
-    case MOVE_ELECTRO_BALL:
-        if (DefendingMon.speed == 0) {
-            movepower = 40;
-        } else {
-            switch (AttackingMon.speed / DefendingMon.speed) {
-            case 0:
-                movepower = 40;
-                break;
-            case 1:
-                movepower = 60;
-                break;
-            case 2:
-                movepower = 80;
-                break;
-            case 3:
-                movepower = 120;
-                break;
-            // 4 or higher
-            default:
-                movepower = 150;
-                break;
-            }
-        }
-        break;
+    // case MOVE_ELECTRO_BALL:
+    //     if (DefendingMon.speed == 0) {
+    //         movepower = 40;
+    //     } else {
+    //         switch (AttackingMon.speed / DefendingMon.speed) {
+    //         case 0:
+    //             movepower = 40;
+    //             break;
+    //         case 1:
+    //             movepower = 60;
+    //             break;
+    //         case 2:
+    //             movepower = 80;
+    //             break;
+    //         case 3:
+    //             movepower = 120;
+    //             break;
+    //         // 4 or higher
+    //         default:
+    //             movepower = 150;
+    //             break;
+    //         }
+    //     }
+    //     break;
     // Weight-based
     case MOVE_LOW_KICK:
     case MOVE_GRASS_KNOT:
@@ -999,6 +999,9 @@ int UNUSED CalcBaseDamageInternal(struct BattleSystem *bw, struct BattleStruct *
     } else if (moveno == MOVE_BODY_PRESS) {
         AttackingMon.attack = AttackingMon.defense;
         AttackingMon.atkstate = AttackingMon.defstate;
+    } else if (moveno == MOVE_ELECTRO_BALL) {
+        AttackingMon.sp_attack = AttackingMon.speed;
+        AttackingMon.spatkstate = AttackingMon.spestate;
     }
 
 #ifdef DEBUG_DAMAGE_CALC

@@ -1810,6 +1810,7 @@ struct PACKED sDamageCalc {
     u32 sp_defense;
     s8 atkstate;
     s8 defstate;
+    s8 spestate;
     s8 spatkstate;
     s8 spdefstate;
     u8 positiveStatBoosts;
