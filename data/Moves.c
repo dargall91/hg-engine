@@ -25054,7 +25054,7 @@ const MoveSourceEntry sMoveSource[NUM_OF_MOVES + 1] = {
             .appeal = APPEAL_BASIC,
             .contestType = CONTEST_COOL,
         },
-        .description = "The foe is raked\\nwith a sharp talons.\\nIt always results in\\na critical hit.",
+        .description = "The foe is raked\\nwith sharp talons.\\nIt always results in\\na critical hit.",
     },
 
     [MOVE_ELECTRO_BOMB] = {

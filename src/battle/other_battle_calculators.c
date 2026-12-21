@@ -130,7 +130,7 @@ const u16 TriageMovesList[] = {
     MOVE_WISH,
 };
 
-u16 BallAndBombMoveList[27] = {
+u16 BallAndBombMoveList[29] = {
     MOVE_ACID_SPRAY,
     MOVE_AURA_SPHERE,
     MOVE_BARRAGE,
@@ -157,7 +157,9 @@ u16 BallAndBombMoveList[27] = {
     MOVE_SYRUP_BOMB,
     MOVE_WEATHER_BALL,
     MOVE_ZAP_CANNON,
-    MOVE_ELECTRO_BOMB
+    MOVE_ELECTRO_BOMB,
+    MOVE_SELF_DESTRUCT,
+    MOVE_EXPLOSION
 };
 
 const u16 WindMoveTable[] = {
@@ -178,6 +180,7 @@ const u16 WindMoveTable[] = {
     MOVE_TWISTER,
     MOVE_WHIRLWIND,
     MOVE_WILDBOLT_STORM,
+    MOVE_AIR_SLASH
 };
 
 // List of multi-strike moves
@@ -420,7 +423,7 @@ u16 DynamaxBannedWeightMoveList[6] = {
     MOVE_HEAT_CRASH,
 };
 
-u16 PunchingMoveTable[27] = {
+u16 PunchingMoveTable[28] = {
     MOVE_BULLET_PUNCH,
     MOVE_COMET_PUNCH,
     MOVE_DIZZY_PUNCH,
@@ -447,7 +450,8 @@ u16 PunchingMoveTable[27] = {
     MOVE_WICKED_BLOW,
     MOVE_DOUBLE_SHOCK,
     MOVE_POISON_JAB,
-    MOVE_WING_ATTACK
+    MOVE_WING_ATTACK,
+    MOVE_BUG_SLUG
 };
 
 u16 BitingMoveTable[11] = {
@@ -475,7 +479,7 @@ u16 PulseMoveTable[8] = {
     MOVE_FLAME_PULSE
 };
 
-u16 SlicingMoveTable[31] = {
+u16 SlicingMoveTable[32] = {
     MOVE_AERIAL_ACE,
     MOVE_AIR_CUTTER,
     MOVE_AIR_SLASH,
@@ -507,6 +511,7 @@ u16 SlicingMoveTable[31] = {
     MOVE_STONE_AXE,
     MOVE_TACHYON_CUTTER,
     MOVE_X_SCISSOR,
+    MOVE_RAKE
 };
 
 u16 DanceMoveTable[] = {
