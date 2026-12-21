@@ -5771,7 +5771,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .hp = 60,
                 .attack = 50,
                 .defense = 70,
-                .spAttack = 95,
+                .spAttack = 115,
                 .spDefense = 80,
                 .speed = 150,
             },
