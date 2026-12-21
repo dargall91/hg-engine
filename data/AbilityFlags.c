@@ -326,4 +326,5 @@ const AbilityFlags UNUSED sAbilityFlags[] = {
     [ABILITY_ROCK_AND_ROLL] = { .disabledByNeutralizingGas = TRUE },
     [ABILITY_SPEWING_FLAMES] = { .disabledByNeutralizingGas = TRUE },
     [ABILITY_DIMENSIONAL_SHIFT] = { .disabledByNeutralizingGas = TRUE },
+    [ABILITY_SPHERE_POWER] = { .disabledByNeutralizingGas = TRUE },
 };

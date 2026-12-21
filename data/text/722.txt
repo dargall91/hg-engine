@@ -319,5 +319,6 @@ Placeholder
 Burns the attacker upon\ntaking damage.
 Halves the damage from\ncontact moves.
 Raises Defense and Sp. Def\nwhen Speed is raised.
+Burns the attacker upon\ntaking damage.
 Twists the dimensions\ninto Trick Room.
 Boosts the power of\nball and bomb moves.
