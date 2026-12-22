@@ -2131,7 +2131,7 @@
       },
       {
         "Level": 13,
-        "Move": "MOVE_PURSUIT"
+        "Move": "MOVE_PLUCK"
       },
       {
         "Level": 17,
@@ -2139,7 +2139,7 @@
       },
       {
         "Level": 21,
-        "Move": "MOVE_ESPER_WING"
+        "Move": "MOVE_NIGHT_SLASH"
       },
       {
         "Level": 25,
@@ -2243,7 +2243,7 @@
       },
       {
         "Level": 13,
-        "Move": "MOVE_PURSUIT"
+        "Move": "MOVE_PLUCK"
       },
       {
         "Level": 17,
@@ -2251,7 +2251,7 @@
       },
       {
         "Level": 22,
-        "Move": "MOVE_ESPER_WING"
+        "Move": "MOVE_NIGHT_SLASH"
       },
       {
         "Level": 27,
@@ -21125,7 +21125,7 @@
       },
       {
         "Level": 38,
-        "Move": "MOVE_SKY_UPPERCUT"
+        "Move": "MOVE_VICTORY_DANCE"
       },
       {
         "Level": 41,
@@ -21440,7 +21440,8 @@
       "MOVE_RAGE_POWDER",
       "MOVE_ELECTROWEB",
       "MOVE_MEGAHORN",
-      "MOVE_LUNGE"
+      "MOVE_LUNGE",
+      "MOVE_FELL_STINGER"
     ],
     "TutorMoves": [
       "MOVE_SIGNAL_BEAM",
@@ -21580,7 +21581,8 @@
       "MOVE_RAGE_POWDER",
       "MOVE_ELECTROWEB",
       "MOVE_MEGAHORN",
-      "MOVE_LUNGE"
+      "MOVE_LUNGE",
+      "MOVE_FELL_STINGER"
     ],
     "TutorMoves": [
       "MOVE_SIGNAL_BEAM",
