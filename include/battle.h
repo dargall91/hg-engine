@@ -1886,7 +1886,7 @@ extern u8 TypeEffectivenessTable[][3];
 
 extern u8 HeldItemPowerUpTable[36][2];
 
-extern u16 BallAndBombMoveList[29];
+extern u16 BallAndBombMoveList[30];
 
 extern u16 PunchingMoveTable[28];
 
