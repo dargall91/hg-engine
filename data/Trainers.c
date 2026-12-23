@@ -43437,7 +43437,7 @@ const TrainerData sTrainerData[] = {
         .party = {
             {
                 .ivs = 250,
-                .abilitySlot = TRAINER_POKEMON_ABILITY_1,
+                .abilitySlot = TRAINER_POKEMON_ABILITY_HIDDEN,
                 .level = 40,
                 .species = SPECIES_DRAGONITE,
                 .item = ITEM_SITRUS_BERRY,
