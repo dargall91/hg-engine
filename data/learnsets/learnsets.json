@@ -9150,7 +9150,8 @@
       "MOVE_ROCK_CLIMB",
       "MOVE_AUTOTOMIZE",
       "MOVE_WIDE_GUARD",
-      "MOVE_DYNAMIC_PUNCH"
+      "MOVE_DYNAMIC_PUNCH",
+      "MOVE_SHELL_SMASH"
     ],
     "TutorMoves": [
       "MOVE_FIRE_PUNCH",
@@ -9276,7 +9277,8 @@
       "MOVE_ROCK_CLIMB",
       "MOVE_AUTOTOMIZE",
       "MOVE_WIDE_GUARD",
-      "MOVE_DYNAMIC_PUNCH"
+      "MOVE_DYNAMIC_PUNCH",
+      "MOVE_SHELL_SMASH"
     ],
     "TutorMoves": [
       "MOVE_FIRE_PUNCH",
@@ -9408,7 +9410,8 @@
       "MOVE_ROCK_CLIMB",
       "MOVE_AUTOTOMIZE",
       "MOVE_WIDE_GUARD",
-      "MOVE_DYNAMIC_PUNCH"
+      "MOVE_DYNAMIC_PUNCH",
+      "MOVE_SHELL_SMASH"
     ],
     "TutorMoves": [
       "MOVE_FIRE_PUNCH",
@@ -11195,10 +11198,6 @@
       {
         "Level": 0,
         "Move": "MOVE_SPIKE_CANNON"
-      },
-      {
-        "Level": 1,
-        "Move": "MOVE_SHELL_SMASH"
       },
       {
         "Level": 1,
@@ -15916,7 +15915,8 @@
       "MOVE_TRIPLE_AXEL",
       "MOVE_STORED_POWER",
       "MOVE_BODY_SLAM",
-      "MOVE_NASTY_PLOT"
+      "MOVE_NASTY_PLOT",
+      "MOVE_VACUUM_WAVE"
     ]
   },
   "SPECIES_ELECTABUZZ": {
@@ -28158,7 +28158,8 @@
       "MOVE_ROLLOUT",
       "MOVE_EARTH_POWER",
       "MOVE_INFERNO",
-      "MOVE_GUARD_SWAP"
+      "MOVE_GUARD_SWAP",
+      "MOVE_SHELL_SMASH"
     ],
     "TutorMoves": [
       "MOVE_SNORE",
@@ -28281,7 +28282,8 @@
       "MOVE_ROLLOUT",
       "MOVE_EARTH_POWER",
       "MOVE_INFERNO",
-      "MOVE_GUARD_SWAP"
+      "MOVE_GUARD_SWAP",
+      "MOVE_SHELL_SMASH"
     ],
     "TutorMoves": [
       "MOVE_SNORE",
@@ -30804,7 +30806,8 @@
       "MOVE_ZEN_HEADBUTT",
       "MOVE_STORED_POWER",
       "MOVE_BODY_SLAM",
-      "MOVE_NASTY_PLOT"
+      "MOVE_NASTY_PLOT",
+      "MOVE_VACUUM_WAVE"
     ]
   },
   "SPECIES_ELEKID": {
