@@ -13858,7 +13858,7 @@ const ITEMDATA __data[] =
 
 [ITEM_BRIGHT_POWDER] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_ACC_REDUCE,
     .holdEffectParam = 10,
     .pluckEffect = 0,
@@ -13923,7 +13923,7 @@ const ITEMDATA __data[] =
 
 [ITEM_WHITE_HERB] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_STATDOWN_RESTORE,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -14248,7 +14248,7 @@ const ITEMDATA __data[] =
 
 [ITEM_MENTAL_HERB] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_HEAL_MENTAL_CONDITIONS,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -14313,7 +14313,7 @@ const ITEMDATA __data[] =
 
 [ITEM_CHOICE_BAND] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_CHOICE_ATK,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -15093,7 +15093,7 @@ const ITEMDATA __data[] =
 
 [ITEM_SCOPE_LENS] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_CRITRATE_UP,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -15223,7 +15223,7 @@ const ITEMDATA __data[] =
 
 [ITEM_LEFTOVERS] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_HP_RESTORE_GRADUAL,
     .holdEffectParam = 10,
     .pluckEffect = 0,
@@ -16458,7 +16458,7 @@ const ITEMDATA __data[] =
 
 [ITEM_SHELL_BELL] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_HP_RESTORE_ON_DMG,
     .holdEffectParam = 8,
     .pluckEffect = 0,
@@ -17238,7 +17238,7 @@ const ITEMDATA __data[] =
 
 [ITEM_WIDE_LENS] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_ACCURACY_UP,
     .holdEffectParam = 10,
     .pluckEffect = 0,
@@ -17303,7 +17303,7 @@ const ITEMDATA __data[] =
 
 [ITEM_MUSCLE_BAND] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_POWER_UP_PHYS,
     .holdEffectParam = 10,
     .pluckEffect = 0,
@@ -17368,7 +17368,7 @@ const ITEMDATA __data[] =
 
 [ITEM_WISE_GLASSES] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_POWER_UP_SPEC,
     .holdEffectParam = 10,
     .pluckEffect = 0,
@@ -17433,7 +17433,7 @@ const ITEMDATA __data[] =
 
 [ITEM_EXPERT_BELT] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_POWER_UP_SE,
     .holdEffectParam = 20,
     .pluckEffect = 0,
@@ -17563,7 +17563,7 @@ const ITEMDATA __data[] =
 
 [ITEM_LIFE_ORB] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_HP_DRAIN_ON_ATK,
     .holdEffectParam = 30,
     .pluckEffect = 0,
@@ -17628,7 +17628,7 @@ const ITEMDATA __data[] =
 
 [ITEM_POWER_HERB] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_CHARGE_SKIP,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -17693,7 +17693,7 @@ const ITEMDATA __data[] =
 
 [ITEM_TOXIC_ORB] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_PSN_USER,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -17758,7 +17758,7 @@ const ITEMDATA __data[] =
 
 [ITEM_FLAME_ORB] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_BRN_USER,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -17888,7 +17888,7 @@ const ITEMDATA __data[] =
 
 [ITEM_FOCUS_SASH] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_ENDURE,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -17953,7 +17953,7 @@ const ITEMDATA __data[] =
 
 [ITEM_ZOOM_LENS] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_ACCURACY_UP_SLOWER,
     .holdEffectParam = 20,
     .pluckEffect = 0,
@@ -18018,7 +18018,7 @@ const ITEMDATA __data[] =
 
 [ITEM_METRONOME] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_BOOST_REPEATED,
     .holdEffectParam = 10,
     .pluckEffect = 0,
@@ -18083,7 +18083,7 @@ const ITEMDATA __data[] =
 
 [ITEM_IRON_BALL] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_SPEED_DOWN_GROUNDED,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -18148,7 +18148,7 @@ const ITEMDATA __data[] =
 
 [ITEM_LAGGING_TAIL] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_PRIORITY_DOWN,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -18213,7 +18213,7 @@ const ITEMDATA __data[] =
 
 [ITEM_DESTINY_KNOT] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_RECIPROCATE_INFAT,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -18278,7 +18278,7 @@ const ITEMDATA __data[] =
 
 [ITEM_BLACK_SLUDGE] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_HP_RESTORE_PSN_TYPE,
     .holdEffectParam = 16,
     .pluckEffect = 0,
@@ -18668,7 +18668,7 @@ const ITEMDATA __data[] =
 
 [ITEM_CHOICE_SCARF] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_CHOICE_SPEED,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -19188,7 +19188,7 @@ const ITEMDATA __data[] =
 
 [ITEM_SHED_SHELL] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_SWITCH,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -19253,7 +19253,7 @@ const ITEMDATA __data[] =
 
 [ITEM_BIG_ROOT] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_LEECH_BOOST,
     .holdEffectParam = 30,
     .pluckEffect = 0,
@@ -19318,7 +19318,7 @@ const ITEMDATA __data[] =
 
 [ITEM_CHOICE_SPECS] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_CHOICE_SPATK,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -34983,7 +34983,7 @@ const ITEMDATA __data[] =
 
 [ITEM_EVIOLITE] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_EVIOLITE,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -35113,7 +35113,7 @@ const ITEMDATA __data[] =
 
 [ITEM_ROCKY_HELMET] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_DAMAGE_ON_CONTACT,
     .holdEffectParam = 6, // attacker takes 1/6th health damage,
     .pluckEffect = 0,
@@ -35178,7 +35178,7 @@ const ITEMDATA __data[] =
 
 [ITEM_AIR_BALLOON] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_UNGROUND_DESTROYED_ON_HIT,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -35243,7 +35243,7 @@ const ITEMDATA __data[] =
 
 [ITEM_RED_CARD] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_FORCE_SWITCH_ON_DAMAGE,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -35373,7 +35373,7 @@ const ITEMDATA __data[] =
 
 [ITEM_BINDING_BAND] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_TRAPPING_DAMAGE_UP,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -35438,7 +35438,7 @@ const ITEMDATA __data[] =
 
 [ITEM_ABSORB_BULB] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_BOOST_SPECIAL_ATTACK_ON_WATER_HIT,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -35503,7 +35503,7 @@ const ITEMDATA __data[] =
 
 [ITEM_CELL_BATTERY] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_BOOST_ATK_ON_ELECTRIC_HIT,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -35568,7 +35568,7 @@ const ITEMDATA __data[] =
 
 [ITEM_EJECT_BUTTON] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_SWITCH_OUT_WHEN_HIT,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -41548,7 +41548,7 @@ const ITEMDATA __data[] =
 
 [ITEM_WEAKNESS_POLICY] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_BOOST_ATK_AND_SPATK_ON_SE,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -41613,7 +41613,7 @@ const ITEMDATA __data[] =
 
 [ITEM_ASSAULT_VEST] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_SPDEF_BOOST_NO_STATUS_MOVES,
     .holdEffectParam = 50,
     .pluckEffect = 0,
@@ -42198,7 +42198,7 @@ const ITEMDATA __data[] =
 
 [ITEM_SNOWBALL] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_BOOST_ATK_ON_ICE_HIT,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -42263,7 +42263,7 @@ const ITEMDATA __data[] =
 
 [ITEM_SAFETY_GOGGLES] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_SPORE_POWDER_IMMUNITY,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -55003,7 +55003,7 @@ const ITEMDATA __data[] =
 
 [ITEM_ADRENALINE_ORB] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_INTIMIDATE_BOOST_SPEED,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -57148,7 +57148,7 @@ const ITEMDATA __data[] =
 
 [ITEM_TERRAIN_EXTENDER] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_EXTEND_TERRAIN,
     .holdEffectParam = 3,
     .pluckEffect = 0,
@@ -57213,7 +57213,7 @@ const ITEMDATA __data[] =
 
 [ITEM_PROTECTIVE_PADS] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_PREVENT_CONTACT_EFFECTS,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -57278,7 +57278,7 @@ const ITEMDATA __data[] =
 
 [ITEM_ELECTRIC_SEED] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_BOOST_DEF_ON_ELECRIC_TERRAIN,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -57343,7 +57343,7 @@ const ITEMDATA __data[] =
 
 [ITEM_PSYCHIC_SEED] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_BOOST_SPDEF_ON_PSYCHIC_TERRAIN,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -57408,7 +57408,7 @@ const ITEMDATA __data[] =
 
 [ITEM_MISTY_SEED] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_BOOST_SPDEF_ON_MISTY_TERRAIN,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -57473,7 +57473,7 @@ const ITEMDATA __data[] =
 
 [ITEM_GRASSY_SEED] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_BOOST_DEF_ON_GRASSY_TERRAIN,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -72683,7 +72683,7 @@ const ITEMDATA __data[] =
 
 [ITEM_THROAT_SPRAY] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_BOOST_SPATK_ON_SOUND_MOVE,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -72748,7 +72748,7 @@ const ITEMDATA __data[] =
 
 [ITEM_EJECT_PACK] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_SWITCH_OUT_ON_STAT_DROP,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -72813,7 +72813,7 @@ const ITEMDATA __data[] =
 
 [ITEM_HEAVY_DUTY_BOOTS] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_IGNORE_ENTRY_HAZARDS,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -72878,7 +72878,7 @@ const ITEMDATA __data[] =
 
 [ITEM_BLUNDER_POLICY] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_BOOST_SPEED_ON_MISS,
     .holdEffectParam = 2, // boosts by two stages,
     .pluckEffect = 0,
@@ -72943,7 +72943,7 @@ const ITEMDATA __data[] =
 
 [ITEM_ROOM_SERVICE] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_DROP_SPEED_IN_TRICK_ROOM,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -73008,7 +73008,7 @@ const ITEMDATA __data[] =
 
 [ITEM_UTILITY_UMBRELLA] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_UNAFFECTED_BY_RAIN_OR_SUN,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -122278,7 +122278,7 @@ const ITEMDATA __data[] =
 
 [ITEM_ABILITY_SHIELD] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_PREVENT_ABILITY_CHANGES ,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -122343,7 +122343,7 @@ const ITEMDATA __data[] =
 
 [ITEM_CLEAR_AMULET] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_PREVENT_STAT_DROPS,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -122408,7 +122408,7 @@ const ITEMDATA __data[] =
 
 [ITEM_MIRROR_HERB] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_COPY_STAT_INCREASE,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -122473,7 +122473,7 @@ const ITEMDATA __data[] =
 
 [ITEM_PUNCHING_GLOVE] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_INCREASE_PUNCHING_MOVE_DMG,
     .holdEffectParam = 10,
     .pluckEffect = 0,
@@ -122538,7 +122538,7 @@ const ITEMDATA __data[] =
 
 [ITEM_COVERT_CLOAK] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_PREVENT_SECONDARY_EFFECTS,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -122603,7 +122603,7 @@ const ITEMDATA __data[] =
 
 [ITEM_LOADED_DICE] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(15000),
     .holdEffect = HOLD_EFFECT_INCREASE_MULTI_STRIKE_MINIMUM,
     .holdEffectParam = 0,
     .pluckEffect = 0,
