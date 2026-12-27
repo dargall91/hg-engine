@@ -13213,7 +13213,8 @@ const MoveSourceEntry sMoveSource[NUM_OF_MOVES + 1] = {
         .data = {
             .effect = MOVE_EFFECT_HIT,
             .split = SPLIT_SPECIAL,
-            .power = 70,
+            .power = 1,
+            // .power = 70,
             .type = TYPE_ELECTRIC,
             .accuracy = 100,
             .pp = 10,
@@ -13228,7 +13229,8 @@ const MoveSourceEntry sMoveSource[NUM_OF_MOVES + 1] = {
             .appeal = 0,
             .contestType = CONTEST_COOL,
         },
-        .description = "The user hurls an\\nelectric orb. The\\nhigher the user’s\\nSpeed stat, the\\ngreater the damage.",
+        .description = "The user hurls an\\nelectric orb. The\\nfaster the user is\\nthan the foe, the\\ngreater the damage.",
+        // .description = "The user hurls an\\nelectric orb. The\\nhigher the user’s\\nSpeed stat, the\\ngreater the damage.",
     },
 
     [MOVE_SOAK] = {
@@ -25066,7 +25068,7 @@ const MoveSourceEntry sMoveSource[NUM_OF_MOVES + 1] = {
         .data = {
             .effect = MOVE_EFFECT_BURN_HIT,
             .split = SPLIT_SPECIAL,
-            .power = 90,
+            .power = 80,
             .type = TYPE_ELECTRIC,
             .accuracy = 100,
             .pp = 10,
