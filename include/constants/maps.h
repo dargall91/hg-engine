@@ -301,13 +301,13 @@
 #define MAP_R26R0201   297
 #define MAP_D45R0102   298
 #define MAP_R22R0101   299
-#define MAP_T10R0101   300
-#define MAP_T10R0201   301
-#define MAP_T10R0301   302
-#define MAP_T10R0401   303
-#define MAP_T10R0501   304
-#define MAP_T10R0601   305
-#define MAP_T10R0701   306
+#define MAP_T10R0101   300 // Indigo Plateau - Entrance
+#define MAP_T10R0201   301 // Inidigo Plateau  - Will
+#define MAP_T10R0301   302 // Inidigo Plateau  - Koga
+#define MAP_T10R0401   303 // Inidigo Plateau  - Bruno
+#define MAP_T10R0501   304 // Inidigo Plateau  - Karen
+#define MAP_T10R0601   305 // Inidigo Plateau  - Lance
+#define MAP_T10R0701   306 // Inidigo Plateau  - Hall of Fame
 #define MAP_P01R0301   307
 #define MAP_P01R0302   308
 #define MAP_P01R0303   309

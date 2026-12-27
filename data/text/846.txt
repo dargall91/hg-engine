@@ -1,5 +1,5 @@
 A letter of recommendation that you’ll\nneed in order to participate in the\nGym Challenge.
-A device that allows you to access the\nPokémon storage system. There are some\nplaces where it won’t work.
+Allows you to access the Pokémon\nstorage system by pressing R. There\nare some places where it won’t work.
 A stone found in the Galar region with\na mysterious power. It’s said that your\ndreams come true if you find one.
 A Wishing Star has been affixed to it.\nIt lets out a light that allows Pokémon\nto Dynamax when at a Power Spot.
 - - -

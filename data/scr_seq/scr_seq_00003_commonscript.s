@@ -99,6 +99,7 @@ scrdef scr_seq_0003_070
 scrdef scr_seq_0003_071
 scrdef scr_seq_0003_072_repels
 scrdef scr_seq_0003_073_autobattle_testing
+scrdef scr_seq_0003_074_oak_message
 scrdef_end
 
 scr_seq_0003_002:
@@ -776,6 +777,7 @@ scr_seq_0003_010:
     goto _0A2E
 
 _0A18:
+    goto_if_set 0x18F, _overworldPcSkip
     scrcmd_500 90
     scrcmd_501 90
     scrcmd_308 90
@@ -1012,7 +1014,14 @@ _0DE7:
 _0DF0:
     closemsg
     play_se SEQ_SE_DP_PC_LOGOFF
+    goto_if_set 0x18F, _skipPCOff
     call _0A23
+    touchscreen_menu_show
+    releaseall
+    end
+
+_skipPCOff:
+    clearflag 0x18F
     touchscreen_menu_show
     releaseall
     end
@@ -1021,11 +1030,16 @@ _0E02:
     call _0A18
     fade_screen 6, 1, 1, RGB_BLACK
     wait_fade
+    goto_if_set 0x18F, _overworldPcSkip
+    return
+
+_overworldPcSkip:
     return
 
 _0E16:
     fade_screen 6, 1, 0, RGB_BLACK
     wait_fade
+    goto_if_set 0x18F, _overworldPcSkip
     scrcmd_309 90
     return
 
@@ -1751,5 +1765,14 @@ scr_seq_0003_073_autobattle_testing:
     trainer_battle 5, 0, 0, 0
     //setvar 0x800B, 1
     //WildBattleSp 785 | (1 << 11), 50, 0
+    releaseall
+    end
+
+scr_seq_0003_074_oak_message:
+    lockall
+    buffer_players_name 0
+    non_npc_msg_var 37
+    wait_button
+    closemsg
     releaseall
     end

@@ -671,3 +671,12 @@ arm9 ScrCmd_CreateRoamer 02045264 1
 0012 PlayerTrainerVictoryBGM_hook 0224DA9E 3
 
 0024 BugContest_Judge 02259940
+
+# Custom Hooks
+
+# Portable PC: See https://github.com/BluRosie/hg-engine/commit/4993e6b6c4addec83959f55f560005385563d541
+0001 ClearOverworldRequestFlags 021E6880 1
+# hook from where y button is checked
+0001 SetOverworldRequestFlags_hook 021E6982 0
+# hook from near beginning of function
+0001 CheckOverworldRequestFlags_hook 021E6AF6 3
