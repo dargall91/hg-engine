@@ -35,6 +35,7 @@ void ClearOverworldRequestFlags(OVERWORLD_REQUEST_FLAGS *req)
 
     // Custom actions
     req->OpenPCCheck  = 0;
+    req->OverworldHealCheck = 0;
 
     req->Site = 0xFF;
     req->PushSite = 0xFF;
@@ -50,6 +51,10 @@ void SetOverworldRequestFlags(OVERWORLD_REQUEST_FLAGS *req, u16 trg)
 {
     if ((trg & PAD_BUTTON_R)) {
         req->OpenPCCheck = TRUE;
+    }
+
+    if ((trg & PAD_BUTTON_L)) {
+        req->OverworldHealCheck = TRUE;
     }
 }
 
@@ -69,5 +74,7 @@ void CheckOverworldRequestFlags(OVERWORLD_REQUEST_FLAGS *req, FieldSystem *fsys)
             SetScriptFlag(0x18F);
             EventSet_Script(fsys, 2010, NULL);
         }
+    } else if (req->OverworldHealCheck && CheckScriptFlag(FLAG_GOT_STARTER)) {
+        EventSet_Script(fsys, 2075, NULL);
     }
 }

@@ -21,8 +21,8 @@ Save error.
 There is already a saved game file.\nIt is impossible to save.\rPlease refer to the Instruction\nBooklet for details.\rPress Up + SELECT + B Button on\nthe title screen if you want to erase\fthe current saved game file.
 Saving a lot of data...\nDon’t turn off the power.
 
-
-
+Heal your Pokémon?
+Your Pokémon were healed!
 Obtained {STRVAR_1 8, 0, 0}!
 
 Too bad!\nThe Bag is full...

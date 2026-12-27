@@ -100,6 +100,7 @@ scrdef scr_seq_0003_071
 scrdef scr_seq_0003_072_repels
 scrdef scr_seq_0003_073_autobattle_testing
 scrdef scr_seq_0003_074_oak_message
+scrdef scr_seq_0003_075_l_button_heal
 scrdef_end
 
 scr_seq_0003_002:
@@ -1776,3 +1777,54 @@ scr_seq_0003_074_oak_message:
     closemsg
     releaseall
     end
+
+scr_seq_0003_075_l_button_heal:
+    lockall
+    non_npc_msg_var 23
+    touchscreen_menu_hide
+    getmenuchoice VAR_SPECIAL_RESULT
+    compare VAR_SPECIAL_RESULT, 0
+    call_if_eq _begin_heal_party
+    closemsg
+    touchscreen_menu_show
+    releaseall
+    end
+
+_begin_heal_party:
+    player_on_bike_check VAR_SPECIAL_RESULT
+    compare VAR_SPECIAL_RESULT, 1
+    goto_if_eq _heal_party_bike
+    get_party_lead_alive VAR_SPECIAL_x8008
+    heal_party
+    get_party_lead_alive VAR_SPECIAL_x8009
+    play_fanfare SEQ_ME_ASA
+    compare VAR_SPECIAL_x8008, VAR_SPECIAL_x8009
+    call_if_ne _fade_out
+    wait_fanfare
+    compare VAR_SPECIAL_x8008, VAR_SPECIAL_x8009
+    call_if_ne _fade_in
+    goto _end_heal_party
+
+_heal_party_bike:
+    heal_party
+    play_fanfare SEQ_ME_ASA
+    wait_fanfare
+    goto _end_heal_party
+
+_end_heal_party:
+    non_npc_msg_var 24
+    wait_button_or_delay 30
+    return
+
+_fade_out:
+    closemsg
+    fade_screen 6, 1, 0, RGB_BLACK
+    wait_fade
+    scrcmd_436
+    return
+
+_fade_in:
+    restore_overworld
+    fade_screen 6, 1, 1, RGB_BLACK
+    wait_fade
+    return
