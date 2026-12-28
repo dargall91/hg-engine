@@ -2725,7 +2725,7 @@ const MoveSourceEntry sMoveSource[NUM_OF_MOVES + 1] = {
             .appeal = APPEAL_FIRST_NEXT_TURN,
             .contestType = CONTEST_COOL,
         },
-        .description = "Use it to flee from\\nany wild Pokémon.\\nIt can also warp to\\nthe last Pokémon\\nCenter visited.",
+        .description = "The user returns to\\nits trainer. It can\\nalso warp to the last\\nPokémon Center visited.",
     },
 
     [MOVE_NIGHT_SHADE] = {
