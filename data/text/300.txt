@@ -226,3 +226,16 @@ Light Bulb
 Microwave Oven
 Washing Machine
 {STRVAR_1 0, 0, 0}’s ball was changed!\r
+Change which IV?
+HP
+Attack
+Defense
+Special Attack
+Special Defense
+Speed
+HP IV changed!\r
+Attack IV changed!\r
+Defense IV\nchanged!\r
+Speed IV changed!\r
+Special Attack IV\nchanged!\r
+Special Defense IV\nchanged!\r

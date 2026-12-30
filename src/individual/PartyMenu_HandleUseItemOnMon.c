@@ -32,6 +32,7 @@ u32 CanUseAbilityCapsule(struct PartyPokemon *pp);
 u32 CanUseAbilityPatch(struct PartyPokemon *pp);
 void PartyMenu_ShowRotomCatalogList(struct PartyMenu *partyMenu);
 u32 CanUsePokeBall(struct PartyPokemon *pp, u16 selectedBall);
+void PartyMenu_ShowBottleCapOptions(struct PartyMenu *partyMenu);
 
 extern const u16 sButtonFrameTileOffsets[];
 extern const u8 sButtonRects[][4];
@@ -70,6 +71,12 @@ int __attribute__((section(".init"))) PartyMenu_HandleUseItemOnMon_Internal(stru
 
     if (partyMenu->args->itemId == ITEM_ROTOM_CATALOG && CanUseRotomCatalog(Party_GetMonByIndex(partyMenu->args->party, partyMenu->partyMonIndex))) {
         PartyMenu_ShowRotomCatalogList(partyMenu);
+        sys_FreeMemoryEz(itemData);
+        return PARTY_MENU_STATE_HANDLE_CONTEXT_MENU_INPUT;
+    }
+
+    if (partyMenu->args->itemId == ITEM_BOTTLE_CAP) {
+        PartyMenu_ShowBottleCapOptions(partyMenu);
         sys_FreeMemoryEz(itemData);
         return PARTY_MENU_STATE_HANDLE_CONTEXT_MENU_INPUT;
     }
@@ -272,10 +279,9 @@ u32 UseItemMonAttrChangeCheck(struct PartyMenu *wk, void *dat)
     }
 
     if (IS_ITEM_POKE_BALL(wk->args->itemId) && CanUsePokeBall(pp, wk->args->itemId)) {
-        void *bag = Sav2_Bag_get(SaveBlock2_get());
         partyMenuSignal = 227; // ball changed
         SetMonData(pp, MON_DATA_POKEBALL, &wk->args->itemId);
-        Bag_TakeItem(bag, wk->args->itemId, 1, 11);
+        Bag_TakeItem(wk->args->bag, wk->args->itemId, 1, 11);
         sys_FreeMemoryEz(dat);
         PokeList_FormDemoOverlayLoad(wk);
         return TRUE;
@@ -438,4 +444,60 @@ u32 CanUsePokeBall(struct PartyPokemon *pp, u16 selectedBall) {
     u32 currentBall = GetMonData(pp, MON_DATA_POKEBALL, NULL);
 
     return currentBall != ITEM_MASTER_BALL && currentBall != selectedBall;
+}
+
+void PartyMenu_ShowBottleCapOptions(struct PartyMenu *partyMenu) {
+    ClearFrameAndWindow2(&partyMenu->windows[32], TRUE);
+    sub_0207E068(partyMenu);
+    PartyMenu_PrintMessageOnWindow32(partyMenu, 228, TRUE);
+
+    const int numItems = 7; // six stats + QUIT
+    partyMenu->listMenuItems = ListMenuItems_New(numItems, HEAP_ID_PARTY_MENU);
+
+    String *s;
+
+    // Menu displays in two columns, with the first three elements in the right column
+    // Sp Atk
+    s = NewString_ReadMsgData(partyMenu->msgData, 232);
+    ListMenuItems_AddItem(partyMenu->listMenuItems, s, (u32)PartyMonContextMenuAction_BottleCap);
+
+    // Sp Def
+    s = NewString_ReadMsgData(partyMenu->msgData, 233);
+    ListMenuItems_AddItem(partyMenu->listMenuItems, s, (u32)PartyMonContextMenuAction_BottleCap);
+
+    // Spe
+    s = NewString_ReadMsgData(partyMenu->msgData, 234);
+    ListMenuItems_AddItem(partyMenu->listMenuItems, s, (u32)PartyMonContextMenuAction_BottleCap);
+
+    // quit button in 4th slot
+    ListMenuItems_AddItem(partyMenu->listMenuItems, partyMenu->contextMenuStrings[PARTY_MON_CONTEXT_MENU_QUIT], (u32)PartyMonContextMenuAction_QuitToBag);
+
+    // HP
+    s = NewString_ReadMsgData(partyMenu->msgData, 229);
+    ListMenuItems_AddItem(partyMenu->listMenuItems, s, (u32)PartyMonContextMenuAction_BottleCap);
+
+    // Atk
+    s = NewString_ReadMsgData(partyMenu->msgData, 230);
+    ListMenuItems_AddItem(partyMenu->listMenuItems, s, (u32)PartyMonContextMenuAction_BottleCap);
+
+    // Def
+    s = NewString_ReadMsgData(partyMenu->msgData, 231);
+    ListMenuItems_AddItem(partyMenu->listMenuItems, s, (u32)PartyMonContextMenuAction_BottleCap);
+
+    String_Delete(s);
+
+    struct PartyMenuContextMenu contextMenu;
+    contextMenu.items = partyMenu->listMenuItems;
+    contextMenu.window = &partyMenu->windows[36];
+    contextMenu.unk_08 = 0;
+    contextMenu.unk_09 = 1;
+    contextMenu.numItems = numItems;
+    contextMenu.unk_0B_0 = 0;
+    contextMenu.unk_0B_4 = 0;
+    contextMenu.scrollEnabled = numItems > 4;
+
+    partyMenu->contextMenuCursor = PartyMenu_CreateContextMenuCursor(partyMenu, &contextMenu, 0, HEAP_ID_PARTY_MENU, /*state=*/0);
+
+    sub_0207E54C(partyMenu, numItems, 0, /*state=*/0);
+    sub_0207E358(partyMenu, &contextMenu, numItems, 0, 0);
 }

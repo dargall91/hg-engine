@@ -300,6 +300,7 @@ u16 sGoldenrodDepartment4F[] = {
 u16 sGoldenrodDepartment5F[] = {
     ITEM_ABILITY_CAPSULE,
     ITEM_ABILITY_PATCH,
+    ITEM_BOTTLE_CAP,
     ITEM_LONELY_MINT,
     ITEM_ADAMANT_MINT,
     ITEM_NAUGHTY_MINT,
@@ -740,6 +741,7 @@ u16 sCeladonDepartmentLeft5F[] = {
 u16 sCeladonDepartmentRight5F[] = {
     ITEM_ABILITY_CAPSULE,
     ITEM_ABILITY_PATCH,
+    ITEM_BOTTLE_CAP,
     ITEM_LONELY_MINT,
     ITEM_ADAMANT_MINT,
     ITEM_NAUGHTY_MINT,

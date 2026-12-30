@@ -20,6 +20,7 @@ extern const s8 sButtonWindowIDs[][2][8];
 
 // mirrors the button layout
 static const u8 sPartyMenuRotomCatalogFormOrder[] = { 3, 4, 5, /*quit*/ 0, 0, 1, 2 };
+static const u8 sPartyMenuBottleCapStatOrder[] = { 4, 5, 3, /*quit*/ 0, 0, 1, 2 };
 
 u32 LONG_CALL getButtonColorDepressed(int selection);
 u32 LONG_CALL getButtonColorRaised(int selection);
@@ -209,6 +210,23 @@ void LONG_CALL PartyMonContextMenuAction_QuitToBag(struct PartyMenu *partyMenu, 
     *pState = PARTY_MENU_STATE_BEGIN_EXIT;
 }
 
+void LONG_CALL PartyMonContextMenuAction_BottleCap(struct PartyMenu *partyMenu, int *pState)
+{
+    u8 sel = partyMenu->contextMenuButtonAnim.selection;
+    if (sel <= 6 && sel != 3) {
+        u8 offset = sPartyMenuBottleCapStatOrder[sel];
+        u16 ivToChange = MON_DATA_HP_IV + offset;
+        PartyPokemon *partyPokemon = Party_GetMonByIndex(partyMenu->args->party, partyMenu->partyMonIndex);
+        u16 newIvValue = GetMonData(partyPokemon, ivToChange, NULL) == MAX_IVS ? 0 : MAX_IVS;
+        SetMonData(partyPokemon, ivToChange, &newIvValue);
+        RecalcPartyPokemonStats(partyPokemon);
+        Bag_TakeItem(partyMenu->args->bag, partyMenu->args->itemId, 1, HEAP_ID_PARTY_MENU);
+        PartyMenu_PrintMessageOnWindow33(partyMenu, 235 + offset, TRUE);
+    }
+    
+    *pState = PARTY_MENU_STATE_BEGIN_EXIT;
+}
+
 int LONG_CALL PartyMenu_HandleUseItemOnMon(struct PartyMenu *partyMenu)
 {
     u32 ovyId, target, offset;
@@ -250,7 +268,7 @@ void LONG_CALL PartyMenu_PrintContextMenuItemText(struct PartyMenu *partyMenu, s
         y = 4;
         x = FontID_String_GetCenterAlignmentX(4, contextMenu->items[selection].text, 0, GetWindowWidth(&partyMenu->contextMenuButtonWindows[windowId]) * 8);
     } else {
-        if (partyMenu->args->itemId == ITEM_ROTOM_CATALOG) {
+        if (partyMenu->args->itemId == ITEM_ROTOM_CATALOG || partyMenu->args->itemId == ITEM_BOTTLE_CAP) {
             // use the normal white colored text instead of blue field move text
             if (depressed == FALSE) {
                 fillValue = 4;

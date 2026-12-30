@@ -450,6 +450,7 @@ struct PartyMenuContextMenuCursor *LONG_CALL PartyMenu_CreateContextMenuCursor(s
 void LONG_CALL PartyMenu_DisableMainScreenBlend_AfterYesNo(void);
 void LONG_CALL PartyMonContextMenuAction_RotomCatalog(struct PartyMenu *partyMenu, int *pState);
 void LONG_CALL PartyMonContextMenuAction_QuitToBag(struct PartyMenu *partyMenu, int *pState);
+void LONG_CALL PartyMonContextMenuAction_BottleCap(struct PartyMenu *partyMenu, int *pState);
 
 /**
  *  @brief check if a rotom catalog can be used on a PartyPokemon

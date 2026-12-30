@@ -51688,7 +51688,7 @@ const ITEMDATA __data[] =
 
 [ITEM_BOTTLE_CAP] =
 {
-    ITEM_PRICE(20000),
+    ITEM_PRICE(1000),
     .holdEffect = 0,
     .holdEffectParam = 0,
     .pluckEffect = 0,
@@ -51700,7 +51700,7 @@ const ITEMDATA __data[] =
     .selectable = FALSE,
     .fieldPocket = POCKET_ITEMS,
     .battlePocket = BATTLE_POCKET_NONE,
-    .fieldUseFunc = 0,
+    .fieldUseFunc = 37,
     .battleUseFunc = 0,
     .partyUse = 1,
     .partyUseParam = {
