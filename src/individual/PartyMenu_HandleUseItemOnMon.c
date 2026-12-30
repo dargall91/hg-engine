@@ -31,6 +31,7 @@ u32 CanUseDNASplicersGrabSplicerPos(struct PartyPokemon *pp, struct Party *party
 u32 CanUseAbilityCapsule(struct PartyPokemon *pp);
 u32 CanUseAbilityPatch(struct PartyPokemon *pp);
 void PartyMenu_ShowRotomCatalogList(struct PartyMenu *partyMenu);
+u32 CanUsePokeBall(struct PartyPokemon *pp, u16 selectedBall);
 
 extern const u16 sButtonFrameTileOffsets[];
 extern const u8 sButtonRects[][4];
@@ -118,6 +119,7 @@ int __attribute__((section(".init"))) PartyMenu_HandleUseItemOnMon_Internal(stru
 u32 UseItemMonAttrChangeCheck(struct PartyMenu *wk, void *dat)
 {
     struct PartyPokemon *pp = Party_GetMonByIndex(wk->args->party, wk->partyMonIndex);
+    // Message to use from text archive 300
     partyMenuSignal = 0; // ensure it is 0 before potentially queuing up a different message
 
     // handle shaymin
@@ -269,6 +271,16 @@ u32 UseItemMonAttrChangeCheck(struct PartyMenu *wk, void *dat)
         return TRUE;
     }
 
+    if (IS_ITEM_POKE_BALL(wk->args->itemId) && CanUsePokeBall(pp, wk->args->itemId)) {
+        void *bag = Sav2_Bag_get(SaveBlock2_get());
+        partyMenuSignal = 227; // ball changed
+        SetMonData(pp, MON_DATA_POKEBALL, &wk->args->itemId);
+        Bag_TakeItem(bag, wk->args->itemId, 1, 11);
+        sys_FreeMemoryEz(dat);
+        PokeList_FormDemoOverlayLoad(wk);
+        return TRUE;
+    }
+
     return FALSE;
 }
 
@@ -365,7 +377,6 @@ u32 CanUseAbilityPatch(struct PartyPokemon *pp)
 
 void PartyMenu_ShowRotomCatalogList(struct PartyMenu *partyMenu)
 {
-
     ClearFrameAndWindow2(&partyMenu->windows[32], TRUE);
     sub_0207E068(partyMenu);
     PartyMenu_PrintMessageOnWindow32(partyMenu, 220, TRUE);
@@ -421,4 +432,10 @@ void PartyMenu_ShowRotomCatalogList(struct PartyMenu *partyMenu)
 
     sub_0207E54C(partyMenu, numItems, 0, /*state=*/0);
     sub_0207E358(partyMenu, &contextMenu, numItems, 0, 0);
+}
+
+u32 CanUsePokeBall(struct PartyPokemon *pp, u16 selectedBall) {
+    u32 currentBall = GetMonData(pp, MON_DATA_POKEBALL, NULL);
+
+    return currentBall != ITEM_MASTER_BALL && currentBall != selectedBall;
 }

@@ -2751,6 +2751,12 @@
 #define IS_ITEM_TR(item) \
     ((item) >= ITEM_TR00 && (item) <= ITEM_TR99)
 
+#define IS_ITEM_POKE_BALL(item) \
+    ((item >= ITEM_MASTER_BALL && item <= ITEM_CHERISH_BALL) \
+        || (item >= ITEM_FAST_BALL && item <= ITEM_SPORT_BALL) \
+        || (item == ITEM_DREAM_BALL) \
+        || (item == ITEM_BEAST_BALL))
+
 #ifndef __ASSEMBLER__
 enum ItemGeneration {
     CUSTOM,
