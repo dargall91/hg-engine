@@ -814,7 +814,7 @@ int UNUSED SwitchInAbilityCheck(void *bw, struct BattleStruct *sp)
                         sp->battlemon[client_no].ability_activated_flag = 1;
                         if (!(sp->field_condition & FIELD_CONDITION_TRICK_ROOM)) {
                             sp->ability_client = client_no;
-                            scriptnum = BATTLE_SUBSCRIPT_DIMENSIONAL_SHIFT;
+                            scriptnum = BATTLE_SUBSCRIPT_HANDLE_DIMENSIONAL_SHIFT;
                             ret = SWITCH_IN_CHECK_MOVE_SCRIPT;
                             break;
                         }
