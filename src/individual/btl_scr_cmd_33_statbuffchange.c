@@ -139,7 +139,13 @@ BOOL __attribute__((section(".init"))) btl_scr_cmd_33_statbuffchange(void *bw, s
                 && ((sp->waza_status_flag & WAZA_STATUS_FLAG_NO_OUT) == 0)
                 && ((sp->server_status_flag & SERVER_STATUS_FLAG_x20) == 0)))) {
         sp->oneSelfFlag[sp->state_client].defiant_flag = 1;
-    } else {
+    } else if (GetBattlerAbility(sp, sp->state_client) == ABILITY_ROCK_AND_ROLL
+        && statchange > 0
+        && (STAT_ATTACK + stattochange) == STAT_SPEED
+        && ((sp->waza_status_flag & WAZA_STATUS_FLAG_NO_OUT) == 0)
+        && ((sp->server_status_flag & SERVER_STATUS_FLAG_x20) == 0)) {
+        sp->oneSelfFlag[sp->state_client].defiant_flag = 1;
+    }else {
         sp->oneSelfFlag[sp->state_client].defiant_flag = 0;
     }
 
@@ -190,11 +196,6 @@ BOOL __attribute__((section(".init"))) btl_scr_cmd_33_statbuffchange(void *bw, s
             battlemon->states[STAT_ATTACK + stattochange] += statchange;
             if (battlemon->states[STAT_ATTACK + stattochange] > 12) {
                 battlemon->states[STAT_ATTACK + stattochange] = 12;
-            }
-            if ((STAT_ATTACK + stattochange) == STAT_SPEED
-                && statchange > 0
-                && GetBattlerAbility(sp, sp->state_client) == ABILITY_ROCK_AND_ROLL) {
-                sp->oneSelfFlag[sp->state_client].defiant_flag = 1;
             }
         }
     } else {

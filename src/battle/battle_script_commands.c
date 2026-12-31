@@ -3072,16 +3072,6 @@ BOOL btl_scr_cmd_FF_checkcanactivatedefiantorcompetitive(void *bsys UNUSED, stru
 
     if ((ctx->battlemon[ctx->state_client].hp != 0)
         && (ctx->oneSelfFlag[ctx->state_client].defiant_flag)
-        && GetBattlerAbility(ctx, ctx->state_client) == ABILITY_ROCK_AND_ROLL) {
-        ctx->oneSelfFlag[ctx->state_client].defiant_flag = 0;
-        ctx->addeffect_type = SIDE_EFFECT_TYPE_ABILITY;
-        ctx->battlerIdTemp = ctx->state_client;
-        IncrementBattleScriptPtr(ctx, handleRockAndRollAddress);
-        return FALSE;
-    }
-
-    if ((ctx->battlemon[ctx->state_client].hp != 0)
-        && (ctx->oneSelfFlag[ctx->state_client].defiant_flag)
         && ((ctx->waza_status_flag & WAZA_STATUS_FLAG_NO_OUT) == 0)
         && ((ctx->server_status_flag & SERVER_STATUS_FLAG_x20) == 0)) {
         ctx->oneSelfFlag[ctx->state_client].defiant_flag = 0;
@@ -3100,6 +3090,13 @@ BOOL btl_scr_cmd_FF_checkcanactivatedefiantorcompetitive(void *bsys UNUSED, stru
                 return FALSE;
             }
             break;
+        case ABILITY_ROCK_AND_ROLL:
+            if (ctx->battlemon[ctx->state_client].states[STAT_DEFENSE] < 12
+                || ctx->battlemon[ctx->state_client].states[STAT_SPECIAL_DEFENSE] < 12) {
+                ctx->addeffect_type = SIDE_EFFECT_TYPE_ABILITY;
+                IncrementBattleScriptPtr(ctx, handleRockAndRollAddress);
+                return FALSE;
+            }
         default:
             break;
         }
